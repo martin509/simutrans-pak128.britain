@@ -4,6 +4,9 @@ engine_type=electric
 speed=175
 gear=130
 power=5860
+# Fuel: 16396 Wh per km at 175 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=16396
+calibration_speed=175
 copyright=Kieron
 intro_year=1987
 intro_month=1
@@ -19,6 +22,9 @@ cost=6552000
 runningcost=586
 fixed_cost=11460
 sound=-1
+
+driver[0]=1
+multiple_working_type=15
 
 EmptyImage[E]=./images/br-cl90-gner.0.0
 EmptyImage[SE]=./images/br-cl90-gner.0.1
@@ -35,6 +41,9 @@ engine_type=electric
 speed=175
 gear=130
 power=5860
+# Fuel: 16396 Wh per km at 175 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=16396
+calibration_speed=175
 copyright=Kieron
 intro_year=1987
 intro_month=1
@@ -50,6 +59,9 @@ cost=6552000
 runningcost=586
 fixed_cost=11460
 sound=-1
+
+driver[0]=1
+multiple_working_type=15
 
 EmptyImage[E]=./images/br-cl90-nx.0.0
 EmptyImage[SE]=./images/br-cl90-nx.0.1

@@ -10,6 +10,11 @@ speed=147
 # which is equivalent to 895Kw, compared to the 670Kw suggested
 # by in-game tests.
 power=670
+# Fuel: 17070 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNER V2 Class; coal range at full bunker about 445 km.
+fuel_per_km=17070
+calibration_speed=147
+range=445
 tractive_effort=150
 copyright=Kieron
 intro_year=1936
@@ -26,14 +31,23 @@ weight=93
 axle_load=22
 # Three cylinders
 way_wear_factor=127875
-cost=6585600
-runningcost=384
-fixed_cost=53720
+cost=13712463
+upgrade_cost=4799261
+runningcost=27
+fixed_cost=8790
+initial_overhaul_cost=306830
+max_overhaul_cost=920691
+overhauls_before_max_cost=2
+max_distance_between_overhauls=125354
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 increase_maintenance_after_years=16
 years_before_maintenance_max_reached=9
 
 Constraint[Next][0]=LNER-V2-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNER-Standard
 liverytype[1]=WW2-Austerity

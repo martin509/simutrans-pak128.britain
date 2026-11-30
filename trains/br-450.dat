@@ -3,6 +3,9 @@ name=BR-450(front)
 engine_type=electric
 speed=160
 power=750
+# Fuel: 3196 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3196
+calibration_speed=160
 gear=80
 tractive_effort=100
 copyright=Kieron/JamesPetts
@@ -21,9 +24,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1057500
-runningcost=113
-fixed_cost=6881
+cost=20329489
+upgrade_cost=7115220
+runningcost=31
+fixed_cost=21609
+initial_overhaul_cost=1205922
+max_overhaul_cost=1722687
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=video47-class-350.wav
 
 min_loading_time=17
@@ -42,6 +51,9 @@ Constraint[Prev][1]=BR-444(rear)
 Constraint[Prev][2]=none
 
 Constraint[Next][0]=BR-450(centre1)
+
+driver[0]=1
+multiple_working_type=38
 
 EmptyImage[E]=./railcars/br-450-driving-front_E.0.0
 EmptyImage[SE]=./railcars/br-450-driving-front_SE.0.0
@@ -77,9 +89,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=31
+fixed_cost=21609
+initial_overhaul_cost=1205922
+max_overhaul_cost=1722687
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=55
@@ -95,6 +113,7 @@ way_constraint_permissive[0]=0
 Constraint[Prev][0]=BR-450(front)
 
 Constraint[Next][0]=BR-450(centre2)
+
 
 EmptyImage[E]=./railcars/br-450-centre_E.0.0
 EmptyImage[SE]=./railcars/br-450-centre_SE.0.0
@@ -129,9 +148,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=31
+fixed_cost=21609
+initial_overhaul_cost=1205922
+max_overhaul_cost=1722687
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=55
@@ -147,6 +172,7 @@ way_constraint_permissive[0]=0
 Constraint[Prev][0]=BR-450(centre1)
 
 Constraint[Next][0]=BR-450(rear)
+
 
 EmptyImage[E]=./railcars/br-450-centre_E.0.0
 EmptyImage[SE]=./railcars/br-450-centre_SE.0.0
@@ -164,6 +190,9 @@ name=BR-450(rear)
 engine_type=electric
 speed=160
 power=750
+# Fuel: 3196 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3196
+calibration_speed=160
 gear=80
 tractive_effort=100
 copyright=Kieron/JamesPetts
@@ -182,9 +211,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1057500
-runningcost=113
-fixed_cost=6881
+cost=20329489
+upgrade_cost=7115220
+runningcost=31
+fixed_cost=21609
+initial_overhaul_cost=1205922
+max_overhaul_cost=1722687
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=video47-class-350.wav
 
 min_loading_time=17
@@ -203,6 +238,10 @@ Constraint[Prev][0]=BR-450(centre2)
 Constraint[Next][0]=BR-450(front)
 Constraint[Next][1]=BR-444(front)
 Constraint[Next][2]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=38
 
 EmptyImage[E]=./railcars/br-450-driving-rear_E.0.0
 EmptyImage[SE]=./railcars/br-450-driving-rear_SE.0.0

@@ -5,6 +5,10 @@ smoke=Steam
 speed=100
 # Extrapolated
 power=151
+# Fuel: 10110 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GNR 223 Class.
+fuel_per_km=10110
+calibration_speed=100
 tractive_effort=42
 copyright=Kieron/JamesPetts
 intro_year=1855
@@ -24,12 +28,21 @@ rolling_resistance=19
 # in the illustration in Ahrons. 
 weight=33.5
 axle_load=11
-cost=12350000
-runningcost=243
-fixed_cost=34292
+cost=4424808
+upgrade_cost=1548683
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=gnr-early-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GNR-early
 liverytype[1]=GNR-Standard

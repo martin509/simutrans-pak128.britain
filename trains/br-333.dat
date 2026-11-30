@@ -3,6 +3,9 @@ name=BR-333(front)
 engine_type=electric
 speed=160
 power=700
+# Fuel: 3454 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3454
+calibration_speed=160
 tractive_effort=82
 gear=80
 copyright=Kieron/jamespetts/James
@@ -21,9 +24,15 @@ rolling_resistance=13
 
 weight=50
 axles=4
-cost=1057500
-runningcost=70
-fixed_cost=6881
+cost=19120337
+upgrade_cost=6692118
+runningcost=39
+fixed_cost=20418
+initial_overhaul_cost=1139509
+max_overhaul_cost=1627813
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=20
@@ -40,6 +49,9 @@ Constraint[Prev][1]=BR-332(rear)
 Constraint[Prev][2]=none
 
 Constraint[Next][0]=BR-333(centre-pantograph)
+
+driver[0]=1
+multiple_working_type=47
 
 liverytype[0]=WYPTE-Northern-Spirit
 liverytype[1]=Northern-Metro
@@ -86,9 +98,15 @@ rolling_resistance=13
 
 weight=39
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=39
+fixed_cost=20418
+initial_overhaul_cost=1139509
+max_overhaul_cost=1627813
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 min_loading_time=20
 max_loading_time=65
@@ -103,6 +121,7 @@ Constraint[Prev][0]=BR-333(front)
 
 Constraint[Next][0]=BR-333(centre-trailer)
 Constraint[Next][1]=BR-333(rear)
+
 
 liverytype[0]=WYPTE-Northern-Spirit
 liverytype[1]=Northern-Metro
@@ -149,9 +168,15 @@ rolling_resistance=13
 
 weight=46
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=39
+fixed_cost=20418
+initial_overhaul_cost=1139509
+max_overhaul_cost=1627813
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 min_loading_time=20
 max_loading_time=65
@@ -165,6 +190,7 @@ way_constraint_permissive[2]=2
 Constraint[Prev][0]=BR-333(centre-pantograph)
 
 Constraint[Next][0]=BR-333(rear)
+
 
 liverytype[0]=WYPTE-Northern-Spirit
 liverytype[1]=Northern-Metro
@@ -194,6 +220,9 @@ name=BR-333(rear)
 engine_type=electric
 speed=160
 power=700
+# Fuel: 3454 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3454
+calibration_speed=160
 tractive_effort=82
 gear=80
 copyright=Kieron/jamespetts/James
@@ -212,9 +241,15 @@ rolling_resistance=13
 
 weight=50
 axles=4
-cost=1057500
-runningcost=70
-fixed_cost=6881
+cost=19120337
+upgrade_cost=6692118
+runningcost=39
+fixed_cost=20418
+initial_overhaul_cost=1139509
+max_overhaul_cost=1627813
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=20
@@ -232,6 +267,9 @@ Constraint[Prev][1]=BR-333(centre-trailer)
 Constraint[Next][0]=BR-333(front)
 Constraint[Next][1]=BR-332(front)
 Constraint[Next][2]=none
+
+driver[0]=1
+multiple_working_type=47
 
 liverytype[0]=WYPTE-Northern-Spirit
 liverytype[1]=Northern-Metro

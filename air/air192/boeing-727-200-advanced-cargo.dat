@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=851
 power=34920
+# Fuel: 6032 mL per km at 851 km/h (M: JT8D-9/15, cruise SFC 0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=6032
+calibration_speed=851
 tractive_effort=194
 #gear=1
 freight=fish
@@ -12,9 +15,15 @@ freight=fish
 payload=300
 weight=57
 #length=8
-cost=50000000
-runningcost=211
-fixed_cost=54722
+cost=892496327
+upgrade_cost=777647857
+runningcost=0
+fixed_cost=11572372
+initial_overhaul_cost=38882393
+max_overhaul_cost=77764786
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1967
 intro_month=5
 retire_year=1984
@@ -33,6 +42,8 @@ range=3500
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
 
 EmptyImage[E]=../images/Boeing_727_200_TNT.0.2,-31,-46
 EmptyImage[SE]=../images/Boeing_727_200_TNT.0.1,-31,-46
@@ -50,6 +61,9 @@ waytype=air
 engine_type=turbine
 speed=851
 power=34920
+# Fuel: 6032 mL per km at 851 km/h (M: JT8D-9/15, cruise SFC 0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=6032
+calibration_speed=851
 tractive_effort=194
 #gear=1
 freight=Bucher
@@ -57,9 +71,15 @@ freight=Bucher
 payload=300
 weight=57
 #length=8
-cost=50000000
-runningcost=211
-fixed_cost=54722
+cost=892496327
+upgrade_cost=777647857
+runningcost=0
+fixed_cost=11572372
+initial_overhaul_cost=38882393
+max_overhaul_cost=77764786
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1967
 intro_month=5
 retire_year=1984
@@ -78,6 +98,8 @@ range=3500
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
 
 EmptyImage[E]=../images/Boeing_727_200_TNT.0.2,-31,-46
 EmptyImage[SE]=../images/Boeing_727_200_TNT.0.1,-31,-46

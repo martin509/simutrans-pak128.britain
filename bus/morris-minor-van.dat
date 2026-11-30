@@ -6,25 +6,36 @@ freight=Bucher
 payload=5
 engine_type=petrol
 power=26
+# Fuel: 80 mL per km at 115 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=80
+calibration_speed=115
 gear=50
 tractive_effort=5
 speed=115
 weight=0.8
 axle_load=2
-cost=97500
-runningcost=21
-fixed_cost=8051
+cost=260402
+upgrade_cost=130201
+runningcost=3
+fixed_cost=118
+initial_overhaul_cost=14130
+max_overhaul_cost=42593
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1948
 intro_month=10
 retire_year=1973
 retire_month=4
-length=4
+length=2
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=240
+
+driver[5]=1
 
 EmptyImage[E]=./images/morris-minor-van-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/morris-minor-van-piece_SE.0.0,-13,0
@@ -44,25 +55,36 @@ freight=meat
 payload=5
 engine_type=petrol
 power=26
+# Fuel: 80 mL per km at 115 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=80
+calibration_speed=115
 gear=50
 tractive_effort=5
 speed=115
 weight=0.8
 axle_load=2
-cost=97500
-runningcost=21
-fixed_cost=8051
+cost=516766
+upgrade_cost=258383
+runningcost=9
+fixed_cost=527
+initial_overhaul_cost=39767
+max_overhaul_cost=119300
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1948
 intro_month=10
 retire_year=1973
 retire_month=4
-length=4
+length=2
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=240
+
+driver[5]=1
 
 EmptyImage[E]=./images/morris-minor-van-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/morris-minor-van-cool_SE.0.0,-13,0
@@ -81,25 +103,36 @@ freight=Post
 payload=160
 engine_type=petrol
 power=26
+# Fuel: 80 mL per km at 115 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=80
+calibration_speed=115
 gear=50
 tractive_effort=5
 speed=115
 weight=0.8
 axles=2
-cost=97500
-runningcost=21
-fixed_cost=8051
+cost=367388
+upgrade_cost=183694
+runningcost=5
+fixed_cost=198
+initial_overhaul_cost=23820
+max_overhaul_cost=71661
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1948
 intro_month=10
 retire_year=1973
 retire_month=4
-length=4
+length=2
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=180
+
+driver[5]=1
 
 EmptyImage[E]=./images/morris-minor-van-post_E.0.0,-33,14
 EmptyImage[SE]=./images/morris-minor-van-post_SE.0.0,-13,0

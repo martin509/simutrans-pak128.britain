@@ -10,16 +10,25 @@ payload=30
 overcrowded_capacity=3
 speed=45
 power=30
+# Fuel: 365 mL per km at 45 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=365
+calibration_speed=45
 tractive_effort=5
 gear=50
 # Guessing to be similar to the Regal
 weight=6.2
 axles=2
 length=5
-cost=379000
+cost=1639117
+upgrade_cost=819558
 # Engines unreliable: lubrication issues
-runningcost=44
-fixed_cost=8189
+runningcost=40
+fixed_cost=2939
+initial_overhaul_cost=118493
+max_overhaul_cost=118493
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1927
 intro_month=1
 retire_year=1928
@@ -33,6 +42,9 @@ max_loading_time=60
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=E-Surrey-Blue
 liverytype[1]=E-Surrey-Red
@@ -216,15 +228,24 @@ payload=30
 overcrowded_capacity=3
 speed=45
 power=26
+# Fuel: 315 mL per km at 45 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=315
+calibration_speed=45
 tractive_effort=5
 gear=50
 # Guessing to be similar to the Regal
 weight=6.2
 axles=2
 length=5
-cost=366500
-runningcost=25
-fixed_cost=8133
+cost=1639117
+upgrade_cost=819558
+runningcost=40
+fixed_cost=2939
+initial_overhaul_cost=118493
+max_overhaul_cost=118493
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1927
 intro_month=1
 retire_year=1928
@@ -238,6 +259,9 @@ max_loading_time=60
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=E-Surrey-Blue
 liverytype[1]=E-Surrey-Red

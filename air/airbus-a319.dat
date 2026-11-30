@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=828
 power=38520
+# Fuel: 3406 mL per km at 828 km/h (S: A319 at 1,900 km sector: 2.93 kg/km, x0.93, /0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3406
+calibration_speed=828
 tractive_effort=214
 freight=Passagiere
 payload[0]=0
@@ -13,11 +16,17 @@ payload[2]=0
 payload[3]=8
 weight=49
 #length=8
-cost=40000000
+cost=753908925
+upgrade_cost=22617187
 # Upgrade consists just of changing seats
-upgrade_price=5000
-runningcost=154
-fixed_cost=77778
+upgrade_price=22617187
+runningcost=0
+fixed_cost=5609552
+initial_overhaul_cost=18847824
+max_overhaul_cost=37695446
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1999
 intro_month=9
 comfort[0]=0
@@ -41,6 +50,9 @@ upgrade[0]=airbus-a319-high-density
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+staff[11]=3
+
 EmptyImage[E]=./images/A319_BritishAirways.0.2
 EmptyImage[SE]=./images/A319_BritishAirways.0.1
 EmptyImage[S]=./images/A319_BritishAirways.0.0
@@ -59,16 +71,25 @@ waytype=air
 engine_type=turbine
 speed=828
 power=35280
+# Fuel: 3406 mL per km at 828 km/h (S: A319 at 1,900 km sector: 2.93 kg/km, x0.93, /0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3406
+calibration_speed=828
 tractive_effort=214
 freight=Passagiere
 payload[0]=156
 weight=49
 #length=8
-cost=40000000
+cost=919944185
+upgrade_cost=27598326
 # Upgrade consists just of changing seats
-upgrade_price=5000
-runningcost=141
-fixed_cost=77778
+upgrade_price=27598326
+runningcost=0
+fixed_cost=6844961
+initial_overhaul_cost=22998504
+max_overhaul_cost=45997209
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1999
 intro_month=9
 comfort[0]=92
@@ -88,6 +109,9 @@ upgrade[0]=airbus-a319
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=4
 
 EmptyImage[E]=./images/A319.0.2
 EmptyImage[SE]=./images/A319.0.1

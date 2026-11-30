@@ -6,6 +6,9 @@ engine_type=electric
 speed=105
 gear=80
 power=890
+# Fuel: 6357 Wh per km at 105 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=6357
+calibration_speed=105
 tractive_effort=100
 copyright=Kieron
 intro_year=1922
@@ -20,9 +23,15 @@ length=7
 
 weight=62.4
 axles=4
-cost=8928000
-runningcost=357
-fixed_cost=13440
+cost=8696201
+upgrade_cost=3043670
+runningcost=11
+fixed_cost=2978
+initial_overhaul_cost=691982
+max_overhaul_cost=691982
+overhauls_before_max_cost=0
+max_distance_between_overhauls=280000
+overhaul_month_tenths=8
 sound=lul-1938-stock-ff3170.wav
 
 bidirectional=1
@@ -32,6 +41,9 @@ is_tall=0
 # Multiple working within type only
 Constraint[Prev][0]=Metropolitan-Vickers
 Constraint[Prev][1]=none
+
+driver[0]=1
+multiple_working_type=22
 
 liverytype[0]=Metropolitan-Red
 liverytype[1]=LT

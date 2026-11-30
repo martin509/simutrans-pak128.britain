@@ -5,6 +5,9 @@ name=BR-710Front
 engine_type=electric
 speed=120
 power=450
+# Fuel: 2557 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2557
+calibration_speed=120
 tractive_effort=78
 gear=80
 copyright=James, Rollmaterial
@@ -22,9 +25,15 @@ air_resistance=125
 
 weight=39
 axles=4
-cost=1008000
-runningcost=120
-fixed_cost=6840
+cost=12909054
+upgrade_cost=4518068
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 comfort[0]=0
 comfort[1]=59
 sound=panos-g-class-375.wav
@@ -40,6 +49,9 @@ Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-710Panto
 Constraint[Next][1]=BR-710Middle
+
+driver[0]=1
+multiple_working_type=40
 
 liverytype[0]=LO-revised
 
@@ -59,6 +71,9 @@ name=BR-710Middle
 engine_type=electric
 speed=120
 power=450
+# Fuel: 2557 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2557
+calibration_speed=120
 tractive_effort=78
 gear=80
 copyright=James, Rollmaterial
@@ -75,9 +90,15 @@ rolling_resistance=13
 
 weight=31
 axles=4
-cost=1512000
-runningcost=100
-fixed_cost=1260
+cost=12909054
+upgrade_cost=4518068
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 comfort[0]=0
 comfort[1]=59
 
@@ -94,6 +115,7 @@ Constraint[Prev][2]=BR-710Front
 Constraint[Next][0]=BR-710Rear
 Constraint[Next][1]=BR-710Middle
 Constraint[Next][2]=BR-710Panto
+
 
 liverytype[0]=LO-revised
 
@@ -113,6 +135,9 @@ name=BR-710Panto
 engine_type=electric
 speed=120
 power=450
+# Fuel: 2557 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2557
+calibration_speed=120
 tractive_effort=78
 gear=80
 copyright=James, Rollmaterial
@@ -129,9 +154,15 @@ rolling_resistance=13
 
 weight=36
 axles=4
-cost=1512000
-runningcost=100
-fixed_cost=1260
+cost=12909054
+upgrade_cost=4518068
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 comfort[0]=0
 comfort[1]=59
 
@@ -146,6 +177,7 @@ Constraint[Prev][1]=BR-710Middle
 
 Constraint[Next][0]=BR-710Rear
 Constraint[Next][1]=BR-710Middle
+
 
 liverytype[0]=LO-revised
 
@@ -165,6 +197,9 @@ name=BR-710Rear
 engine_type=electric
 speed=120
 power=450
+# Fuel: 2557 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2557
+calibration_speed=120
 tractive_effort=45
 gear=80
 copyright=James, Rollmaterial
@@ -182,9 +217,15 @@ air_resistance=125
 
 weight=39
 axles=4
-cost=1008000
-runningcost=50
-fixed_cost=6840
+cost=12909054
+upgrade_cost=4518068
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 comfort[0]=0
 comfort[1]=59
 sound=panos-g-class-375.wav
@@ -200,6 +241,9 @@ Constraint[Prev][1]=BR-710Panto
 
 Constraint[Next][0]=BR-710Front
 Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=40
 
 liverytype[0]=LO-revised
 

@@ -6,14 +6,23 @@ engine_type=steam
 smoke=Steam
 speed=15
 power=90
+# Fuel: 5712 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=5712
+calibration_speed=15
 freight=Passagiere
 payload[0]=0
 payload[1]=300
 weight=45
 length=8
-cost=13063680
-runningcost=26
-fixed_cost=209072
+cost=13845752
+upgrade_cost=5060672
+runningcost=0
+fixed_cost=7500
+initial_overhaul_cost=276954
+max_overhaul_cost=692386
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1820
 intro_month=5
 retire_year=1860
@@ -31,6 +40,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=WoodenPaddleSteamerMail
 Constraint[Prev][0]=none
+
+staff[7]=4
+staff[8]=4
+staff[9]=2
 
 EmptyImage[E]=./images/wooden-paddle-steamer_E.0.0
 EmptyImage[SE]=./images/wooden-paddle-steamer_SE.0.0

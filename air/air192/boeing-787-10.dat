@@ -9,6 +9,9 @@ engine_type=turbine
 speed=903
 # Power data not available - inferred from tractive force
 power=118149
+# Fuel: 7421 mL per km at 903 km/h (S: 787-10 at 10,240 km sector: 6.12 kg/km, x0.97, /0.80; GEn). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=7421
+calibration_speed=903
 tractive_effort=640
 freight=Passagiere
 # These numbers are guessed as no detailed
@@ -21,9 +24,15 @@ payload[4]=8
 weight=136.9
 #length=8
 # US$306m (2015 - Wikipedia)
-cost=70100000
-runningcost=414
-fixed_cost=118681
+cost=4026362207
+upgrade_cost=1026717906
+runningcost=0
+fixed_cost=15278837
+initial_overhaul_cost=51335845
+max_overhaul_cost=102671892
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 # This is a first flight date: the real introduction date is currently in the future
 # (as of June 2017), so should be added when known.
 intro_year=2017
@@ -46,6 +55,9 @@ range=11908
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=5
 
 EmptyImage[E]=../images/boeing-787-10_E.0.0,-64,-56
 EmptyImage[SE]=../images/boeing-787-10_SE.0.0,-32,-32

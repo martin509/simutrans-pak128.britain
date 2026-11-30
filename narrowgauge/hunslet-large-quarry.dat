@@ -7,6 +7,10 @@ speed=40
 # Extrapolated
 power=16
 # https://www.quarryhunslet.mste.co.uk/public/Bill_Harvey.php
+# Fuel: 3300 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for Hunslet 'Large Quarry' Class.
+fuel_per_km=3300
+calibration_speed=40
 tractive_effort=15
 copyright=James/jamespetts
 # Guessed - no data available
@@ -23,13 +27,22 @@ rolling_resistance=19
 # https://www.quarryhunslet.mste.co.uk/public/Bill_Harvey.php
 weight=7.7
 axles=2
-cost=1782780
-runningcost=12
-fixed_cost=17292
+cost=1249524
+upgrade_cost=437232
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=285231
+max_overhaul_cost=854077
+overhauls_before_max_cost=4
+max_distance_between_overhauls=150000
+overhaul_month_tenths=10
 sound=laurie-barclay-0-4-0.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=FR-Royal-Purple
 liverytype[1]=FR-Royal-Purple-Cream

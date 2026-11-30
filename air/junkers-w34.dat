@@ -9,6 +9,9 @@ waytype=air
 engine_type=petrol
 speed=190
 power=298
+# Fuel: 319 mL per km at 190 km/h (M: Junkers W.34, 1x300 hp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=319
+calibration_speed=190
 tractive_effort=4
 freight=Passagiere
 payload[0]=0
@@ -18,9 +21,15 @@ payload[3]=0
 payload[4]=6
 weight=1.9
 #length=8
-cost=1750000
-runningcost=15
-fixed_cost=51215
+cost=5206012
+upgrade_cost=2603006
+runningcost=0
+fixed_cost=38734
+initial_overhaul_cost=130201
+max_overhaul_cost=260402
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1926
 intro_month=7
 # Guessed
@@ -46,6 +55,9 @@ sound=planelow.wav
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+
+
 EmptyImage[E]=./images/junkers-w34_E.0.0
 EmptyImage[SE]=./images/junkers-w34_SE.0.0
 EmptyImage[S]=./images/junkers-w34_S.0.0
@@ -64,6 +76,9 @@ waytype=air
 engine_type=petrol
 speed=190
 power=298
+# Fuel: 319 mL per km at 190 km/h (M: Junkers W.34, 1x300 hp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=319
+calibration_speed=190
 tractive_effort=4
 freight=Post
 # Max. payload for cargo not given
@@ -71,9 +86,15 @@ payload[0]=0
 payload[1]=1100
 weight=1.9
 #length=8
-cost=1750000
-runningcost=15
-fixed_cost=11215
+cost=8805206
+upgrade_cost=4402603
+runningcost=0
+fixed_cost=65515
+initial_overhaul_cost=220231
+max_overhaul_cost=440260
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1926
 intro_month=7
 # Guessed
@@ -92,6 +113,9 @@ sound=planelow.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+
 
 EmptyImage[E]=./images/junkers-w34_E.0.0
 EmptyImage[SE]=./images/junkers-w34_SE.0.0

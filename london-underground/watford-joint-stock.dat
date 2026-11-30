@@ -4,6 +4,9 @@ engine_type=electric
 speed=60
 gear=80
 power=120
+# Fuel: 1500 Wh per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1500
+calibration_speed=60
 tractive_effort=27
 length=8
 copyright=James
@@ -23,9 +26,15 @@ overcrowded_capacity=64
 
 weight=27
 axles=4
-cost=1050000
-runningcost=72
-fixed_cost=6875
+cost=1023439
+upgrade_cost=358103
+runningcost=7
+fixed_cost=3861
+initial_overhaul_cost=215588
+max_overhaul_cost=307839
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 
 can_lead_from_rear=1
 bidirectional=0
@@ -43,6 +52,9 @@ Constraint[Prev][0]=WatfordJointStockRear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=WatfordJointStockMiddle
+
+driver[0]=1
+multiple_working_type=21
 
 EmptyImage[E]=./images/watford-joint-stock-lnwr.0.0
 EmptyImage[SE]=./images/watford-joint-stock-lnwr.0.1
@@ -71,9 +83,15 @@ overcrowded_capacity=96
 
 weight=17
 axles=4
-cost=650000
-runningcost=0
-fixed_cost=774
+cost=2335540
+upgrade_cost=817338
+runningcost=7
+fixed_cost=3861
+initial_overhaul_cost=215588
+max_overhaul_cost=307839
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -94,6 +112,7 @@ Constraint[Prev][2]=WatfordJointStockRear
 Constraint[Next][0]=WatfordJointStockMiddle
 Constraint[Next][1]=WatfordJointStockRear
 
+
 EmptyImage[E]=./images/watford-joint-stock-lnwr.1.0
 EmptyImage[SE]=./images/watford-joint-stock-lnwr.1.1
 EmptyImage[S]=./images/watford-joint-stock-lnwr.1.2
@@ -111,6 +130,9 @@ engine_type=electric
 speed=60
 gear=80
 power=120
+# Fuel: 1500 Wh per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1500
+calibration_speed=60
 tractive_effort=27
 length=8
 copyright=James
@@ -126,9 +148,15 @@ overcrowded_capacity=64
 
 weight=27
 axles=4
-cost=1050000
-runningcost=72
-fixed_cost=6875
+cost=1023439
+upgrade_cost=358103
+runningcost=7
+fixed_cost=3861
+initial_overhaul_cost=215588
+max_overhaul_cost=307839
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 
 can_lead_from_rear=1
 bidirectional=0
@@ -147,6 +175,10 @@ Constraint[Prev][0]=WatfordJointStockMiddle
 Constraint[Next][0]=WatfordJointStockFront
 Constraint[Next][1]=WatfordJointStockMiddle
 Constraint[Next][2]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=21
 
 EmptyImage[E]=./images/watford-joint-stock-lnwr.2.0
 EmptyImage[SE]=./images/watford-joint-stock-lnwr.2.1

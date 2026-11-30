@@ -8,6 +8,11 @@ speed=110
 # Extrapolated
 power=325
 # https://www.lner.info/locos/V/v1v3.php
+# Fuel: 12550 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNER V3 Class; coal range at full bunker about 324 km.
+fuel_per_km=12550
+calibration_speed=110
+range=324
 tractive_effort=111
 copyright=Kieron/JamesPetts
 intro_year=1939
@@ -23,14 +28,23 @@ length=7
 weight=60.0
 # https://www.lner.info/locos/V/v1v3.php
 axle_load=20
-cost=8774525
-upgrade_price=2193631
-runningcost=102
-fixed_cost=47000
+cost=8439836
+upgrade_cost=2742896
+upgrade_price=2742896
+runningcost=28
+fixed_cost=9210
+initial_overhaul_cost=267669
+max_overhaul_cost=802804
+overhauls_before_max_cost=2
+max_distance_between_overhauls=107021
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNER-Standard
 liverytype[1]=WW2-Austerity

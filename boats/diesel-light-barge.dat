@@ -7,13 +7,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 714 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=714
+calibration_speed=8
 freight=Kohle
 payload=65
 weight=15
 length=8
-cost=265000
-runningcost=10
-fixed_cost=16110
+cost=2058989
+upgrade_cost=918471
+runningcost=0
+fixed_cost=1115
+initial_overhaul_cost=41180
+max_overhaul_cost=102949
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1949
 intro_month=3
 
@@ -28,6 +37,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=1
 
 EmptyImage[E]=./images/diesel-light-barge-bw.1.4
 EmptyImage[SE]=./images/diesel-light-barge-bw.1.5
@@ -98,13 +110,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 714 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=714
+calibration_speed=8
 freight=Bretter
 payload=65
 weight=15
 length=8
-cost=265000
-runningcost=10
-fixed_cost=16110
+cost=2058989
+upgrade_cost=918471
+runningcost=0
+fixed_cost=1115
+initial_overhaul_cost=41180
+max_overhaul_cost=102949
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1949
 intro_month=3
 
@@ -119,6 +140,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=1
 
 EmptyImage[E]=./images/diesel-light-barge-bw.1.4
 EmptyImage[SE]=./images/diesel-light-barge-bw.1.5
@@ -159,13 +183,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 714 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=714
+calibration_speed=8
 freight=vegetables
 payload=65
 weight=15
 length=8
-cost=265000
-runningcost=10
-fixed_cost=16110
+cost=2058989
+upgrade_cost=642929
+runningcost=0
+fixed_cost=1114
+initial_overhaul_cost=40978
+max_overhaul_cost=103151
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1949
 intro_month=3
 
@@ -180,6 +213,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=1
 
 EmptyImage[E]=./images/diesel-light-barge-bw.1.4
 EmptyImage[SE]=./images/diesel-light-barge-bw.1.5
@@ -209,13 +245,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 714 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=714
+calibration_speed=8
 freight=fish
 payload=65
 weight=15
 length=8
-cost=265000
-runningcost=10
-fixed_cost=16110
+cost=2058989
+upgrade_cost=375463
+runningcost=0
+fixed_cost=1113
+initial_overhaul_cost=41180
+max_overhaul_cost=103555
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1949
 intro_month=3
 
@@ -230,6 +275,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=1
 
 EmptyImage[E]=./images/diesel-light-barge-bw.1.4
 EmptyImage[SE]=./images/diesel-light-barge-bw.1.5
@@ -254,18 +302,27 @@ obj=vehicle
 name=LightweightDieselBargeOil
 copyright=Jamespetts
 waytype=water
-engine_type=steam
+engine_type=diesel
 smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 714 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=714
+calibration_speed=8
 freight=Oel
 payload=65
 weight=15
 length=8
-cost=265000
-runningcost=4
-fixed_cost=16110
+cost=2058989
+upgrade_cost=1802625
+runningcost=0
+fixed_cost=1115
+initial_overhaul_cost=41180
+max_overhaul_cost=102949
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1949
 intro_month=3
 
@@ -280,6 +337,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=1
 
 EmptyImage[E]=./images/diesel-light-barge-bw.1.4
 EmptyImage[SE]=./images/diesel-light-barge-bw.1.5
@@ -309,13 +369,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 714 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=714
+calibration_speed=8
 freight=livestock
 payload=65
 weight=15
 length=8
-cost=265000
-runningcost=10
-fixed_cost=16110
+cost=2058989
+upgrade_cost=110015
+runningcost=0
+fixed_cost=1115
+initial_overhaul_cost=41180
+max_overhaul_cost=102949
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1949
 intro_month=3
 
@@ -330,6 +399,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=1
 
 EmptyImage[E]=./images/diesel-light-barge-bw.1.4
 EmptyImage[SE]=./images/diesel-light-barge-bw.1.5

@@ -15,15 +15,24 @@ overcrowded_capacity=6
 speed=50
 # 85HP - Townsin p. 41
 power=63
+# Fuel: 250 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=250
+calibration_speed=50
 tractive_effort=9
 gear=50
 # Guessed to be slightly lighter than
 # CLG6
 weight=6.9
-length=6
-cost=1261000
-runningcost=60
-fixed_cost=8500
+length=5
+cost=3266122
+upgrade_cost=1633061
+runningcost=18
+fixed_cost=1288
+initial_overhaul_cost=118695
+max_overhaul_cost=237389
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 # Townsin p. 85
 intro_year=1952
 intro_month=10
@@ -40,6 +49,9 @@ max_loading_time=120
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Birmingham-Corporation
 liverytype[1]=Bradford-standard

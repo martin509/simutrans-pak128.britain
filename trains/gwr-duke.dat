@@ -9,6 +9,11 @@ speed=127
 power=229
 # Calculated using figures from:https://en.wikipedia.org/wiki/GWR_3252_Class
 # Loss factor set to 0.8.
+# Fuel: 8600 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 3252 'Duke' Class; coal range at full bunker about 531 km.
+fuel_per_km=8600
+calibration_speed=127
+range=531
 tractive_effort=71
 copyright=James/JamesPetts
 intro_year=1895
@@ -26,9 +31,15 @@ upgrade[0]=gwr-duke-superheated
 weight=46.7
 # https://en.wikipedia.org/wiki/GWR_3252_Class
 axle_load=15
-cost=7882560
-runningcost=105
-fixed_cost=31695
+cost=5888305
+upgrade_cost=2060806
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493552
+max_overhaul_cost=1481261
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=nick-parry-gwr-city-class.wav
 
 Constraint[Next][0]=GWR-dean-tender
@@ -49,6 +60,9 @@ Constraint[Next][0]=GWR-dean-tender
 # some contexts, such as in scripting, the numbers are reported as -1 the
 # above numbers, so that the lowest layer number is 0, not 1. The above 
 # numbers assume that the lowest numbered layer is 1.
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

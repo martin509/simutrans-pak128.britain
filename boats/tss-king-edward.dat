@@ -7,6 +7,9 @@ smoke=Steam
 sound=ship-horn_a.wav
 speed=38
 power=1827
+# Fuel: 46450 g per km at 38 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=46450
+calibration_speed=38
 freight=Passagiere
 payload[0]=0
 payload[1]=1286
@@ -14,9 +17,15 @@ payload[2]=0
 payload[3]=650
 weight=550
 length=12
-cost=74000000
-runningcost=114
-fixed_cost=630833
+cost=75453170
+upgrade_cost=32649106
+runningcost=0
+fixed_cost=24787
+initial_overhaul_cost=915241
+max_overhaul_cost=2287900
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1901
 intro_month=5
 retire_year=1933
@@ -38,6 +47,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=TSSKingEdwardMail
 Constraint[Prev][0]=none
+
+staff[7]=11
+staff[8]=20
+staff[9]=9
 
 EmptyImage[E]=./images/tss-king-edward_E.0.0
 EmptyImage[SE]=./images/tss-king-edward_SE.0.0

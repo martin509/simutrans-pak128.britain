@@ -15,16 +15,25 @@ speed=32
 # means that it will have been based on inaccurate assumptions.
 # It requires multiplying by approx. 1.3: see: http://www.austin7.org/Other%20Articles/RAC%20HP%20Rating/
 power=40
+# Fuel: 500 mL per km at 32 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=500
+calibration_speed=32
 tractive_effort=5
 gear=50
 # Guessed
 weight=3.9
 axles=2
-length=3
-cost=235000
-runningcost=40
+length=4
+cost=1249524
+upgrade_cost=624762
+runningcost=34
 # No conductor - 20 seats
-fixed_cost=7000
+fixed_cost=2471
+initial_overhaul_cost=99518
+max_overhaul_cost=99518
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1926
 intro_month=5
 # Actually only built until 1928, but allow this later until the introduction of the Leyland Cub
@@ -39,6 +48,9 @@ max_loading_time=80
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Sheffield-dark

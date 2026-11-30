@@ -7,14 +7,23 @@ smoke=Steam
 sound=ship-horn_b.wav
 speed=15
 power=55
+# Fuel: 2419 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=2419
+calibration_speed=15
 freight=Passagiere
 payload[0]=0
 payload[1]=40
 weight=29
 length=8
-cost=8709120
-runningcost=16
-fixed_cost=22048
+cost=3406375
+upgrade_cost=676237
+runningcost=0
+fixed_cost=1845
+initial_overhaul_cost=68027
+max_overhaul_cost=170371
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1812
 intro_month=5
 retire_year=1840
@@ -33,6 +42,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=PSCometMail
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=4
 
 EmptyImage[E]=./images/ps-comet_E.0.0
 EmptyImage[SE]=./images/ps-comet_SE.0.0

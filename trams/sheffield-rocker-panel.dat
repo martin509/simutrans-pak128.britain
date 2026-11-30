@@ -6,6 +6,9 @@ gear=80
 # http://en.wikipedia.org/wiki/Tramcars_of_the_Sheffield_Tramway
 # These use 2x. 40hp motors. 80hp = 60kW
 power=60
+# Fuel: 2344 Wh per km at 32 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2344
+calibration_speed=32
 tractive_effort=36
 copyright=James/jamespetts
 intro_year=1918
@@ -20,9 +23,15 @@ is_tall=1
 
 weight=15.7
 axles=2
-cost=397500
-runningcost=36
-fixed_cost=6331
+cost=1614893
+upgrade_cost=355277
+runningcost=9
+fixed_cost=1796
+initial_overhaul_cost=81552
+max_overhaul_cost=174610
+overhauls_before_max_cost=3
+max_distance_between_overhauls=96000
+overhaul_month_tenths=4
 sound=tom-tait-tram.wav
 
 can_lead_from_rear=1
@@ -37,6 +46,9 @@ max_loading_time=66
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Sheffield-dark
 liverytype[1]=Sheffield-light

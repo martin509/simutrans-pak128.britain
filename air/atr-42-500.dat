@@ -5,15 +5,24 @@ waytype=air
 engine_type=turbine
 speed=450
 power=3580
+# Fuel: 1418 mL per km at 450 km/h (S: ATR 42-500 at 560 km sector: 1.26 kg/km, x0.90 climb corr). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1418
+calibration_speed=450
 tractive_effort=29
 freight=Passagiere
 payload[0]=0
 payload[1]=48
 weight=14
 #length=8
-cost=11000000
-runningcost=14
-fixed_cost=57639
+cost=170902145
+upgrade_cost=85451073
+runningcost=0
+fixed_cost=1271617
+initial_overhaul_cost=4272604
+max_overhaul_cost=8545208
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1994
 intro_month=9
 comfort[0]=0
@@ -32,6 +41,9 @@ range=1555
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=1
 
 EmptyImage[E]=images/ATR_42_500_TitanAirways.0.2
 EmptyImage[SE]=images/ATR_42_500_TitanAirways.0.1

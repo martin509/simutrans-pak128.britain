@@ -5,6 +5,9 @@ smoke=Diesel-heavy
 # Gearing did not well restrict speed, exceeded 100mph numerous times, restricted later to 90mph due to track wear
 speed=145
 power=1692
+# Fuel: 2708 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2708
+calibration_speed=145
 gear=50
 tractive_effort=214
 copyright=Junna/Cake
@@ -18,9 +21,15 @@ payload=0
 length=11
 weight=79
 axles=4
-cost=1620000
-runningcost=1692
-fixed_cost=11688
+cost=41904464
+upgrade_cost=14666461
+runningcost=33
+fixed_cost=13979
+initial_overhaul_cost=3392083
+max_overhaul_cost=3392083
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 
 increase_maintenance_after_years=23
 rolling_resistance=13
@@ -31,6 +40,9 @@ bidirectional=1
 # White Diamond
 Constraint[Prev][0]=BR-Class42
 Constraint[Prev][1]=none
+
+driver[0]=1
+multiple_working_type=6
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Blue

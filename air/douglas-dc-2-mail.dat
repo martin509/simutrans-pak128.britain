@@ -5,6 +5,9 @@ waytype=air
 engine_type=petrol
 speed=300
 power=946
+# Fuel: 1123 mL per km at 300 km/h (M: DC-2, 2x875 hp Cyclone). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1123
+calibration_speed=300
 tractive_effort=11
 #gear=1
 freight=Post
@@ -13,9 +16,15 @@ payload[0]=0
 payload[1]=1800
 weight=7
 #length=8
-cost=2000000
-runningcost=47
-fixed_cost=11389
+cost=25101499
+upgrade_cost=12550749
+runningcost=0
+fixed_cost=186769
+initial_overhaul_cost=627588
+max_overhaul_cost=1255176
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1934
 intro_month=5
 retire_year=1939
@@ -34,6 +43,8 @@ range=1750
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=images/Douglas_DC2_Mail.0.2
 EmptyImage[SE]=images/Douglas_DC2_Mail.0.1

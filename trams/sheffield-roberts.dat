@@ -6,6 +6,9 @@ gear=80
 # http://en.wikipedia.org/wiki/Tramcars_of_the_Sheffield_Tramway
 # 2x 65hp motors; 130hp = 97kW
 power=97
+# Fuel: 1756 Wh per km at 65 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1756
+calibration_speed=65
 tractive_effort=42
 copyright=James
 intro_year=1950
@@ -18,9 +21,15 @@ payload=62
 overcrowded_capacity=7
 weight=16
 axles=2
-cost=635000
-runningcost=19
-fixed_cost=6529
+cost=5101044
+upgrade_cost=1122149
+runningcost=22
+fixed_cost=4542
+initial_overhaul_cost=163508
+max_overhaul_cost=348211
+overhauls_before_max_cost=2
+max_distance_between_overhauls=144000
+overhaul_month_tenths=5
 
 is_tall=1
 sound=tom-tait-tram.wav
@@ -36,6 +45,9 @@ max_loading_time=62
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 EmptyImage[E]=./images/sheffield-roberts_E.0.0
 EmptyImage[SE]=./images/sheffield-roberts_SE.0.0

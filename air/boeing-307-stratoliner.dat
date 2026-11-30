@@ -8,6 +8,9 @@ waytype=air
 engine_type=petrol
 speed=346
 power=2952
+# Fuel: 1927 mL per km at 346 km/h (M: Boeing 307 Stratoliner, 4x1,100 hp Cyclone). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1927
+calibration_speed=346
 tractive_effort=22
 freight=Passagiere
 # Payload: 5.4t
@@ -18,9 +21,15 @@ payload[3]=0
 payload[4]=33
 weight=15.9
 #length=8
-cost=7700000
-runningcost=131
-fixed_cost=55347
+cost=102973969
+upgrade_cost=38623202
+runningcost=0
+fixed_cost=574760
+initial_overhaul_cost=1931211
+max_overhaul_cost=3862421
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1940
 intro_month=7
 retire_year=1949
@@ -44,6 +53,9 @@ sound=laxspotter97-boeing-b-17.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
+staff[11]=2
 
 EmptyImage[E]=./images/boeing-307-stratoliner_E.0.0
 EmptyImage[SE]=./images/boeing-307-stratoliner_SE.0.0

@@ -14,6 +14,11 @@ speed=160
 # gradient. 577.84kW assuming on the level, + 108.87kW for gradient
 power=687
 # http://en.wikipedia.org/wiki/LNER_Class_A4
+# Fuel: 16270 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNER A4 Class; coal range at full bunker about 498 km.
+fuel_per_km=16270
+calibration_speed=160
+range=498
 tractive_effort=158
 copyright=Kieron
 intro_year=1935
@@ -29,15 +34,24 @@ weight=104.6
 axle_load=22
 # Three cylinders
 way_wear_factor=143825
-cost=11088000
-runningcost=395
-fixed_cost=63100
+cost=13404876
+upgrade_cost=5329956
+runningcost=27
+fixed_cost=8653
+initial_overhaul_cost=338926
+max_overhaul_cost=1016575
+overhauls_before_max_cost=2
+max_distance_between_overhauls=139391
+overhaul_month_tenths=15
 sound=the-mart-ban-lner-a4.wav
 air_resistance=108
 increase_maintenance_after_years=12
 years_before_maintenance_max_reached=12
 
 Constraint[Next][0]=LNER-A4-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNER-Silver-Jubilee
 liverytype[1]=LNER-Cornoation

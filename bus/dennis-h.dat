@@ -11,15 +11,24 @@ overcrowded_capacity=3
 speed=32
 # Same engine as the E - see Baldwin p. 37
 power=52
+# Fuel: 480 mL per km at 32 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=480
+calibration_speed=32
 tractive_effort=7
 gear=50
 # Guessed
 weight=9.0
 axles=2
 length=5
-cost=501000
-runningcost=57
-fixed_cost=9010
+cost=2321409
+upgrade_cost=1160705
+runningcost=42
+fixed_cost=3060
+initial_overhaul_cost=123337
+max_overhaul_cost=123337
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1927
 intro_month=1
 retire_year=1930
@@ -34,6 +43,9 @@ max_loading_time=104
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Tilling-standard

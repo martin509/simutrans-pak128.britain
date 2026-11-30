@@ -7,6 +7,10 @@ speed=55
 power=86
 # Calculated from data from Ahrons, p. 81
 # Loss factor set at 0.7, assumed 100lbs boiler pressure. 
+# Fuel: 12990 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR Sharp goods.
+fuel_per_km=12990
+calibration_speed=55
 tractive_effort=46
 copyright=James/jamespetts
 intro_year=1846
@@ -24,14 +28,23 @@ way_wear_factor=53971
 # Weight taken from Ahrons, p. 81
 weight=26
 axles=3
-cost=7725912
-runningcost=140
-fixed_cost=34730
+cost=3558821
+upgrade_cost=1245486
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=266054
+max_overhaul_cost=797152
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=LNWR-Bloomer-Tender
 
 # TODO: Also add MS&LR livery when that company is added, as these worked for both concerns.
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Early
 liverytype[1]=LNWR-Black

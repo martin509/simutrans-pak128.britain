@@ -5,6 +5,9 @@ waytype=air
 engine_type=petrol
 speed=507
 power=6714
+# Fuel: 3767 mL per km at 507 km/h (M: DC-6B, 4x2,500 hp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3767
+calibration_speed=507
 tractive_effort=48
 freight=Passagiere
 #payload=12.8t
@@ -15,9 +18,15 @@ payload[3]=89
 payload[4]=0
 weight=32.9
 #length=8
-cost=11000000
-runningcost=269
-fixed_cost=57639
+cost=228868106
+upgrade_cost=104219161
+runningcost=0
+fixed_cost=1550910
+initial_overhaul_cost=5211059
+max_overhaul_cost=10421916
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1952
 intro_month=1
 retire_year=1958
@@ -38,6 +47,9 @@ sound=kubanskiloewe-dc-6.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
+staff[11]=2
 
 EmptyImage[E]=./images/Douglas_DC6B_BritishEagleAirways.0.2
 EmptyImage[SE]=./images/Douglas_DC6B_BritishEagleAirways.0.1

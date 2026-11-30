@@ -10,15 +10,24 @@ overcrowded_capacity=0
 speed=20
 # Guessed
 power=18
+# Fuel: 300 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=20
 tractive_effort=3
 gear=50
 # Guessed
 weight=3.3
 axles=2
 length=3
-cost=109000
-runningcost=19
-fixed_cost=5058
+cost=1211170
+upgrade_cost=605585
+runningcost=35
+fixed_cost=2523
+initial_overhaul_cost=101738
+max_overhaul_cost=101738
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1920
 intro_month=3
 retire_year=1927
@@ -33,6 +42,9 @@ max_loading_time=80
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=General

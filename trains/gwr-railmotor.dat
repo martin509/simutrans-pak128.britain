@@ -10,6 +10,11 @@ smoke=Steam
 power=130
 # Calculated from data given here: https://www.rmweb.co.uk/community/index.php?/topic/150503-gwr-railmotors-grate-area/&tab=comments#comment-3789872
 # Loss factor given of 0.8
+# Fuel: 5290 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR railmotor; coal range at full bunker about 144 km.
+fuel_per_km=5290
+calibration_speed=90
+range=144
 tractive_effort=61
 speed=90
 copyright=JamesPetts
@@ -30,9 +35,15 @@ length=11
 weight=39.4
 # Guessed - but the weight would not sit evenly on all axles (which would give 9.85t). 
 axle_load=11
-cost=1715000
-runningcost=62
-fixed_cost=18500
+cost=4388473
+upgrade_cost=1535965
+runningcost=6
+fixed_cost=2549
+initial_overhaul_cost=142111
+max_overhaul_cost=203073
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=10
 sound=laurie-gwr-railmotor.wav
 
 can_lead_from_rear=1
@@ -46,6 +57,8 @@ upgrade[0]=gwr-churchward-autotrailer
 # Not very comfortable - bench seats
 comfort[0]=0
 comfort[1]=62
+
+staff[2]=1
 
 liverytype[0]=GWR-two-tone
 liverytype[1]=GWR-overall-brown

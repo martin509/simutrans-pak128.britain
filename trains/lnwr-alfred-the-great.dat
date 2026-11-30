@@ -8,6 +8,10 @@ speed=142
 # Extrapolated
 power=259
 # Tractive effort from Wikipedia: http://en.wikipedia.org/wiki/LNWR_Alfred_the_Great_Class
+# Fuel: 9680 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR Alfred the Great.
+fuel_per_km=9680
+calibration_speed=142
 tractive_effort=136
 copyright=James/jamespetts
 intro_year=1901
@@ -26,13 +30,22 @@ way_wear_factor=68750
 # Weight from Wikipedia: http://en.wikipedia.org/wiki/LNWR_Alfred_the_Great_Class
 weight=55
 axle_load=16
-cost=8600000
-runningcost=112
-fixed_cost=31167
+cost=7049009
+upgrade_cost=2467153
+runningcost=15
+fixed_cost=4794
+initial_overhaul_cost=497185
+max_overhaul_cost=1491556
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=17
 years_before_maintenance_max_reached=21
 upgrade[0]=LNWR-Renown
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard

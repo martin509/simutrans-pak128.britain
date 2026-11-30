@@ -5,6 +5,9 @@ waytype=air
 engine_type=petrol
 speed=254
 power=2659
+# Fuel: 1746 mL per km at 254 km/h (M: Bristol 170 Freighter, 2x Bristol Hercules). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1746
+calibration_speed=254
 tractive_effort=38
 freight=Autos
 # This is actually a passenger/car transport, not a transporter
@@ -15,9 +18,15 @@ freight=Autos
 payload=3
 weight=14.4
 #length=8
-cost=3600000
-runningcost=106
-fixed_cost=22500
+cost=5880230
+upgrade_cost=2940115
+runningcost=0
+fixed_cost=45257
+initial_overhaul_cost=146955
+max_overhaul_cost=294112
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1946
 intro_month=4
 retire_year=1958
@@ -37,6 +46,8 @@ sound=ylearkisto-dc-3.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/Bristol_Type170_Mk32_Cargo.0.2
 EmptyImage[SE]=./images/Bristol_Type170_Mk32_Cargo.0.1
@@ -56,15 +67,24 @@ waytype=air
 engine_type=petrol
 speed=254
 power=2659
+# Fuel: 1746 mL per km at 254 km/h (M: Bristol 170 Freighter, 2x Bristol Hercules). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1746
+calibration_speed=254
 tractive_effort=38
 freight=Bucher
 #payload=5.45t
 payload=8
 weight=14.4
 #length=8
-cost=3600000
-runningcost=106
-fixed_cost=12500
+cost=13760910
+upgrade_cost=6880455
+runningcost=0
+fixed_cost=105939
+initial_overhaul_cost=343972
+max_overhaul_cost=688146
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1946
 intro_month=4
 retire_year=1958
@@ -84,6 +104,8 @@ sound=ylearkisto-dc-3.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/Bristol_Type170_Mk32_Cargo.0.2
 EmptyImage[SE]=./images/Bristol_Type170_Mk32_Cargo.0.1
@@ -103,15 +125,24 @@ waytype=air
 engine_type=petrol
 speed=254
 power=2659
+# Fuel: 1746 mL per km at 254 km/h (M: Bristol 170 Freighter, 2x Bristol Hercules). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1746
+calibration_speed=254
 tractive_effort=38
 freight=fish
 #payload=5.45t
 payload=13
 weight=14.4
 #length=8
-cost=3600000
-runningcost=106
-fixed_cost=12500
+cost=20963334
+upgrade_cost=10481667
+runningcost=0
+fixed_cost=161382
+initial_overhaul_cost=524033
+max_overhaul_cost=1048066
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1946
 intro_month=4
 retire_year=1958
@@ -131,6 +162,8 @@ sound=ylearkisto-dc-3.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/Bristol_Type170_Mk32_Cargo.0.2
 EmptyImage[SE]=./images/Bristol_Type170_Mk32_Cargo.0.1

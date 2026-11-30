@@ -12,14 +12,24 @@ payload=60
 overcrowded_capacity=4
 speed=48
 power=60
+# Fuel: 1300 Wh per km at 48 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=1300
+calibration_speed=48
 tractive_effort=22
 gear=80
 weight=8.5
 axles=3
+length=5
 # £2,098 in 1929 (Nottingham Corp.)
-cost=124000
-runningcost=35
-fixed_cost=4600
+cost=3619708
+upgrade_cost=1485702
+runningcost=41
+fixed_cost=3023
+initial_overhaul_cost=121924
+max_overhaul_cost=121924
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1929
 intro_month=10
 retire_year=1932
@@ -34,6 +44,9 @@ max_loading_time=120
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Bradford-standard
 liverytype[1]=Teesside-standard

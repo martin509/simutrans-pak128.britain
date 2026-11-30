@@ -9,14 +9,23 @@ waytype=air
 engine_type=turbine
 speed=833
 power=11340
+# Fuel: 1744 mL per km at 833 km/h (S: ERJ-145 at 1,107 km sector: 1.55 kg/km, x0.90, /0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1744
+calibration_speed=833
 tractive_effort=63
 freight=Passagiere
 payload=50
 weight=12.1
 #length=8
-cost=30000000
-runningcost=45
-fixed_cost=70833
+cost=319449899
+upgrade_cost=167769252
+runningcost=0
+fixed_cost=2496607
+initial_overhaul_cost=8388564
+max_overhaul_cost=16776925
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1997
 intro_month=4
 # No replacements
@@ -39,6 +48,9 @@ sound=bigpickle51-jet-takeoff.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=1
 
 EmptyImage[E]=./images/erj-145_E.0.0
 EmptyImage[SE]=./images/erj-145_SE.0.0

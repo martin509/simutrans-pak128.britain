@@ -10,6 +10,10 @@ speed=80
 power=37
 # Calculated from data from Ahrons, pp. 22-4
 # Loss factor set at 0.5
+# Fuel: 7420 g of coke per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMR Patentee.
+fuel_per_km=7420
+calibration_speed=80
 tractive_effort=5
 copyright=James
 intro_year=1833
@@ -28,14 +32,23 @@ way_wear_factor=28453
 weight=10.5
 # http://www.steamlocomotive.com/locobase.php?country=Great_Britain&wheel=2-2-2&railroad=lm
 axle_load=4
-cost=7257600
-runningcost=95
-fixed_cost=26080
+cost=1631042
+upgrade_cost=570865
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 years_before_maintenance_max_reached=70
 increase_maintenance_after_years=25
 
 Constraint[Next][0]=LMR-Patentee-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./carriages/lmr-patentee_E.0.0
 EmptyImage[SE]=./carriages/lmr-patentee_SE.0.0

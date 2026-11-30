@@ -7,13 +7,22 @@ smoke=Diesel
 speed=8
 power=30
 #gear=1200
+# Fuel: 500 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=500
+calibration_speed=8
 freight=Kohle
 payload=25
 weight=10
 length=8
-cost=250000
-runningcost=6
-fixed_cost=16174
+cost=754963
+upgrade_cost=353258
+runningcost=0
+fixed_cost=409
+initial_overhaul_cost=15140
+max_overhaul_cost=37748
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1920
 intro_month=1
 
@@ -48,6 +57,9 @@ Constraint[Next][15]=WoodenHullUnpoweredNarrowboatLong
 Constraint[Next][16]=WoodenHullUnpoweredNarrowboatPiece
 Constraint[Next][17]=WoodenHullUnpoweredNarrowboatCool
 Constraint[Next][18]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard
@@ -175,13 +187,22 @@ smoke=Diesel
 speed=8
 power=30
 #gear=1200
+# Fuel: 500 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=500
+calibration_speed=8
 freight=Bretter
 payload=25
 weight=10
 length=8
-cost=250000
-runningcost=6
-fixed_cost=16174
+cost=754963
+upgrade_cost=353258
+runningcost=0
+fixed_cost=409
+initial_overhaul_cost=15140
+max_overhaul_cost=37748
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1920
 intro_month=1
 
@@ -216,6 +237,9 @@ Constraint[Next][15]=WoodenHullUnpoweredNarrowboatLong
 Constraint[Next][16]=WoodenHullUnpoweredNarrowboatPiece
 Constraint[Next][17]=WoodenHullUnpoweredNarrowboatCool
 Constraint[Next][18]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard
@@ -305,13 +329,22 @@ smoke=Diesel
 speed=8
 power=30
 #gear=1200
+# Fuel: 500 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=500
+calibration_speed=8
 freight=vegetables
 payload=25
 weight=10
 length=8
-cost=250000
-runningcost=6
-fixed_cost=16174
+cost=754963
+upgrade_cost=247281
+runningcost=0
+fixed_cost=410
+initial_overhaul_cost=15140
+max_overhaul_cost=37546
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1920
 intro_month=1
 
@@ -346,6 +379,9 @@ Constraint[Next][15]=WoodenHullUnpoweredNarrowboatLong
 Constraint[Next][16]=WoodenHullUnpoweredNarrowboatPiece
 Constraint[Next][17]=WoodenHullUnpoweredNarrowboatCool
 Constraint[Next][18]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard
@@ -378,13 +414,22 @@ smoke=Diesel
 speed=8
 power=30
 #gear=1200
+# Fuel: 500 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=500
+calibration_speed=8
 freight=fish
 payload=25
 weight=10
 length=8
-cost=250000
-runningcost=6
-fixed_cost=16174
+cost=754963
+upgrade_cost=144331
+runningcost=0
+fixed_cost=410
+initial_overhaul_cost=15140
+max_overhaul_cost=37546
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1920
 intro_month=1
 
@@ -419,6 +464,9 @@ Constraint[Next][15]=WoodenHullUnpoweredNarrowboatLong
 Constraint[Next][16]=WoodenHullUnpoweredNarrowboatPiece
 Constraint[Next][17]=WoodenHullUnpoweredNarrowboatCool
 Constraint[Next][18]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard
@@ -446,18 +494,27 @@ obj=vehicle
 name=DieselNarrowboatOil
 copyright=Jamespetts
 waytype=water
-engine_type=steam
+engine_type=diesel
 smoke=Diesel
 speed=8
 power=30
 #gear=1200
+# Fuel: 500 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=500
+calibration_speed=8
 freight=Oel
 payload=25
 weight=10
 length=8
-cost=250000
-runningcost=3
-fixed_cost=16104
+cost=754963
+upgrade_cost=691376
+runningcost=0
+fixed_cost=409
+initial_overhaul_cost=15140
+max_overhaul_cost=37748
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1920
 intro_month=1
 
@@ -492,6 +549,9 @@ Constraint[Next][15]=WoodenHullUnpoweredNarrowboatLong
 Constraint[Next][16]=WoodenHullUnpoweredNarrowboatPiece
 Constraint[Next][17]=WoodenHullUnpoweredNarrowboatCool
 Constraint[Next][18]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard
@@ -524,13 +584,22 @@ smoke=Diesel
 speed=8
 power=30
 #gear=1200
+# Fuel: 500 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=500
+calibration_speed=8
 freight=livestock
 payload=25
 weight=10
 length=8
-cost=250000
-runningcost=6
-fixed_cost=16174
+cost=754963
+upgrade_cost=42391
+runningcost=0
+fixed_cost=401
+initial_overhaul_cost=15140
+max_overhaul_cost=39565
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1920
 intro_month=1
 
@@ -565,6 +634,9 @@ Constraint[Next][15]=WoodenHullUnpoweredNarrowboatLong
 Constraint[Next][16]=WoodenHullUnpoweredNarrowboatPiece
 Constraint[Next][17]=WoodenHullUnpoweredNarrowboatCool
 Constraint[Next][18]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard

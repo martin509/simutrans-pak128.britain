@@ -6,6 +6,10 @@ speed=100
 # Extrapolated
 power=267
 # http://en.wikipedia.org/wiki/LB%26SCR_C2_class
+# Fuel: 9140 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR B2x Class.
+fuel_per_km=9140
+calibration_speed=100
 tractive_effort=85
 copyright=Kieron/JamesPetts
 intro_year=1908
@@ -23,14 +27,23 @@ bidirectional=0
 # http://en.wikipedia.org/wiki/LB%26SCR_C2_class
 weight=45.7
 axles=3
-cost=3020000
-upgrade_price=1300000
-runningcost=106
-fixed_cost=26517
+cost=5833802
+upgrade_cost=1895885
+upgrade_price=1895885
+runningcost=17
+fixed_cost=5472
+initial_overhaul_cost=281193
+max_overhaul_cost=843782
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 available_only_as_upgrade=1
 
 Constraint[Next][0]=LBSCR-C2-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Marsh
 liverytype[1]=SR-Olive-Green

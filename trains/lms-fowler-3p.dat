@@ -5,6 +5,11 @@ smoke=Steam
 speed=110
 # Extrapolated
 power=262
+# Fuel: 10390 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS Fowler 3P; coal range at full bunker about 289 km.
+fuel_per_km=10390
+calibration_speed=110
+range=289
 tractive_effort=98
 copyright=Kieron/JamesPetts
 intro_year=1930
@@ -18,9 +23,15 @@ length=7
 
 weight=67
 axle_load=15
-cost=2826214
-runningcost=131
-fixed_cost=26355
+cost=7696985
+upgrade_cost=2693844
+runningcost=25
+fixed_cost=7990
+initial_overhaul_cost=305215
+max_overhaul_cost=915039
+overhauls_before_max_cost=2
+max_distance_between_overhauls=130000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=23
 years_before_maintenance_max_reached=12
@@ -28,6 +39,9 @@ years_before_maintenance_max_reached=12
 can_lead_from_rear=0
 bidirectional=1
 upgrade[0]=LMS-Fowler-3P-Tank-Push-Pull
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early
@@ -60,6 +74,10 @@ smoke=Steam
 speed=110
 # Extrapolated
 power=154
+# Fuel: 11500 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for MR 133 Class.
+fuel_per_km=11500
+calibration_speed=110
 tractive_effort=98
 copyright=Kieron/JamesPetts
 intro_year=1930
@@ -73,16 +91,25 @@ length=7
 
 weight=67
 axle_load=15
-cost=3006214
-upgrade_price=49000
-runningcost=77
-fixed_cost=26505
+cost=7107549
+upgrade_cost=2309903
+upgrade_price=2309903
+runningcost=25
+fixed_cost=7990
+initial_overhaul_cost=305215
+max_overhaul_cost=915039
+overhauls_before_max_cost=2
+max_distance_between_overhauls=130000
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=5
 years_before_maintenance_max_reached=12
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early

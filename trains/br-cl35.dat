@@ -5,6 +5,9 @@ smoke=Diesel-heavy
 speed=145
 gear=50
 power=1305
+# Fuel: 2088 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2088
+calibration_speed=145
 tractive_effort=207
 copyright=Kieron
 intro_year=1961
@@ -19,9 +22,15 @@ rolling_resistance=13
 
 weight=74
 axles=4
-cost=7056000
-runningcost=653
-fixed_cost=14900
+cost=33264784
+upgrade_cost=11642574
+runningcost=21
+fixed_cost=15745
+initial_overhaul_cost=4408659
+max_overhaul_cost=4408659
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=8
 sound=treacher-rail-class-35.wav
 increase_maintenance_after_years=11
 
@@ -31,6 +40,9 @@ bidirectional=1
 # Yellow triangle
 Constraint[Prev][0]=BR-Class35
 Constraint[Prev][1]=none
+
+driver[0]=1
+multiple_working_type=7
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

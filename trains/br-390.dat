@@ -3,6 +3,9 @@ name=BR-390FrontCab
 engine_type=electric
 speed=225
 power=855
+# Fuel: 3000 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3000
+calibration_speed=225
 tractive_effort=34
 gear=80
 copyright=Kieron
@@ -24,9 +27,15 @@ rolling_resistance=13
 
 weight=54
 axles=4
-cost=2785000
-runningcost=128
-fixed_cost=8321
+cost=22842666
+upgrade_cost=7994933
+runningcost=31
+fixed_cost=21915
+initial_overhaul_cost=1223080
+max_overhaul_cost=1747315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=treacher-rail-class-390.wav
 
 can_lead_from_rear=1
@@ -42,9 +51,13 @@ comfort[2]=0
 comfort[3]=135
 air_resistance=108
 
-Constraint[Prev][0]=none
+Constraint[Prev][0]=BR-390RearCab
+Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-390FrontCoach
+
+driver[0]=1
+multiple_working_type=58
 
 EmptyImage[E]=./railcars/br-390-virgin.0.0
 EmptyImage[SE]=./railcars/br-390-virgin.0.1
@@ -62,6 +75,9 @@ name=BR-390FrontCoach
 engine_type=electric
 speed=225
 power=855
+# Fuel: 3000 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3000
+calibration_speed=225
 gear=80
 tractive_effort=34
 copyright=Kieron
@@ -81,9 +97,15 @@ brake_force=40
 
 weight=53
 axles=4
-cost=1200000
-runningcost=128
-fixed_cost=7000
+cost=22842666
+upgrade_cost=7994933
+runningcost=31
+fixed_cost=21915
+initial_overhaul_cost=1223080
+max_overhaul_cost=1747315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -100,6 +122,7 @@ comfort[3]=135
 Constraint[Prev][0]=BR-390FrontCab
 
 Constraint[Next][0]=BR-390FrontPantograph
+
 
 EmptyImage[E]=./railcars/br-390-virgin.1.0
 EmptyImage[SE]=./railcars/br-390-virgin.1.1
@@ -135,9 +158,15 @@ rolling_resistance=13
 
 weight=51
 axles=4
-cost=2785000
-runningcost=0
-fixed_cost=5802
+cost=8879895
+upgrade_cost=3107862
+runningcost=31
+fixed_cost=21915
+initial_overhaul_cost=1223080
+max_overhaul_cost=1747315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 
 can_lead_from_rear=0
@@ -157,6 +186,7 @@ Constraint[Prev][0]=BR-390FrontCoach
 Constraint[Next][0]=BR-390PoweredCoach
 Constraint[Next][1]=BR-390RearCoach
 Constraint[Next][2]=BR-390PoweredCoachFirst
+
 
 EmptyImage[E]=./railcars/br-390-virgin.2.0
 EmptyImage[SE]=./railcars/br-390-virgin.2.1
@@ -192,9 +222,15 @@ rolling_resistance=13
 
 weight=43
 axles=4
-cost=1200000
-runningcost=0
-fixed_cost=2500
+cost=8879895
+upgrade_cost=3107862
+runningcost=31
+fixed_cost=21915
+initial_overhaul_cost=1223080
+max_overhaul_cost=1747315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -218,6 +254,7 @@ Constraint[Next][1]=BR-390RearPantograph
 Constraint[Next][2]=BR-390PoweredCoach
 Constraint[Next][3]=BR-390PoweredCoachFirst
 
+
 EmptyImage[E]=./railcars/br-390-virgin.1.0
 EmptyImage[SE]=./railcars/br-390-virgin.1.1
 EmptyImage[S]=./railcars/br-390-virgin.1.2
@@ -234,6 +271,9 @@ name=BR-390PoweredCoach
 engine_type=electric
 speed=225
 power=855
+# Fuel: 3000 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3000
+calibration_speed=225
 gear=80
 tractive_effort=34
 copyright=Kieron
@@ -254,9 +294,15 @@ rolling_resistance=13
 
 weight=53
 axles=4
-cost=2785000
-runningcost=128
-fixed_cost=8321
+cost=22842666
+upgrade_cost=7994933
+runningcost=31
+fixed_cost=21915
+initial_overhaul_cost=1223080
+max_overhaul_cost=1747315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -280,6 +326,7 @@ Constraint[Next][1]=BR-390Coach
 Constraint[Next][2]=BR-390RearPantograph
 Constraint[Next][3]=BR-390PoweredCoachFirst
 
+
 EmptyImage[E]=./railcars/br-390-virgin.1.0
 EmptyImage[SE]=./railcars/br-390-virgin.1.1
 EmptyImage[S]=./railcars/br-390-virgin.1.2
@@ -296,6 +343,9 @@ name=BR-390PoweredCoachFirst
 engine_type=electric
 speed=225
 power=855
+# Fuel: 3000 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3000
+calibration_speed=225
 gear=80
 tractive_effort=34
 copyright=Kieron
@@ -316,9 +366,15 @@ rolling_resistance=13
 
 weight=53
 axles=4
-cost=2785000
-runningcost=128
-fixed_cost=8321
+cost=22842666
+upgrade_cost=7994933
+runningcost=31
+fixed_cost=21915
+initial_overhaul_cost=1223080
+max_overhaul_cost=1747315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -341,6 +397,7 @@ Constraint[Next][0]=BR-390PoweredCoach
 Constraint[Next][1]=BR-390Coach
 Constraint[Next][2]=BR-390RearPantograph
 Constraint[Next][3]=BR-390PoweredCoachFirst
+
 
 EmptyImage[E]=./railcars/br-390-virgin.1.0
 EmptyImage[SE]=./railcars/br-390-virgin.1.1
@@ -376,9 +433,15 @@ rolling_resistance=13
 
 weight=43
 axles=4
-cost=2785000
-runningcost=0
-fixed_cost=5802
+cost=10212182
+upgrade_cost=3574163
+runningcost=31
+fixed_cost=21915
+initial_overhaul_cost=1223080
+max_overhaul_cost=1747315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -399,6 +462,7 @@ Constraint[Prev][2]=BR-390PoweredCoachFirst
 
 Constraint[Next][0]=BR-390RearCoach
 
+
 EmptyImage[E]=./railcars/br-390-virgin.3.0
 EmptyImage[SE]=./railcars/br-390-virgin.3.1
 EmptyImage[S]=./railcars/br-390-virgin.3.2
@@ -415,6 +479,9 @@ name=BR-390RearCoach
 engine_type=electric
 speed=225
 power=855
+# Fuel: 3000 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3000
+calibration_speed=225
 gear=80
 tractive_effort=34
 copyright=Kieron
@@ -435,9 +502,15 @@ rolling_resistance=13
 
 weight=53
 axles=4
-cost=1200000
-runningcost=128
-fixed_cost=7000
+cost=22842666
+upgrade_cost=7994933
+runningcost=31
+fixed_cost=21915
+initial_overhaul_cost=1223080
+max_overhaul_cost=1747315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -456,6 +529,7 @@ Constraint[Prev][1]=BR-390FrontPantograph
 
 Constraint[Next][0]=BR-390RearCab
 
+
 EmptyImage[E]=./railcars/br-390-virgin.1.0
 EmptyImage[SE]=./railcars/br-390-virgin.1.1
 EmptyImage[S]=./railcars/br-390-virgin.1.2
@@ -472,6 +546,9 @@ name=BR-390RearCab
 engine_type=electric
 speed=225
 power=855
+# Fuel: 3000 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3000
+calibration_speed=225
 gear=80
 tractive_effort=34
 copyright=Kieron
@@ -492,9 +569,15 @@ rolling_resistance=13
 
 weight=53
 axles=4
-cost=2785000
-runningcost=128
-fixed_cost=8321
+cost=22842666
+upgrade_cost=7994933
+runningcost=31
+fixed_cost=21915
+initial_overhaul_cost=1223080
+max_overhaul_cost=1747315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=treacher-rail-class-390.wav
 
 can_lead_from_rear=1
@@ -512,7 +595,11 @@ air_resistance=108
 
 Constraint[Prev][0]=BR-390RearCoach
 
-Constraint[Next][0]=none
+Constraint[Next][0]=BR-390FrontCab
+Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=58
 
 EmptyImage[E]=./railcars/br-390-virgin.4.0
 EmptyImage[SE]=./railcars/br-390-virgin.4.1

@@ -5,6 +5,10 @@ smoke=Steam
 speed=130
 # Extrapolated
 power=199
+# Fuel: 8190 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GNR D2 Class.
+fuel_per_km=8190
+calibration_speed=130
 tractive_effort=63
 copyright=James/jamespetts
 intro_year=1896
@@ -19,12 +23,21 @@ length=5
 # http://www.lner.info/locos/D/d3d4.php
 weight=46.4
 axle_load=15
-cost=9250000
-runningcost=134
-fixed_cost=31708
+cost=5856007
+upgrade_cost=2049502
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1480857
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=GNR-C1-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GNR-Standard
 liverytype[1]=LNER-Standard

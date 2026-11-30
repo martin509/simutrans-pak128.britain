@@ -12,6 +12,11 @@ speed=150
 # 300kW for 102.3mph or 241kW for 92mph
 power=300
 # http://en.wikipedia.org/wiki/GWR_3700_Class
+# Fuel: 9060 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 3700 'City'; coal range at full bunker about 504 km.
+fuel_per_km=9060
+calibration_speed=150
+range=504
 tractive_effort=79
 copyright=James/jamespetts
 intro_year=1902
@@ -28,9 +33,15 @@ upgrade[0]=gwr-city-superheated
 # http://en.wikipedia.org/wiki/GWR_3700_Class
 weight=56
 axle_load=17
-cost=9273600
-runningcost=130
-fixed_cost=47728
+cost=6732087
+upgrade_cost=2356129
+runningcost=15
+fixed_cost=4888
+initial_overhaul_cost=500819
+max_overhaul_cost=1502053
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=nick-parry-gwr-city-class.wav
 increase_maintenance_after_years=36
 years_before_maintenance_max_reached=20
@@ -55,6 +66,9 @@ Constraint[Next][0]=GWR-dean-tender
 # some contexts, such as in scripting, the numbers are reported as -1 the
 # above numbers, so that the lowest layer number is 0, not 1. The above 
 # numbers assume that the lowest numbered layer is 1.
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

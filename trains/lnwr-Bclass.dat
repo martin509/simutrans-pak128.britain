@@ -7,6 +7,10 @@ speed=85
 power=259
 # Tractive effort data unavailalbe: guessed from similar classes:
 # http://en.wikipedia.org/wiki/LNWR_G_Class
+# Fuel: 16180 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR B Class.
+fuel_per_km=16180
+calibration_speed=85
 tractive_effort=104
 copyright=James
 intro_year=1901
@@ -23,9 +27,15 @@ way_wear_factor=66250
 # Weight given by the LNWR Soceity: http://www.lnwrs.org.uk/GoodsLocos/Loco11.php
 weight=53
 axles=4
-cost=6456000
-runningcost=112
-fixed_cost=29380
+cost=7285188
+upgrade_cost=2549715
+runningcost=15
+fixed_cost=4794
+initial_overhaul_cost=497185
+max_overhaul_cost=1491556
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=20
 years_before_maintenance_max_reached=25
@@ -33,6 +43,9 @@ years_before_maintenance_max_reached=25
 upgrade[0]=LNWR-G1Class
 
 Constraint[Next][0]=LNWR-AClass-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard

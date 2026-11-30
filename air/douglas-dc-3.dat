@@ -5,6 +5,9 @@ waytype=air
 engine_type=petrol
 speed=293
 power=1477
+# Fuel: 1233 mL per km at 293 km/h (M: DC-3, 2x1,200 hp Cyclone; capacity/range check 3,043 L / ). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1233
+calibration_speed=293
 tractive_effort=9
 freight=Passagiere
 payload[0]=0
@@ -14,9 +17,15 @@ payload[3]=0
 payload[4]=21
 weight=8.7
 #length=8
-cost=2700000
-runningcost=74
-fixed_cost=51875
+cost=29330501
+upgrade_cost=14665250
+runningcost=0
+fixed_cost=218239
+initial_overhaul_cost=733162
+max_overhaul_cost=1466525
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1936
 intro_month=6
 retire_year=1942
@@ -43,6 +52,9 @@ sound=ylearkisto-dc-3.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=1
 
 liverytype[0]=Private-operator
 liverytype[1]=BOAC-unpainted
@@ -124,6 +136,9 @@ waytype=air
 engine_type=petrol
 speed=293
 power=1477
+# Fuel: 1233 mL per km at 293 km/h (M: DC-3, 2x1,200 hp Cyclone; capacity/range check 3,043 L / ). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1233
+calibration_speed=293
 tractive_effort=9
 #gear=1
 freight=Post
@@ -132,9 +147,15 @@ payload[0]=0
 payload[1]=3300
 weight=8.1
 #length=8
-cost=2700000
-runningcost=74
-fixed_cost=11875
+cost=43402278
+upgrade_cost=21701139
+runningcost=0
+fixed_cost=322942
+initial_overhaul_cost=1085006
+max_overhaul_cost=2170013
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1936
 intro_month=6
 retire_year=1942
@@ -154,6 +175,8 @@ range=2400
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/Douglas_DC3_mail.1.2
 EmptyImage[SE]=./images/Douglas_DC3_mail.1.3

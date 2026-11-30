@@ -5,6 +5,9 @@ smoke=Diesel
 speed=130
 gear=50
 power=2460
+# Fuel: 4141 mL per km at 130 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4141
+calibration_speed=130
 tractive_effort=267
 copyright=Kieron
 intro_year=1982
@@ -19,9 +22,15 @@ rolling_resistance=13
 
 weight=130
 axles=6
-cost=7606000
-runningcost=738
-fixed_cost=13961
+cost=58445009
+upgrade_cost=20455652
+runningcost=72
+fixed_cost=53254
+initial_overhaul_cost=9533321
+max_overhaul_cost=9533321
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=8
 # Sound for this is very hard to find, so use a class 56 for now.
 sound=video47-class-56.wav
 increase_maintenance_after_years=12
@@ -33,6 +42,9 @@ bidirectional=1
 Constraint[Prev][0]=BR-Class56
 Constraint[Prev][1]=BR-Class58
 Constraint[Prev][2]=none
+
+driver[0]=1
+multiple_working_type=5
 
 EmptyImage[E]=./locomotives/br-cl58-g_E.0.0
 EmptyImage[SE]=./locomotives/br-cl58-g_SE.0.0

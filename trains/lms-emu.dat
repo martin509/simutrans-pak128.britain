@@ -21,9 +21,15 @@ length=9
 
 weight=30.4
 axles=4
-cost=1663000
-runningcost=0
-fixed_cost=1980
+cost=3017832
+upgrade_cost=905350
+runningcost=11
+fixed_cost=4625
+initial_overhaul_cost=258181
+max_overhaul_cost=368801
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=12
 
@@ -42,6 +48,10 @@ Constraint[Prev][0]=LMS-EMU-driving-motor
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=LMS-EMU-centre-trailer
+
+
+driver[0]=1
+multiple_working_type=30
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early
@@ -87,9 +97,15 @@ length=9
 
 weight=28.4
 axles=4
-cost=1663000
-runningcost=0
-fixed_cost=1980
+cost=3017832
+upgrade_cost=905350
+runningcost=11
+fixed_cost=4625
+initial_overhaul_cost=258181
+max_overhaul_cost=368801
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=12
 
@@ -107,6 +123,7 @@ comfort[3]=88
 Constraint[Prev][0]=LMS-EMU-driving-trailer
 
 Constraint[Next][0]=LMS-EMU-driving-motor
+
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early
@@ -136,6 +153,9 @@ name=LMS-EMU-driving-motor
 engine_type=electric
 speed=110
 power=792
+# Fuel: 5539 Wh per km at 110 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=5539
+calibration_speed=110
 tractive_effort=62
 gear=80
 copyright=Kieron/JamesPetts/Junna
@@ -154,9 +174,15 @@ length=10
 
 weight=56.9
 axles=4
-cost=1663000
-runningcost=317
-fixed_cost=7386
+cost=4414715
+upgrade_cost=1324414
+runningcost=11
+fixed_cost=4625
+initial_overhaul_cost=258181
+max_overhaul_cost=368801
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=12
 
@@ -175,6 +201,10 @@ Constraint[Prev][0]=LMS-EMU-centre-trailer
 
 Constraint[Next][0]=LMS-EMU-driving-trailer
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=30
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early

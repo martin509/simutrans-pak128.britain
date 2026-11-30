@@ -5,6 +5,11 @@ smoke=Steam
 speed=130
 # Extrapolated
 power=287
+# Fuel: 10070 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LTSR 79 Class; coal range at full bunker about 277 km.
+fuel_per_km=10070
+calibration_speed=130
+range=277
 tractive_effort=77
 copyright=JamesPetts
 intro_year=1909
@@ -20,13 +25,22 @@ length=6
 axle_load=20
 # https://en.wikipedia.org/wiki/LT%26SR_79_Class
 weight=72.7
-cost=8440000
-runningcost=127
-fixed_cost=31033
+cost=8371203
+upgrade_cost=2929820
+runningcost=17
+fixed_cost=5574
+initial_overhaul_cost=425121
+max_overhaul_cost=1274555
+overhauls_before_max_cost=2
+max_distance_between_overhauls=210000
+overhaul_month_tenths=15
 
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LTSR-standard
 liverytype[1]=MR-Standard

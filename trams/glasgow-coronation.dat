@@ -6,6 +6,9 @@ engine_type=electric
 speed=67
 gear=80
 power=104
+# Fuel: 1826 Wh per km at 67 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1826
+calibration_speed=67
 tractive_effort=34
 copyright=James&JamesPetts
 intro_year=1937
@@ -25,9 +28,15 @@ is_tall=1
 # Apparently, these were heavy.
 weight=17.8
 axles=4
-cost=500000
-runningcost=42
-fixed_cost=6417
+cost=3104632
+upgrade_cost=683100
+runningcost=7
+fixed_cost=1447
+initial_overhaul_cost=65605
+max_overhaul_cost=140698
+overhauls_before_max_cost=3
+max_distance_between_overhauls=96000
+overhaul_month_tenths=4
 sound=tom-tait-tram.wav
 
 can_lead_from_rear=1
@@ -42,6 +51,9 @@ max_loading_time=54
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Glasgow-Corporation-standard
 

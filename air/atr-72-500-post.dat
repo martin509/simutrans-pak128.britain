@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=460
 power=3690
+# Fuel: 1744 mL per km at 460 km/h (S: ATR 72-500 at 560 km sector: 1.55 kg/km). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1744
+calibration_speed=460
 tractive_effort=29
 #gear=1
 freight=Post
@@ -13,9 +16,15 @@ payload[0]=0
 payload[1]=5400
 weight=15
 #length=8
-cost=15000000
-runningcost=15
-fixed_cost=20417
+cost=195648367
+upgrade_cost=97824184
+runningcost=0
+fixed_cost=1455753
+initial_overhaul_cost=4891310
+max_overhaul_cost=9782418
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1997
 intro_month=7
 min_loading_time=2700
@@ -31,6 +40,8 @@ range=1528
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=images/ATR_72_500_FarnairEurope.0.2
 EmptyImage[SE]=images/ATR_72_500_FarnairEurope.0.1

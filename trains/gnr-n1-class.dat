@@ -6,6 +6,11 @@ smoke=Steam
 speed=105
 # Extrapolated
 power=237
+# Fuel: 11850 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GNR N1 Class; coal range at full bunker about 343 km.
+fuel_per_km=11850
+calibration_speed=105
+range=343
 tractive_effort=72
 copyright=JamesPetts
 intro_year=1907
@@ -21,13 +26,22 @@ length=5
 weight=66.9
 # https://www.lner.info/locos/N/n1.php
 axle_load=18
-cost=5426100
-runningcost=92
-fixed_cost=33914
+cost=7571831
+upgrade_cost=2650040
+runningcost=17
+fixed_cost=5372
+initial_overhaul_cost=518784
+max_overhaul_cost=1555950
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GNR-Standard
 liverytype[1]=LNER-Standard

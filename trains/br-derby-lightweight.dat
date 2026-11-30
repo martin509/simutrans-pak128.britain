@@ -8,6 +8,9 @@ smoke=Diesel
 speed=100
 # 2x 150hp: https://railcar.co.uk/type/derby-lightweight/description
 power=224
+# Fuel: 536 mL per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=536
+calibration_speed=100
 gear=50
 tractive_effort=52
 copyright=Kieron/JamesPetts
@@ -26,9 +29,15 @@ length=10
 
 weight=27.4
 axles=4
-cost=1073000
-runningcost=224
-fixed_cost=11118
+cost=6944041
+upgrade_cost=2430414
+runningcost=22
+fixed_cost=9437
+initial_overhaul_cost=526657
+max_overhaul_cost=752338
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=stuart-derby-lightweight.wav
 increase_maintenance_after_years=17
 
@@ -50,6 +59,10 @@ Constraint[Prev][3]=none
 
 Constraint[Next][0]=BR-Derby-Lightweight-DTCL
 Constraint[Next][1]=BR-Derby-Lightweight-DMCL
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=10
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -116,9 +129,15 @@ length=10
 
 weight=22.3
 axles=4
-cost=875000
-runningcost=0
-fixed_cost=1042
+cost=5882249
+upgrade_cost=2058787
+runningcost=22
+fixed_cost=9437
+initial_overhaul_cost=526657
+max_overhaul_cost=752338
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 increase_maintenance_after_years=17
 
 can_lead_from_rear=1
@@ -139,6 +158,10 @@ Constraint[Next][0]=BR-Derby-Lightweight-DMBS
 Constraint[Next][1]=BR-Derby-Lightweight-DMBS-single
 Constraint[Next][2]=BR-Derby-Lightweight-DMS
 Constraint[Next][3]=none
+
+
+driver[0]=1
+multiple_working_type=10
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -192,6 +215,9 @@ smoke=Diesel
 speed=100
 # 2x 150hp: https://railcar.co.uk/type/derby-lightweight/description
 power=224
+# Fuel: 536 mL per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=536
+calibration_speed=100
 gear=50
 tractive_effort=52
 copyright=Kieron/JamesPetts
@@ -210,9 +236,15 @@ length=10
 
 weight=27
 axles=4
-cost=1073000
-runningcost=224
-fixed_cost=11118
+cost=6944041
+upgrade_cost=2430414
+runningcost=22
+fixed_cost=9437
+initial_overhaul_cost=526657
+max_overhaul_cost=752338
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=stuart-derby-lightweight.wav
 increase_maintenance_after_years=17
 
@@ -236,6 +268,9 @@ Constraint[Next][0]=BR-Derby-Lightweight-DMBS
 Constraint[Next][1]=BR-Derby-Lightweight-DMBS-single
 Constraint[Next][2]=BR-Derby-Lightweight-DMS
 Constraint[Next][3]=none
+
+driver[0]=1
+multiple_working_type=10
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -290,6 +325,9 @@ smoke=Diesel
 speed=100
 # 2x 150hp: https://railcar.co.uk/type/derby-lightweight/description
 power=224
+# Fuel: 536 mL per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=536
+calibration_speed=100
 gear=50
 tractive_effort=52
 copyright=Kieron/JamesPetts
@@ -308,9 +346,15 @@ length=10
 
 weight=27.4
 axles=4
-cost=1073000
-runningcost=224
-fixed_cost=11118
+cost=6944041
+upgrade_cost=2430414
+runningcost=22
+fixed_cost=9437
+initial_overhaul_cost=526657
+max_overhaul_cost=752338
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=stuart-derby-lightweight.wav
 increase_maintenance_after_years=17
 
@@ -331,6 +375,9 @@ Constraint[Prev][2]=BR-Derby-Lightweight-DMBS-single
 Constraint[Prev][3]=none
 
 Constraint[Next][0]=BR-Derby-Lightweight-TBSL
+
+driver[0]=1
+multiple_working_type=10
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -398,9 +445,15 @@ length=10
 
 weight=21.3
 axles=4
-cost=845000
-runningcost=0
-fixed_cost=1032
+cost=5882249
+upgrade_cost=2058787
+runningcost=22
+fixed_cost=9437
+initial_overhaul_cost=526657
+max_overhaul_cost=752338
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 increase_maintenance_after_years=17
 
 can_lead_from_rear=1
@@ -418,6 +471,7 @@ Constraint[Prev][0]=BR-Derby-Lightweight-DMS
 Constraint[Next][0]=BR-Derby-Lightweight-TSL
 # Allow formation of a 3 car set
 Constraint[Next][1]=BR-Derby-Lightweight-DMCL
+
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -485,9 +539,15 @@ length=10
 
 weight=21.3
 axles=4
-cost=845000
-runningcost=0
-fixed_cost=1032
+cost=5882249
+upgrade_cost=2058787
+runningcost=22
+fixed_cost=9437
+initial_overhaul_cost=526657
+max_overhaul_cost=752338
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 increase_maintenance_after_years=17
 
 can_lead_from_rear=1
@@ -503,6 +563,7 @@ comfort[3]=111
 Constraint[Prev][0]=BR-Derby-Lightweight-TBSL
 
 Constraint[Next][0]=BR-Derby-Lightweight-DMCL
+
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -554,6 +615,9 @@ smoke=Diesel
 speed=100
 # 2x 150hp: https://railcar.co.uk/type/derby-lightweight/description
 power=224
+# Fuel: 536 mL per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=536
+calibration_speed=100
 gear=50
 tractive_effort=52
 copyright=Kieron/JamesPetts
@@ -572,9 +636,15 @@ length=10
 
 weight=27.4
 axles=4
-cost=1087500
-runningcost=224
-fixed_cost=11250
+cost=6944041
+upgrade_cost=2430414
+runningcost=22
+fixed_cost=9437
+initial_overhaul_cost=526657
+max_overhaul_cost=752338
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=stuart-derby-lightweight.wav
 increase_maintenance_after_years=17
 
@@ -598,6 +668,10 @@ Constraint[Next][0]=BR-Derby-Lightweight-DMBS
 Constraint[Next][1]=BR-Derby-Lightweight-DMBS-single
 Constraint[Next][2]=BR-Derby-Lightweight-DMS
 Constraint[Next][3]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=10
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised

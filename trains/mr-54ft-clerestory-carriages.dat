@@ -18,9 +18,15 @@ length=9
 
 weight=25
 axles=4
-cost=550000
-runningcost=0
-fixed_cost=655
+cost=2983515
+upgrade_cost=1044230
+runningcost=2
+fixed_cost=859
+initial_overhaul_cost=71055
+max_overhaul_cost=101335
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -217,9 +223,15 @@ length=9
 
 weight=25
 axles=4
-cost=550000
-runningcost=0
-fixed_cost=5455
+cost=2983515
+upgrade_cost=1044230
+runningcost=2
+fixed_cost=859
+initial_overhaul_cost=71055
+max_overhaul_cost=101335
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -307,6 +319,8 @@ Constraint[Next][72]=pullman-vestibule-12-wheel-kitchen
 Constraint[Next][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Next][74]=pullman-vestibule-kitchen
 Constraint[Next][75]=none
+
+staff[2]=1
 
 liverytype[0]=MR-Standard
 
@@ -341,9 +355,15 @@ length=9
 
 weight=25
 axles=4
-cost=550000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5455
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=240000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -431,6 +451,8 @@ Constraint[Prev][72]=pullman-vestibule-12-wheel-kitchen
 Constraint[Prev][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Prev][74]=pullman-vestibule-kitchen
 
+staff[2]=1
+
 liverytype[0]=MR-Standard
 
 EmptyImage[E][0]=./carriages/mr-54ft-clerestory-lav-brake-d550-rear_E.0.0
@@ -464,9 +486,15 @@ length=9
 
 weight=25
 axles=4
-cost=559000
-runningcost=0
-fixed_cost=5456
+cost=2983515
+upgrade_cost=1044230
+runningcost=2
+fixed_cost=859
+initial_overhaul_cost=71055
+max_overhaul_cost=101335
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -555,6 +583,8 @@ Constraint[Next][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Next][74]=pullman-vestibule-kitchen
 Constraint[Next][75]=none
 
+staff[2]=1
+
 liverytype[0]=MR-Standard
 
 EmptyImage[E][0]=./carriages/mr-54ft-clerestory-lav-brake-composite-d521-front_E.0.0
@@ -588,9 +618,15 @@ length=9
 
 weight=25
 axles=4
-cost=559000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5456
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=240000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -677,6 +713,8 @@ Constraint[Prev][71]=pullman-open-platform-kitchen
 Constraint[Prev][72]=pullman-vestibule-12-wheel-kitchen
 Constraint[Prev][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Prev][74]=pullman-vestibule-kitchen
+
+staff[2]=1
 
 liverytype[0]=MR-Standard
 
@@ -712,9 +750,15 @@ length=9
 
 weight=25
 axles=4
-cost=540000
-runningcost=0
-fixed_cost=643
+cost=3413481
+upgrade_cost=1194617
+runningcost=2
+fixed_cost=823
+initial_overhaul_cost=68027
+max_overhaul_cost=97297
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -911,9 +955,15 @@ length=9
 
 weight=25
 axles=4
-cost=540000
-runningcost=0
-fixed_cost=5443
+cost=3413481
+upgrade_cost=1194617
+runningcost=2
+fixed_cost=823
+initial_overhaul_cost=68027
+max_overhaul_cost=97297
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -1002,6 +1052,8 @@ Constraint[Next][72]=pullman-vestibule-12-wheel-kitchen
 Constraint[Next][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Next][74]=pullman-vestibule-kitchen
 Constraint[Next][75]=none
+
+staff[2]=1
 
 liverytype[0]=MR-Standard
 
@@ -1036,9 +1088,15 @@ length=9
 
 weight=25
 axles=4
-cost=540000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5443
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=240000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -1127,6 +1185,8 @@ Constraint[Prev][72]=pullman-vestibule-12-wheel-kitchen
 Constraint[Prev][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Prev][74]=pullman-vestibule-kitchen
 
+staff[2]=1
+
 liverytype[0]=MR-Standard
 
 EmptyImage[E][0]=./carriages/mr-54ft-clerestory-brake-d497-rear_E.0.0
@@ -1160,9 +1220,15 @@ length=9
 
 weight=25
 axles=4
-cost=548700
-runningcost=0
-fixed_cost=5445
+cost=3413481
+upgrade_cost=1194617
+runningcost=2
+fixed_cost=823
+initial_overhaul_cost=68027
+max_overhaul_cost=97297
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -1252,6 +1318,8 @@ Constraint[Next][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Next][74]=pullman-vestibule-kitchen
 Constraint[Next][75]=none
 
+staff[2]=1
+
 liverytype[0]=MR-Standard
 
 EmptyImage[E][0]=./carriages/mr-54ft-clerestory-brake-composite-d519a-front_E.0.0
@@ -1285,9 +1353,15 @@ length=9
 
 weight=25
 axles=4
-cost=548700
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5445
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=240000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -1376,6 +1450,8 @@ Constraint[Prev][72]=pullman-vestibule-12-wheel-kitchen
 Constraint[Prev][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Prev][74]=pullman-vestibule-kitchen
 
+staff[2]=1
+
 liverytype[0]=MR-Standard
 
 EmptyImage[E][0]=./carriages/mr-54ft-clerestory-brake-composite-d519a-rear_E.0.0
@@ -1405,9 +1481,15 @@ length=9
 
 weight=25
 axles=4
-cost=530000
-runningcost=0
-fixed_cost=221
+cost=1952002
+upgrade_cost=683100
+runningcost=2
+fixed_cost=638
+initial_overhaul_cost=52686
+max_overhaul_cost=75496
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -1597,9 +1679,15 @@ length=9
 # Confirmed Lacy & Dow vol. 2 p. 385
 weight=25
 axles=4
-cost=550000
-runningcost=0
-fixed_cost=24229
+cost=1952002
+upgrade_cost=683100
+runningcost=2
+fixed_cost=638
+initial_overhaul_cost=52686
+max_overhaul_cost=75496
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -1759,6 +1847,8 @@ Constraint[Prev][71]=pullman-open-platform-kitchen
 Constraint[Prev][72]=pullman-vestibule-12-wheel-kitchen
 Constraint[Prev][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Prev][74]=pullman-vestibule-kitchen
+
+staff[3]=3
 
 liverytype[0]=MR-Standard
 

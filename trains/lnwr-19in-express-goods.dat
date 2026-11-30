@@ -5,6 +5,10 @@ smoke=Steam
 speed=100
 # Extrapolated
 power=334
+# Fuel: 17500 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR 19in Express Goods.
+fuel_per_km=17500
+calibration_speed=100
 tractive_effort=109
 copyright=James/JamesPetts
 intro_year=1906
@@ -19,12 +23,21 @@ length=6
 # Weight from Wikipedia: https://en.wikipedia.org/wiki/LNWR_19in_Express_Goods_Class
 weight=64
 axle_load=15
-cost=99000000
-runningcost=159
-fixed_cost=122500
+cost=7674781
+upgrade_cost=2686173
+runningcost=16
+fixed_cost=5273
+initial_overhaul_cost=277358
+max_overhaul_cost=832074
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=LNWR-PrinceOfWales-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard

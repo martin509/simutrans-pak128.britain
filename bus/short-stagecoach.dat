@@ -10,10 +10,16 @@ payload[2]=16
 speed=12
 weight=0.7
 axle_load=1
-length=3
-cost=42500
+length=4
+cost=232141
+upgrade_cost=116070
 runningcost=0
-fixed_cost=4818
+fixed_cost=6729
+initial_overhaul_cost=34720
+max_overhaul_cost=69642
+overhauls_before_max_cost=2
+max_distance_between_overhauls=50000
+overhaul_month_tenths=5
 intro_year=1775
 intro_month=12
 retire_year=1840
@@ -37,6 +43,10 @@ Constraint[Prev][5]=road-horse-clydesdale-double
 Constraint[Prev][6]=road-horse-hackney-double
 
 Constraint[Next][0]=none
+
+driver[5]=1
+
+staff[6]=1
 
 EmptyImage[E]=./images/short-stagecoach_E.0.0,-33,14
 EmptyImage[SE]=./images/short-stagecoach_SE.0.0,-13,0

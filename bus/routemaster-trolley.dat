@@ -9,13 +9,23 @@ payload=76
 overcrowded_capacity=6
 speed=50
 power=140
+# Fuel: 1750 Wh per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=1750
+calibration_speed=50
 tractive_effort=67
 gear=80
 weight=5
 axle_load=4
-cost=48000
-runningcost=21
-fixed_cost=6050
+length=5
+cost=3982731
+upgrade_cost=1991365
+runningcost=14
+fixed_cost=1014
+initial_overhaul_cost=197824
+max_overhaul_cost=316519
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1966
 intro_month=1
 retire_year=1978
@@ -30,6 +40,9 @@ sound=androo4519-btu9613t.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=LT-revised
 

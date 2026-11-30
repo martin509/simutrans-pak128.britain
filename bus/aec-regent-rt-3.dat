@@ -10,16 +10,25 @@ payload=56
 overcrowded_capacity=5
 speed=50
 power=89
+# Fuel: 300 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=50
 tractive_effort=12
 gear=50
 # An example of this 'bus at the London 'Bus Museum gives its weight as 7t, 10cwt, 0qrs
 # This is heavier than the earlier RT2 (the pre-war 'buses) probably because this had
 # a metal body and the earlier 'buses a wooden body
 weight=7.6
-length=6
-cost=1042000
-runningcost=89
-fixed_cost=8543
+length=4
+cost=2912864
+upgrade_cost=1456432
+runningcost=22
+fixed_cost=1635
+initial_overhaul_cost=150589
+max_overhaul_cost=301379
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1947
 intro_month=4
 retire_year=1956
@@ -34,6 +43,9 @@ max_loading_time=112
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=LT
 liverytype[1]=LT-Green-modified

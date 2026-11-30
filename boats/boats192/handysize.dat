@@ -7,14 +7,23 @@ sound=ship-horn_a.wav
 # http://marine.man.eu/docs/librariesprovider6/technical-papers/propulsion-of-30000-dwt-handysize-bulk-carrier.pdf?sfvrsn=16
 speed=25
 power=6100
+# Fuel: 39214 mL per km at 25 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=39214
+calibration_speed=25
 freight=vegetables
 # http://en.wikipedia.org/wiki/Handysize
 payload=20000
 weight=500
 length=16
-cost=67500000
-runningcost=1221
-fixed_cost=108125
+cost=890209961
+upgrade_cost=138123847
+runningcost=0
+fixed_cost=482197
+initial_overhaul_cost=17804199
+max_overhaul_cost=44510498
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1958
 intro_month=1
 is_tall=1
@@ -25,6 +34,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=9
+staff[8]=22
+staff[9]=4
 
 EmptyImage[E]=../images/handysize.8.0,-31,-46
 EmptyImage[SE]=../images/handysize.8.1,-31,-46
@@ -52,14 +65,23 @@ waytype=water
 engine_type=diesel
 speed=25
 power=6100
+# Fuel: 39214 mL per km at 25 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=39214
+calibration_speed=25
 freight=Autos
 # Guessed - no research available
 payload=2000
 weight=500
 length=16
-cost=67500000
-runningcost=1221
-fixed_cost=108125
+cost=890209961
+upgrade_cost=35517561
+runningcost=0
+fixed_cost=482197
+initial_overhaul_cost=17804199
+max_overhaul_cost=44510498
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1958
 intro_month=1
 
@@ -69,6 +91,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=9
+staff[8]=22
+staff[9]=4
 
 EmptyImage[E]=../images/handysize-car-empty.1.0,-31,-46
 EmptyImage[SE]=../images/handysize-car-empty.1.1,-31,-46
@@ -96,14 +122,23 @@ waytype=water
 engine_type=diesel
 speed=25
 power=6100
+# Fuel: 39214 mL per km at 25 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=39214
+calibration_speed=25
 freight=fish
 # http://en.wikipedia.org/wiki/Handysize
 payload=20000
 weight=500
 length=16
-cost=67500000
-runningcost=1221
-fixed_cost=108125
+cost=890209961
+upgrade_cost=80901110
+runningcost=0
+fixed_cost=482195
+initial_overhaul_cost=17804199
+max_overhaul_cost=44511104
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1958
 intro_month=1
 
@@ -113,6 +148,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=9
+staff[8]=22
+staff[9]=4
 
 EmptyImage[E]=../images/handysize.8.0,-31,-46
 EmptyImage[SE]=../images/handysize.8.1,-31,-46
@@ -141,14 +180,23 @@ waytype=water
 engine_type=diesel
 speed=25
 power=6100
+# Fuel: 39214 mL per km at 25 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=39214
+calibration_speed=25
 freight=Oel
 # http://stevesmaritime.com/tanker.html
 payload=20000
 weight=500
 length=16
-cost=67500000
-runningcost=1221
-fixed_cost=108125
+cost=890209961
+upgrade_cost=169300373
+runningcost=0
+fixed_cost=482197
+initial_overhaul_cost=17804401
+max_overhaul_cost=44510700
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1958
 intro_month=1
 
@@ -158,6 +206,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=9
+staff[8]=22
+staff[9]=4
 
 EmptyImage[E]=../images/handysize.0.0,-31,-46
 EmptyImage[SE]=../images/handysize.0.1,-31,-46
@@ -176,14 +228,23 @@ waytype=water
 engine_type=diesel
 speed=25
 power=6100
+# Fuel: 39214 mL per km at 25 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=39214
+calibration_speed=25
 freight=livestock
 # Guessed figure - no research available.
 payload=4000
 weight=500
 length=16
-cost=67500000
-runningcost=1221
-fixed_cost=108125
+cost=890209961
+upgrade_cost=4735675
+runningcost=0
+fixed_cost=482118
+initial_overhaul_cost=17796528
+max_overhaul_cost=44510498
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1958
 intro_month=1
 
@@ -193,6 +254,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=9
+staff[8]=22
+staff[9]=4
 
 EmptyImage[E]=../images/handysize-livestock.1.0,-31,-46
 EmptyImage[SE]=../images/handysize-livestock.1.1,-31,-46
@@ -211,14 +276,23 @@ waytype=water
 engine_type=diesel
 speed=25
 power=6100
+# Fuel: 39214 mL per km at 25 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=39214
+calibration_speed=25
 freight=Kohle
 # http://en.wikipedia.org/wiki/Handysize
 payload=20000
 weight=500
 length=16
-cost=67500000
-runningcost=1221
-fixed_cost=108125
+cost=890209961
+upgrade_cost=197319782
+runningcost=0
+fixed_cost=482197
+initial_overhaul_cost=17804199
+max_overhaul_cost=44510498
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1958
 intro_month=1
 
@@ -228,6 +302,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=9
+staff[8]=22
+staff[9]=4
 
 EmptyImage[E]=../images/handysize.1.0,-31,-46
 EmptyImage[SE]=../images/handysize.1.1,-31,-46
@@ -297,14 +375,23 @@ waytype=water
 engine_type=diesel
 speed=25
 power=6100
+# Fuel: 39214 mL per km at 25 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=39214
+calibration_speed=25
 freight=Bretter
 # http://en.wikipedia.org/wiki/Handysize
 payload=20000
 weight=500
 length=16
-cost=67500000
-runningcost=1221
-fixed_cost=108125
+cost=890209961
+upgrade_cost=197319782
+runningcost=0
+fixed_cost=482197
+initial_overhaul_cost=17804199
+max_overhaul_cost=44510498
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1958
 intro_month=1
 
@@ -314,6 +401,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=9
+staff[8]=22
+staff[9]=4
 
 EmptyImage[E]=../images/handysize.8.0,-31,-46
 EmptyImage[SE]=../images/handysize.8.1,-31,-46

@@ -12,14 +12,23 @@ overcrowded_capacity=60
 speed=75
 # http://www.mercedes-benz.com.sg/content/singapore/mpc/mpc_singapore_website/enng/home_mpc/bus/home/new_buses/models/regular_service_busses/citaro/technical_data.html
 power=210
+# Fuel: 340 mL per km at 75 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=340
+calibration_speed=75
 tractive_effort=42
 gear=50
 weight=10
 axles=2
 length=6
-cost=4850000
-runningcost=42
-fixed_cost=10526
+cost=2721095
+upgrade_cost=1360548
+runningcost=12
+fixed_cost=867
+initial_overhaul_cost=169160
+max_overhaul_cost=270495
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 # Guessed
 intro_year=2005
 intro_month=6
@@ -33,6 +42,8 @@ max_loading_time=33
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Metroline-plain-red
 liverytype[1]=Metroline-blue-skirt

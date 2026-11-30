@@ -5,15 +5,24 @@ waytype=air
 engine_type=petrol
 speed=507
 power=6445
+# Fuel: 3275 mL per km at 507 km/h (M: DC-6A, 4x2,500 hp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3275
+calibration_speed=507
 tractive_effort=46
 freight=Bucher
 #payload=12.8t
 payload=19
 weight=28.6
 #length=8
-cost=8500000
-runningcost=258
-fixed_cost=15903
+cost=193737206
+upgrade_cost=27321977
+runningcost=0
+fixed_cost=406575
+initial_overhaul_cost=1366200
+max_overhaul_cost=2732198
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1952
 intro_month=1
 retire_year=1958
@@ -34,6 +43,8 @@ sound=kubanskiloewe-dc-6.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
 
 EmptyImage[E]=./images/Douglas_DC6A_Cargo.0.2
 EmptyImage[SE]=./images/Douglas_DC6A_Cargo.0.1
@@ -53,15 +64,24 @@ waytype=air
 engine_type=petrol
 speed=507
 power=6445
+# Fuel: 3275 mL per km at 507 km/h (M: DC-6A, 4x2,500 hp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3275
+calibration_speed=507
 tractive_effort=46
 freight=fish
 #payload=12.8t
 payload=30
 weight=28.6
 #length=8
-cost=8500000
-runningcost=258
-fixed_cost=15903
+cost=193737206
+upgrade_cost=40596400
+runningcost=0
+fixed_cost=604132
+initial_overhaul_cost=2029921
+max_overhaul_cost=4059640
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1952
 intro_month=1
 retire_year=1958
@@ -82,6 +102,8 @@ sound=kubanskiloewe-dc-6.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
 
 EmptyImage[E]=./images/Douglas_DC6A_Cargo.0.2
 EmptyImage[SE]=./images/Douglas_DC6A_Cargo.0.1

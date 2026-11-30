@@ -12,6 +12,9 @@ name=BR-376Front
 engine_type=electric
 speed=120
 power=500
+# Fuel: 2841 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2841
+calibration_speed=120
 tractive_effort=50
 gear=80
 copyright=Kieron
@@ -30,9 +33,15 @@ rolling_resistance=13
 
 weight=42.1
 axles=4
-cost=1814400
-runningcost=90
-fixed_cost=7512
+cost=14176745
+upgrade_cost=4961760
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=13
@@ -54,6 +63,9 @@ Constraint[Prev][6]=none
 
 Constraint[Next][0]=BR-376Middle
 Constraint[Next][1]=BR-376MiddlePower
+
+driver[0]=1
+multiple_working_type=37
 
 liverytype[0]=South-Eastern-Trains
 liverytype[1]=southeastern
@@ -83,6 +95,9 @@ name=BR-376Rear
 engine_type=electric
 speed=120
 power=500
+# Fuel: 2841 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2841
+calibration_speed=120
 tractive_effort=50
 gear=80
 copyright=Kieron
@@ -101,9 +116,15 @@ rolling_resistance=13
 
 weight=42.1
 axles=4
-cost=1814400
-runningcost=90
-fixed_cost=5669
+cost=14176745
+upgrade_cost=4961760
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=13
@@ -125,6 +146,9 @@ Constraint[Next][3]=BR-378Front
 Constraint[Next][4]=BR-379Front
 Constraint[Next][5]=BR-387Front
 Constraint[Next][6]=none
+
+driver[0]=1
+multiple_working_type=37
 
 liverytype[0]=South-Eastern-Trains
 liverytype[1]=southeastern
@@ -171,9 +195,15 @@ rolling_resistance=13
 
 weight=36.3
 axles=4
-cost=1008000
-runningcost=0
-fixed_cost=2268
+cost=8879895
+upgrade_cost=3107862
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=13
 max_loading_time=50
@@ -189,6 +219,7 @@ Constraint[Prev][1]=BR-376MiddlePower
 
 Constraint[Next][0]=BR-376Rear
 Constraint[Next][1]=BR-376MiddlePower2
+
 
 liverytype[0]=South-Eastern-Trains
 liverytype[1]=southeastern
@@ -218,6 +249,9 @@ name=BR-376MiddlePower
 engine_type=electric
 speed=120
 power=500
+# Fuel: 2841 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2841
+calibration_speed=120
 tractive_effort=50
 gear=80
 copyright=Kieron
@@ -236,9 +270,15 @@ rolling_resistance=13
 
 weight=36.2
 axles=4
-cost=1814400
-runningcost=90
-fixed_cost=5669
+cost=14176745
+upgrade_cost=4961760
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=13
 max_loading_time=50
@@ -252,6 +292,7 @@ way_constraint_permissive[0]=0
 Constraint[Prev][0]=BR-376Front
 
 Constraint[Next][0]=BR-376Middle
+
 
 liverytype[0]=South-Eastern-Trains
 liverytype[1]=southeastern
@@ -281,6 +322,9 @@ name=BR-376MiddlePower2
 engine_type=electric
 speed=120
 power=500
+# Fuel: 2841 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2841
+calibration_speed=120
 tractive_effort=50
 gear=80
 copyright=Kieron
@@ -299,9 +343,15 @@ rolling_resistance=13
 
 weight=36.2
 axles=4
-cost=1814400
-runningcost=90
-fixed_cost=5669
+cost=14176745
+upgrade_cost=4961760
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=13
 max_loading_time=50
@@ -315,6 +365,7 @@ way_constraint_permissive[0]=0
 Constraint[Prev][0]=BR-376Middle
 
 Constraint[Next][0]=BR-376Rear
+
 
 liverytype[0]=South-Eastern-Trains
 liverytype[1]=southeastern

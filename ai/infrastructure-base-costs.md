@@ -1,6 +1,7 @@
 ---
 status: draft
-verified: New ex-15 @ 6d8ebdbc5 (working tree); simutrans-extended ex-15 @ 22cc3af
+verified: New ex-15 working tree, 2026-11-28; simutrans-extended ex-15 @ 22cc3af plus the
+  2026-11-28 working tree
 ---
 # Infrastructure base costs
 
@@ -14,21 +15,26 @@ history rests on a small number of anchors.
 
 ## The conversion chain
 
+The canonical table for every category of money, with its timescale and monthly factor, is
+[conversion-chains](conversion-chains.md). This section derives the two rows that concern ways.
+
 A `.dat` price is not a real price until four separate scalings are applied, and confusing any
 two of them changes the answer by an order of magnitude.
 
 1. **Engine scale.** `karte_t` calls `info->set_scale(get_settings().get_meters_per_tile())` on
    every way and structure descriptor. `set_scale_generic` in `simtypes.h` computes
-   `value * scale_factor / 1000`, so with `meters_per_tile = 125` a `.dat` cost of 55,000 becomes
-   6,875 in game Simucents per tile. `[CODE simutrans-extended ex-15 @ 22cc3af]`
+   `(value × scale_factor + 500) / 1000`, rounded to the nearest unit, so with
+   `meters_per_tile = 125` a `.dat` cost of 55,000 becomes 6,875 in game Simucents per tile.
+   `maintenance_milli` holds the exact `base_maintenance × scale_factor` in thousandths.
+   `[CODE simutrans-extended ex-15 working tree, 2026-11-28]`
 2. **Length.** `meters_per_tile = 125` in `config/simuconf.tab`, so a kilometre is eight tiles.
    `[CODE New ex-15 @ 6d8ebdbc5]`
-3. **Display.** The interface divides engine money by 100 before printing it.
-   `tooltip_with_price_maintenance` in `simtool.cc` passes `price/-100.0` and
-   `... / 100.0`, and `tool_build_way_t::get_tooltip` is the way tool that uses it. **This step
-   was missing from the earlier version of this document, and its absence made every pound figure
-   in this document and in the synthesis 100 times too large.**
-   `[CODE simutrans-extended ex-15 @ bdfdc8311]`
+3. **Display.** The interface divides engine money by 100 before printing it. The structured
+   tooltip divides in `tooltip_t::add_money`; the earlier unstructured path divided in
+   `tooltip_with_price_maintenance`. **This step was missing from the earlier version of this
+   document, and its absence made every pound figure in this document and in the synthesis 100 times
+   too large.**
+   `[CODE simutrans-extended ex-15 @ 427ce77f8d]`
 4. **Timescale.** 1 displayed Simucredit is £0.396311 in 1900 for a capital or annualised amount,
    and £0.005208 for revenue. A way's cost and its maintenance are both capital-side amounts, so
    both take the first rate. `[CODE New ex-15 @ 6d8ebdbc5]`
@@ -37,8 +43,13 @@ The four combine, for a way, to a single convenient factor:
 
 - real capital cost per kilometre = `.dat` cost × 0.125 × 8 ÷ 100 × 0.396311
   = **`.dat` cost × 0.00396311**;
-- real maintenance per kilometre per month = `.dat` maintenance × 0.125 × 8 ÷ 100 × 0.396311
-  = **`.dat` maintenance × 0.00396311**, and per year that × 12.
+- real maintenance per kilometre per month = `.dat` maintenance × 0.125 × 2 × 8 ÷ 100 × 0.396311
+  = **`.dat` maintenance × 0.00792622**, and per year that × 12. The `2` is
+  `calc_adjusted_monthly_figure` (16 ÷ 8 at the pakset settings), applied by
+  `finance_t::get_maintenance_with_bits` to the `maintenance[waytype]` accumulator into which
+  `weg_t` books `get_maintenance_milli()`. The milli carry makes the maintenance factor exact; the
+  structured way tooltip applies it, and the earlier unstructured tooltip omitted it.
+  `[CODE simutrans-extended ex-15 working tree, 2026-11-28]`
 
 For per-object classes the same factor applies once the engine scale is used instead of the tile
 count: a scaled one-tile object is `.dat` × 0.125 ÷ 100 × 0.396311 = `.dat` × 0.00049539, and an
@@ -54,6 +65,29 @@ An in-game tooltip read on 2026-11-17 confirms the mechanics: a 97.5 lb/yard ste
 figure is the same quantity divided by the year index in force at the time of the reading; the
 ratio between `.dat` and pounds does not depend on that index, because it cancels.
 `[CODE simutrans-extended ex-15 @ bdfdc8311]`
+
+## Forge costs
+
+A plain way's build price is `cost + forge_cost_waytype` per tile, not `cost` alone. The forge
+charge is the **bed preparation** — trimming, drainage, fencing — and is a separate
+`simuconf.tab` setting. Bulk earthworks (cuttings and embankments) are deliberately **excluded**:
+they are made with the raise/lower land tool, not with the forge. `[USER-DIRECTION:2026-11-22]`
+
+Settings from 2026-11-22 (midpoints of the synthesis ranges, at 1900 prices): 88,000 for track,
+315,000 road, 125,000 water, 225,000 tram, 95,000 narrow gauge, 108,000 maglev, 108,000 monorail,
+1,875,000 air. They are scaled by `meters_per_tile/1000` and indexed by `infrastructure`, exactly
+like the way's own `cost`. `settings_t::get_forge_cost` (settings.cc) and `wegbauer`
+(bauer/wegbauer.cc) show the charge; the parallel-way rule reduces it to
+`parallel_ways_forge_cost_percentage_*` (35 per cent for track) when a way of the same type
+already runs alongside, and to zero on a tile that already carries one. Bridges, tunnels, piers
+and way objects do not pay it. `[CODE simutrans-extended ex-15 @ 2ec587a]`
+
+The 2026-11-22 workbook revision splits the way figures explicitly: "way only" and "way + forge"
+in-game columns, and the same split in the suggested `.dat` values. The "way only" suggested
+figure is the value for the `.dat` `cost` field at the present settings; the "way only" in-game
+column is what the way object alone costs. At the new track forge of 88,000 the bed preparation
+is larger than most present way costs, which is the correction: the old 15,000 was £59 per route
+kilometre against a measured bed-preparation range of £250-400. `[USER-DIRECTION:2026-11-22]`
 
 ## What changing meters_per_tile would do
 
@@ -78,12 +112,13 @@ The per-tile land model, which is outstanding, may force a change to `meters_per
 does, the per-object family and the land values need rebalancing together; the length-based
 family does not.
 
-## A trap in the calibration workbook
+## A trap in the old calibration workbook
 
-`New/Infrastructure balancing calibration-2.ods` carries a sheet named "Capital to maintenance
-ratio" whose value 76.0917 is 5,843.84 real active hours a year divided by 76.8 Simutrans active
-hours a year. That is the **time compression** of the game, and it appears again as 0.013142 in
-the Currency conversion sheet.
+The 2023 working paper `New/Infrastructure balancing calibration-2.ods`, superseded for current
+values by `New/cost-balancing-capital.xlsx` and `New/cost-balancing-maintenance.xlsx`, carries a
+sheet named "Capital to maintenance ratio" whose value 76.0917 is 5,843.84 real active hours a year
+divided by 76.8 Simutrans active hours a year. That is the **time compression** of the game, and it
+appears again as 0.013142 in the Currency conversion sheet.
 
 It is not a scale factor. Treating it as one understates every capital figure by a factor of 9.5,
 which is the error this document was written to correct.

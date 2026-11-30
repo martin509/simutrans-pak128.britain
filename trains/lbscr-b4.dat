@@ -6,6 +6,10 @@ speed=145
 # Extrapolated
 power=352
 # http://en.wikipedia.org/wiki/LB%26SCR_B4_class
+# Fuel: 12500 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR B4 Class.
+fuel_per_km=12500
+calibration_speed=145
 tractive_effort=79
 copyright=James/jamespetts
 intro_year=1899
@@ -20,13 +24,22 @@ length=4
 
 weight=49
 axle_load=17
-cost=7000000
-runningcost=198
-fixed_cost=45833
+cost=6445443
+upgrade_cost=2255804
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1480857
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 upgrade[0]=LBSCR-B4x
 Constraint[Next][0]=LBSCR-B4-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Stroudley
 liverytype[1]=LBSCR-Marsh
@@ -108,8 +121,14 @@ length=4
 weight=32
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 #fixed_coupling[prev]=1
 Constraint[Prev][0]=LBSCR-B4

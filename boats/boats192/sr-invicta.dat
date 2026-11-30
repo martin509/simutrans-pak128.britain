@@ -8,6 +8,9 @@ smoke=Steam
 sound=ship-horn_a.wav
 speed=41
 power=8200
+# Fuel: 114089 g per km at 41 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=114089
+calibration_speed=41
 weight=1982
 length=10
 freight=Passagiere
@@ -15,9 +18,15 @@ payload[0]=0
 payload[1]=1004
 payload[2]=0
 payload[3]=300
-cost=84500000
-runningcost=415
-fixed_cost=235208
+cost=308121107
+upgrade_cost=21987782
+runningcost=0
+fixed_cost=166902
+initial_overhaul_cost=6162433
+max_overhaul_cost=15405275
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1940
 intro_month=6
 retire_year=1952
@@ -44,6 +53,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=SRInvictaAddMail
 Constraint[Prev][0]=none
+
+staff[7]=11
+staff[8]=19
+staff[9]=28
 
 EmptyImage[E][0]=../images/sr-invicta_E.0.0,-31,-46
 EmptyImage[SE][0]=../images/sr-invicta_SE.0.0,-31,-46

@@ -4,6 +4,9 @@ name=BR-314Front
 engine_type=electric
 speed=120
 power=328
+# Fuel: 2102 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2102
+calibration_speed=120
 tractive_effort=45
 gear=80
 copyright=Kieron/Rollmaterial
@@ -21,9 +24,15 @@ rolling_resistance=13
 
 weight=34.5
 axles=4
-cost=1120000
-runningcost=49
-fixed_cost=6933
+cost=10720873
+upgrade_cost=3752205
+runningcost=30
+fixed_cost=15507
+initial_overhaul_cost=865381
+max_overhaul_cost=1236201
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-508.wav
 
 can_lead_from_rear=1
@@ -40,6 +49,9 @@ Constraint[Prev][1]=BR-315Rear
 Constraint[Prev][2]=none
 
 Constraint[Next][0]=BR-314Pantograph
+
+driver[0]=1
+multiple_working_type=33
 
 liverytype[0]=BR-Blue
 liverytype[1]=Strathclyde-orange-black
@@ -95,9 +107,15 @@ rolling_resistance=13
 
 weight=33.0
 axles=4
-cost=1120000
-runningcost=0
-fixed_cost=1333
+cost=9420884
+upgrade_cost=3297209
+runningcost=30
+fixed_cost=15507
+initial_overhaul_cost=865381
+max_overhaul_cost=1236201
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 
 can_lead_from_rear=0
@@ -112,6 +130,7 @@ way_constraint_permissive[2]=2
 Constraint[Prev][0]=BR-314Front
 
 Constraint[Next][0]=BR-314Rear
+
 
 liverytype[0]=BR-Blue
 liverytype[1]=Strathclyde-orange-black
@@ -150,6 +169,9 @@ name=BR-314Rear
 engine_type=electric
 speed=120
 power=328
+# Fuel: 2102 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2102
+calibration_speed=120
 tractive_effort=45
 gear=80
 copyright=Kieron/Rollmaterial
@@ -167,9 +189,15 @@ rolling_resistance=13
 
 weight=34.5
 axles=4
-cost=1120000
-runningcost=49
-fixed_cost=6933
+cost=10720873
+upgrade_cost=3752205
+runningcost=30
+fixed_cost=15507
+initial_overhaul_cost=865381
+max_overhaul_cost=1236201
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-508.wav
 
 can_lead_from_rear=1
@@ -186,6 +214,10 @@ Constraint[Prev][0]=BR-314Pantograph
 Constraint[Next][0]=BR-314Front
 Constraint[Next][1]=BR-315Front
 Constraint[Next][2]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=33
 
 liverytype[0]=BR-Blue
 liverytype[1]=Strathclyde-orange-black

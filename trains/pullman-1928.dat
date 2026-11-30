@@ -19,9 +19,15 @@ length=11
 # http://www.kentrail.org.uk/Lucille_Pullman.htm
 weight=38.6
 axles=4
-cost=700000
-runningcost=0
-fixed_cost=730
+cost=3385220
+upgrade_cost=1184726
+runningcost=3
+fixed_cost=1428
+initial_overhaul_cost=50062
+max_overhaul_cost=71459
+overhauls_before_max_cost=3
+max_distance_between_overhauls=165000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -95,6 +101,8 @@ Constraint[Prev][25]=pullman-vestibule-parlour
 Constraint[Prev][26]=pullman-vestibule-kitchen
 Constraint[Prev][27]=pullman-vestibule-12-wheel-parlour
 Constraint[Prev][28]=pullman-vestibule-12-wheel-kitchen
+
+staff[3]=1
 
 liverytype[0]=Pullman-Cream-Umber
 liverytype[1]=WW2-Austerity
@@ -140,9 +148,15 @@ length=11
 # http://www.kentrail.org.uk/Lucille_Pullman.htm
 weight=38.6
 axles=4
-cost=700000
-runningcost=0
-fixed_cost=730
+cost=3385220
+upgrade_cost=1184726
+runningcost=3
+fixed_cost=1428
+initial_overhaul_cost=50062
+max_overhaul_cost=71459
+overhauls_before_max_cost=3
+max_distance_between_overhauls=165000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -217,6 +231,8 @@ Constraint[Prev][26]=pullman-vestibule-kitchen
 Constraint[Prev][27]=pullman-vestibule-12-wheel-parlour
 Constraint[Prev][28]=pullman-vestibule-12-wheel-kitchen
 
+staff[3]=1
+
 liverytype[0]=Pullman-Cream-Umber
 liverytype[1]=WW2-Austerity
 
@@ -261,9 +277,15 @@ length=11
 # http://www.kentrail.org.uk/Lucille_Pullman.htm
 weight=38.6
 axles=4
-cost=710000
-runningcost=0
-fixed_cost=1850
+cost=4907257
+upgrade_cost=1717439
+runningcost=3
+fixed_cost=1428
+initial_overhaul_cost=50062
+max_overhaul_cost=71459
+overhauls_before_max_cost=3
+max_distance_between_overhauls=165000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -339,6 +361,8 @@ Constraint[Prev][25]=pullman-vestibule-parlour
 Constraint[Prev][26]=pullman-vestibule-kitchen
 Constraint[Prev][27]=pullman-vestibule-12-wheel-parlour
 Constraint[Prev][28]=pullman-vestibule-12-wheel-kitchen
+
+staff[3]=3
 
 liverytype[0]=Pullman-Cream-Umber
 liverytype[1]=WW2-Austerity
@@ -386,9 +410,15 @@ length=11
 # http://www.kentrail.org.uk/Lucille_Pullman.htm
 weight=38.6
 axles=4
-cost=711000
-runningcost=0
-fixed_cost=1850
+cost=4907257
+upgrade_cost=1717439
+runningcost=3
+fixed_cost=1428
+initial_overhaul_cost=50062
+max_overhaul_cost=71459
+overhauls_before_max_cost=3
+max_distance_between_overhauls=165000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -409,6 +439,8 @@ comfort[4]=158
 Constraint[Next][0]=any
 
 Constraint[Prev][0]=any
+
+staff[3]=3
 
 liverytype[0]=Pullman-Cream-Umber
 liverytype[1]=WW2-Austerity
@@ -455,9 +487,15 @@ length=11
 # http://www.kentrail.org.uk/Lucille_Pullman.htm
 weight=38.6
 axles=4
-cost=700000
-runningcost=0
-fixed_cost=730
+cost=3385220
+upgrade_cost=1184726
+runningcost=3
+fixed_cost=1428
+initial_overhaul_cost=50062
+max_overhaul_cost=71459
+overhauls_before_max_cost=3
+max_distance_between_overhauls=165000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -503,6 +541,8 @@ Constraint[Next][27]=pullman-vestibule-12-wheel-parlour
 Constraint[Next][28]=pullman-vestibule-12-wheel-kitchen
 Constraint[Next][29]=none
 
+staff[2]=1
+
 liverytype[0]=Pullman-Cream-Umber
 liverytype[1]=WW2-Austerity
 
@@ -547,9 +587,15 @@ length=11
 # http://www.kentrail.org.uk/Lucille_Pullman.htm
 weight=38.6
 axles=4
-cost=700000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=730
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=130000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -593,6 +639,8 @@ Constraint[Prev][25]=pullman-vestibule-parlour
 Constraint[Prev][26]=pullman-vestibule-kitchen
 Constraint[Prev][27]=pullman-vestibule-12-wheel-parlour
 Constraint[Prev][28]=pullman-vestibule-12-wheel-kitchen
+
+staff[2]=1
 
 liverytype[0]=Pullman-Cream-Umber
 liverytype[1]=WW2-Austerity

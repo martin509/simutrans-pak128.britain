@@ -10,15 +10,24 @@ payload=10
 overcrowded_capacity=0
 speed=20
 power=16
+# Fuel: 300 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=20
 tractive_effort=1
 gear=50
 weight=1
 axle_load=1
 way_wear_factor=4
-length=4
-cost=37500
-runningcost=19
-fixed_cost=8020
+length=3
+cost=907161
+upgrade_cost=392621
+runningcost=29
+fixed_cost=2124
+initial_overhaul_cost=85589
+max_overhaul_cost=85589
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1901
 intro_month=4
 retire_year=1915
@@ -32,6 +41,8 @@ max_loading_time=50
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Private-operator
 

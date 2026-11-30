@@ -7,6 +7,11 @@ speed=146
 # Extrapolated
 power=240
 # http://www.greatwestern.org.uk/m_in_3001.htm
+# Fuel: 7880 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 3021 'Achillies' Class; coal range at full bunker about 580 km.
+fuel_per_km=7880
+calibration_speed=146
+range=580
 tractive_effort=54
 copyright=James/JamesPetts
 intro_year=1894
@@ -23,12 +28,21 @@ length=5
 weight=50.2
 # http://50orion.math.iastate.edu/jdhsmith/term/slgbgw.htm
 axle_load=18
-cost=5475750
-runningcost=180
-fixed_cost=29760
+cost=6265786
+upgrade_cost=2193025
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=nick-parry-gwr-city-class.wav
 
 Constraint[Next][0]=GWR-dean-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

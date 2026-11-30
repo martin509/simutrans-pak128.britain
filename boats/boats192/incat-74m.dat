@@ -6,14 +6,23 @@ waytype=water
 engine_type=diesel
 speed=70
 power=14400
+# Fuel: 38204 mL per km at 70 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=38204
+calibration_speed=70
 freight=Passagiere
 payload[0]=0
 payload[1]=450
 weight=300
 length=12
-cost=125000000
-runningcost=46
-fixed_cost=252083
+cost=228902029
+upgrade_cost=8732536
+runningcost=0
+fixed_cost=123978
+initial_overhaul_cost=4577011
+max_overhaul_cost=11445153
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1990
 intro_month=4
 
@@ -27,6 +36,10 @@ range=250
 
 Constraint[Next][0]=Incat74m(AddMail)
 Constraint[Prev][0]=none
+
+staff[7]=6
+staff[8]=3
+staff[9]=3
 
 EmptyImage[E]=../images/incat-74m.1.0,-31,-46
 EmptyImage[SE]=../images/incat-74m.1.1,-31,-46

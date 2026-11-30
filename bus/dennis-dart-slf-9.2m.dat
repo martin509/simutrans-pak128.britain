@@ -12,14 +12,23 @@ overcrowded_capacity=25
 speed=75
 # Cummins 6BT engine
 power=123
+# Fuel: 290 mL per km at 75 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=290
+calibration_speed=75
 tractive_effort=22
 gear=50
 weight=7.1
 axles=2
-length=6
-cost=2950000
-runningcost=37
-fixed_cost=9536
+length=5
+cost=2543457
+upgrade_cost=1271729
+runningcost=13
+fixed_cost=935
+initial_overhaul_cost=182483
+max_overhaul_cost=291892
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1995
 intro_month=6
 retire_year=2007
@@ -33,6 +42,8 @@ max_loading_time=137
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Metroline-blue-skirt
 liverytype[1]=Arriva-original

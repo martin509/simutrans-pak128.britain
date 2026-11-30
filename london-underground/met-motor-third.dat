@@ -7,6 +7,9 @@ engine_type=electric
 speed=65
 gear=80
 power=400
+# Fuel: 4615 Wh per km at 65 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4615
+calibration_speed=65
 tractive_effort=45
 copyright=James/jamespetts
 intro_year=1906
@@ -22,10 +25,16 @@ payload[3]=0
 overcrowded_capacity=20
 weight=45
 axles=4
-upgrade_price=3500000
-cost=4000000
-runningcost=241
-fixed_cost=9333
+upgrade_price=1154649
+cost=3552765
+upgrade_cost=1154649
+runningcost=6
+fixed_cost=2756
+initial_overhaul_cost=153819
+max_overhaul_cost=219625
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=lul-1938-stock-ff3170.wav
 length=7
 
@@ -54,6 +63,9 @@ Constraint[Next][2]=Metropolitan-Motor-Third-Back
 Constraint[Next][3]=Metropolitan-Motor-Third-Middle
 Constraint[Next][4]=Metropolitan-Motor-First-Middle
 Constraint[Next][5]=met-mv-stock-centre-first
+
+driver[0]=1
+multiple_working_type=21
 
 liverytype[0]=Metropolitan-Red
 liverytype[1]=LT
@@ -97,10 +109,16 @@ payload[3]=0
 overcrowded_capacity=35
 weight=20
 axles=4
-cost=755000
-upgrade_price=7000
-runningcost=0
-fixed_cost=899
+cost=0
+upgrade_cost=0
+upgrade_price=0
+runningcost=6
+fixed_cost=2756
+initial_overhaul_cost=153819
+max_overhaul_cost=219625
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 length=7
 
@@ -132,6 +150,7 @@ Constraint[Next][2]=Metropolitan-Motor-Third-Middle
 Constraint[Next][3]=Metropolitan-Motor-Third-Back
 Constraint[Next][4]=Metropolitan-Motor-First-Middle
 Constraint[Next][5]=met-mv-stock-centre-first
+
 
 liverytype[0]=Metropolitan-Red
 liverytype[1]=LT
@@ -175,10 +194,16 @@ payload[3]=48
 overcrowded_capacity=0
 weight=20
 axles=4
-cost=795000
-upgrade_price=7000
-runningcost=0
-fixed_cost=899
+cost=0
+upgrade_cost=0
+upgrade_price=0
+runningcost=6
+fixed_cost=2756
+initial_overhaul_cost=153819
+max_overhaul_cost=219625
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=10
 
 length=7
 
@@ -211,6 +236,7 @@ Constraint[Next][3]=Metropolitan-Motor-Third-Back
 Constraint[Next][4]=Metropolitan-Motor-First-Middle
 Constraint[Next][5]=met-mv-stock-centre-first
 
+
 liverytype[0]=Metropolitan-Red
 liverytype[1]=LT
 
@@ -240,6 +266,9 @@ engine_type=electric
 speed=65
 gear=80
 power=400
+# Fuel: 4615 Wh per km at 65 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4615
+calibration_speed=65
 tractive_effort=45
 copyright=James/jamespetts
 intro_year=1906
@@ -255,10 +284,16 @@ payload[3]=0
 overcrowded_capacity=20
 weight=45
 axles=4
-upgrade_price=3500000
-cost=4000000
-runningcost=241
-fixed_cost=9333
+upgrade_price=1154649
+cost=3552765
+upgrade_cost=1154649
+runningcost=6
+fixed_cost=2756
+initial_overhaul_cost=153819
+max_overhaul_cost=219625
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 length=7
 
@@ -287,6 +322,10 @@ Constraint[Prev][5]=met-mv-stock-centre-first
 Constraint[Next][0]=met-mv-stock-front
 Constraint[Next][1]=Metropolitan-Motor-Third-Front
 Constraint[Next][2]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=21
 
 liverytype[0]=Metropolitan-Red
 liverytype[1]=LT

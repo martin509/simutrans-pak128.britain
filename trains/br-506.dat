@@ -4,6 +4,9 @@ name=BR-506Front
 engine_type=electric
 speed=120
 power=552
+# Fuel: 3247 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3247
+calibration_speed=120
 gear=80
 tractive_effort=64
 copyright=Kieron/JamesPetts
@@ -20,9 +23,15 @@ length=10
 
 weight=51
 axles=4
-cost=1843000
-runningcost=111
-fixed_cost=11280
+cost=7799935
+upgrade_cost=2729977
+runningcost=20
+fixed_cost=8614
+initial_overhaul_cost=480633
+max_overhaul_cost=686733
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=15
 
@@ -39,6 +48,9 @@ Constraint[Prev][0]=BR-506Rear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-506Centre
+
+driver[0]=1
+multiple_working_type=64
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -92,9 +104,15 @@ length=10
 
 weight=26
 axles=4
-cost=1843000
-runningcost=0
-fixed_cost=2194
+cost=5520917
+upgrade_cost=1932220
+runningcost=20
+fixed_cost=8614
+initial_overhaul_cost=480633
+max_overhaul_cost=686733
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=15
 
@@ -110,6 +128,7 @@ comfort[1]=78
 Constraint[Prev][0]=BR-506Front
 
 Constraint[Next][0]=BR-506Rear
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -163,9 +182,15 @@ length=10
 
 weight=28
 axles=4
-cost=1843000
-runningcost=0
-fixed_cost=2194
+cost=5520917
+upgrade_cost=1932220
+runningcost=20
+fixed_cost=8614
+initial_overhaul_cost=480633
+max_overhaul_cost=686733
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=15
 
@@ -182,6 +207,12 @@ Constraint[Prev][0]=BR-506Centre
 
 Constraint[Next][0]=BR-506Front
 Constraint[Next][1]=none
+
+
+staff[2]=1
+
+driver[0]=1
+multiple_working_type=64
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

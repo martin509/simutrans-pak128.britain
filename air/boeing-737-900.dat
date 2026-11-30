@@ -11,6 +11,9 @@ engine_type=turbine
 # LRC (TAS)
 speed=844
 power=42159
+# Fuel: 4309 mL per km at 844 km/h (S: 737-900ER at 930 km sector: 3.83 kg/km, x0.90, /0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=4309
+calibration_speed=844
 tractive_effort=234
 #gear=1
 freight=Passagiere
@@ -21,10 +24,16 @@ payload[3]=12
 payload[4]=0
 weight=44.6
 #length=8
-cost=52000000
-upgrade_price=5000
-runningcost=169
-fixed_cost=86111
+cost=1015128018
+upgrade_cost=30453861
+upgrade_price=30453861
+runningcost=0
+fixed_cost=7553185
+initial_overhaul_cost=25378251
+max_overhaul_cost=50756502
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1998
 intro_month=4
 retire_year=2020
@@ -48,6 +57,9 @@ upgrade[0]=boeing-737-900er-high-density
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+staff[11]=4
+
 EmptyImage[E]=./images/boeing-737-900er_E.0.0
 EmptyImage[SE]=./images/boeing-737-900er_SE.0.0
 EmptyImage[S]=./images/boeing-737-900er_S.0.0
@@ -66,16 +78,25 @@ engine_type=turbine
 # LRC (TAS)
 speed=844
 power=42159
+# Fuel: 4309 mL per km at 844 km/h (S: 737-900ER at 930 km sector: 3.83 kg/km, x0.90, /0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=4309
+calibration_speed=844
 tractive_effort=234
 #gear=1
 freight=Passagiere
 payload[0]=215
 weight=44.6
 #length=8
-cost=52000000
-upgrade_price=5000
-runningcost=169
-fixed_cost=86111
+cost=1201579568
+upgrade_cost=36047448
+upgrade_price=36047448
+runningcost=0
+fixed_cost=8940494
+initial_overhaul_cost=30039439
+max_overhaul_cost=60079079
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1998
 intro_month=4
 retire_year=2020
@@ -95,6 +116,9 @@ upgrade[0]=boeing-737-900er
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=5
 
 EmptyImage[E]=./images/boeing-737-900er_E.0.0
 EmptyImage[SE]=./images/boeing-737-900er_SE.0.0

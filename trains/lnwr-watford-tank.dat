@@ -6,6 +6,10 @@ speed=96
 # Extrapolated
 power=208
 # Calculated using data from: http://orion.math.iastate.edu/jdhsmith/term/slgblnwr.htm
+# Fuel: 11600 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR Watford tank.
+fuel_per_km=11600
+calibration_speed=96
 tractive_effort=73
 copyright=James/jamespetts
 intro_year=1895
@@ -19,10 +23,19 @@ length=5
 
 weight=71
 axle_load=19
-cost=3700000
-runningcost=119
-fixed_cost=27083
+cost=8106765
+upgrade_cost=2837368
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard

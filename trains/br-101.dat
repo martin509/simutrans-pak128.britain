@@ -5,6 +5,9 @@ engine_type=diesel
 smoke=Diesel
 speed=113
 power=224
+# Fuel: 460 mL per km at 113 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=460
+calibration_speed=113
 gear=50
 tractive_effort=31
 copyright=Junna/JamesPetts
@@ -23,9 +26,15 @@ length=10
 
 weight=32.5
 axles=4
-cost=1240000
-runningcost=224
-fixed_cost=11292
+cost=6944041
+upgrade_cost=2430414
+runningcost=23
+fixed_cost=9876
+initial_overhaul_cost=551284
+max_overhaul_cost=787462
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=video47-class-121.wav
 
 can_lead_from_rear=1
@@ -53,6 +62,10 @@ Constraint[Prev][9]=none
 Constraint[Next][0]=BR-101-TSL
 Constraint[Next][1]=BR-101-DMCL
 Constraint[Next][2]=BR-101-DTCL
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=9
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -149,9 +162,15 @@ length=10
 
 weight=25.5
 axles=4
-cost=591000
-runningcost=0
-fixed_cost=704
+cost=6090167
+upgrade_cost=2131659
+runningcost=23
+fixed_cost=9876
+initial_overhaul_cost=551284
+max_overhaul_cost=787462
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -167,6 +186,7 @@ Constraint[Prev][0]=BR-101-DMBS
 
 Constraint[Next][0]=BR-101-DMCL
 Constraint[Next][1]=BR-101-DTCL
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -237,6 +257,9 @@ engine_type=diesel
 smoke=Diesel
 speed=113
 power=224
+# Fuel: 460 mL per km at 113 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=460
+calibration_speed=113
 gear=50
 tractive_effort=31
 copyright=Junna/JamesPetts
@@ -255,9 +278,15 @@ length=10
 
 weight=32.5
 axles=4
-cost=1240000
-runningcost=224
-fixed_cost=11292
+cost=6944041
+upgrade_cost=2430414
+runningcost=23
+fixed_cost=9876
+initial_overhaul_cost=551284
+max_overhaul_cost=787462
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=video47-class-121.wav
 
 can_lead_from_rear=1
@@ -283,6 +312,9 @@ Constraint[Next][5]=BR-120-DMBC
 Constraint[Next][6]=BR-114-DMBS
 Constraint[Next][7]=BR-110-DMBC
 Constraint[Next][8]=none
+
+driver[0]=1
+multiple_working_type=9
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -380,9 +412,15 @@ length=10
 
 weight=26.5
 axles=4
-cost=620000
-runningcost=0
-fixed_cost=738
+cost=6090167
+upgrade_cost=2131659
+runningcost=23
+fixed_cost=9876
+initial_overhaul_cost=551284
+max_overhaul_cost=787462
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=video47-class-121.wav
 
 can_lead_from_rear=1
@@ -408,6 +446,10 @@ Constraint[Next][5]=BR-120-DMBC
 Constraint[Next][6]=BR-114-DMBS
 Constraint[Next][7]=BR-110-DMBC
 Constraint[Next][8]=none
+
+
+driver[0]=1
+multiple_working_type=9
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

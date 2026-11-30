@@ -23,9 +23,15 @@ length=8
 
 weight=23
 axles=4
-cost=520000
-runningcost=0
-fixed_cost=619
+cost=2933050
+upgrade_cost=1026467
+runningcost=2
+fixed_cost=797
+initial_overhaul_cost=65807
+max_overhaul_cost=94068
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=89
@@ -173,9 +179,15 @@ length=8
 
 weight=23
 axles=4
-cost=530000
-runningcost=0
-fixed_cost=619
+cost=2933050
+upgrade_cost=1026467
+runningcost=2
+fixed_cost=797
+initial_overhaul_cost=65807
+max_overhaul_cost=94068
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=89
@@ -324,9 +336,15 @@ length=8
 
 weight=23
 axles=4
-cost=525000
-runningcost=0
-fixed_cost=619
+cost=2933050
+upgrade_cost=1026467
+runningcost=2
+fixed_cost=797
+initial_overhaul_cost=65807
+max_overhaul_cost=94068
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=89
@@ -475,9 +493,15 @@ length=8
 
 weight=22
 axles=4
-cost=520000
-runningcost=0
-fixed_cost=5419
+cost=2933050
+upgrade_cost=1026467
+runningcost=2
+fixed_cost=797
+initial_overhaul_cost=65807
+max_overhaul_cost=94068
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=89
@@ -535,6 +559,8 @@ Constraint[Next][43]=LMS-open-composite
 Constraint[Next][44]=LMS-cor-first
 Constraint[Next][45]=LMS-cor-composite
 Constraint[Next][46]=none
+
+staff[2]=1
 
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard
@@ -580,9 +606,15 @@ length=8
 
 weight=22
 axles=4
-cost=520000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5419
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=240000
+overhaul_month_tenths=10
 
 comfort[0]=0
 comfort[1]=89
@@ -639,6 +671,8 @@ Constraint[Prev][42]=LMS-open-first
 Constraint[Prev][43]=LMS-open-composite
 Constraint[Prev][44]=LMS-cor-first
 Constraint[Prev][45]=LMS-cor-composite
+
+staff[2]=1
 
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard
@@ -684,9 +718,15 @@ length=8
 
 weight=22
 axles=4
-cost=523000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5419
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=240000
+overhaul_month_tenths=10
 
 comfort[0]=0
 comfort[1]=89
@@ -744,6 +784,8 @@ Constraint[Prev][43]=LMS-open-composite
 Constraint[Prev][44]=LMS-cor-first
 Constraint[Prev][45]=LMS-cor-composite
 
+staff[2]=1
+
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard
 
@@ -787,9 +829,15 @@ length=8
 
 weight=22
 axles=4
-cost=523000
-runningcost=0
-fixed_cost=5419
+cost=2933050
+upgrade_cost=1026467
+runningcost=2
+fixed_cost=797
+initial_overhaul_cost=65807
+max_overhaul_cost=94068
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=89
@@ -848,6 +896,8 @@ Constraint[Next][44]=LMS-cor-first
 Constraint[Next][45]=LMS-cor-composite
 Constraint[Next][46]=none
 
+staff[2]=1
+
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard
 
@@ -886,9 +936,15 @@ length=8
 
 weight=21
 axles=4
-cost=520000
-runningcost=0
-fixed_cost=217
+cost=1776383
+upgrade_cost=621734
+runningcost=2
+fixed_cost=597
+initial_overhaul_cost=49456
+max_overhaul_cost=70450
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -1024,9 +1080,15 @@ length=8
 
 weight=21
 axles=4
-cost=570000
-runningcost=0
-fixed_cost=24238
+cost=1776383
+upgrade_cost=621734
+runningcost=2
+fixed_cost=597
+initial_overhaul_cost=49456
+max_overhaul_cost=70450
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -1127,6 +1189,8 @@ Constraint[Prev][42]=LMS-open-first
 Constraint[Prev][43]=LMS-open-composite
 Constraint[Prev][44]=LMS-cor-first
 Constraint[Prev][45]=LMS-cor-composite
+
+staff[3]=3
 
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard

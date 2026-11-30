@@ -1,5 +1,12 @@
+# Building staff, added 2026-11-29. staff[N] is the headcount for the whole
+# building, not per tile; wages come from config/staff.tab. Type 4 general
+# labourer; 12 workshop and maintenance; 13 signalling; 14 station and office.
+# Evidence and the per-type table: New/ai/staff-wages/building-staff.md.
+
 Obj=building
 Name=OldRoadDepotSteam
+cost=756981
+maintenance=473
 # must be 1*1
 type=depot
 waytype=road
@@ -8,7 +15,12 @@ noconstruction=1
 #NoInfo=1
 level=10
 population_and_visitor_demand_capacity=6
-employment_capacity=62
+employment_capacity=45
+staff[4]=9
+staff[12]=30
+staff[14]=4
+staff[17]=1
+staff[18]=1
 mail_demand=3
 class_proportion[0]=0
 class_proportion[1]=4
@@ -42,6 +54,8 @@ cursor=old-bus-depot-steam.1.2
 ----
 Obj=building
 Name=OldRoadDepot
+cost=1413032
+maintenance=883
 # must be 1*1
 type=depot
 waytype=road
@@ -50,7 +64,12 @@ noconstruction=1
 #NoInfo=1
 level=9
 population_and_visitor_demand_capacity=5
-employment_capacity=33
+employment_capacity=26
+staff[4]=3
+staff[12]=18
+staff[14]=3
+staff[17]=1
+staff[18]=1
 mail_demand=5
 class_proportion[0]=0
 class_proportion[1]=4
@@ -88,6 +107,8 @@ cursor=old-bus-depot.1.2
 ----
 Obj=building
 Name=OldRoadDepot2
+cost=1413032
+maintenance=883
 # must be 1*1
 type=depot
 waytype=road
@@ -96,7 +117,12 @@ noconstruction=1
 #NoInfo=1
 level=9
 population_and_visitor_demand_capacity=5
-employment_capacity=33
+employment_capacity=26
+staff[4]=3
+staff[12]=18
+staff[14]=3
+staff[17]=1
+staff[18]=1
 mail_demand=5
 class_proportion[0]=0
 class_proportion[1]=4
@@ -133,6 +159,8 @@ cursor=old-bus-depot.1.2
 ----
 Obj=building
 Name=OldRoadDepotElectric
+cost=1413032
+maintenance=883
 # must be 1*1
 type=depot
 waytype=road
@@ -141,7 +169,12 @@ noconstruction=1
 #NoInfo=1
 level=6
 population_and_visitor_demand_capacity=5
-employment_capacity=30
+employment_capacity=24
+staff[4]=3
+staff[12]=16
+staff[14]=3
+staff[17]=1
+staff[18]=1
 mail_demand=5
 class_proportion[0]=0
 class_proportion[1]=4

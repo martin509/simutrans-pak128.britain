@@ -5,6 +5,9 @@ smoke=Diesel-light
 speed=145
 gear=50
 power=260
+# Fuel: 383 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=383
+calibration_speed=145
 tractive_effort=50
 copyright=Kieron
 intro_year=1990
@@ -22,9 +25,15 @@ rolling_resistance=13
 
 weight=38.5
 axles=4
-cost=2100000
-runningcost=78
-fixed_cost=7094
+cost=8720424
+upgrade_cost=3052148
+runningcost=35
+fixed_cost=18231
+initial_overhaul_cost=1017383
+max_overhaul_cost=1453404
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=konakaboom-class-159.wav
 
 can_lead_from_rear=1
@@ -53,6 +62,9 @@ Constraint[Prev][12]=none
 Constraint[Next][0]=br-158-rear
 Constraint[Next][1]=br-158-centre
 
+driver[0]=1
+multiple_working_type=18
+
 liverytype[0]=Regional-Railways-Standard
 
 EmptyImage[E][0]=./railcars/br-158-front-rr_E.0.0
@@ -73,6 +85,9 @@ smoke=Diesel-light
 speed=145
 gear=50
 power=260
+# Fuel: 383 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=383
+calibration_speed=145
 tractive_effort=50
 copyright=Kieron
 intro_year=1990
@@ -90,9 +105,15 @@ rolling_resistance=13
 
 weight=38.5
 axles=4
-cost=2100000
-runningcost=78
-fixed_cost=1094
+cost=8720424
+upgrade_cost=3052148
+runningcost=35
+fixed_cost=18231
+initial_overhaul_cost=1017383
+max_overhaul_cost=1453404
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -106,6 +127,7 @@ comfort[1]=118
 Constraint[Prev][0]=br-158-front
 
 Constraint[Next][0]=br-158-rear
+
 
 liverytype[0]=Regional-Railways-Standard
 
@@ -127,6 +149,9 @@ smoke=Diesel-light
 speed=145
 gear=50
 power=260
+# Fuel: 383 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=383
+calibration_speed=145
 tractive_effort=50
 copyright=Kieron
 intro_year=1990
@@ -144,9 +169,15 @@ rolling_resistance=13
 
 weight=38.5
 axles=4
-cost=2100000
-runningcost=78
-fixed_cost=7094
+cost=0
+upgrade_cost=0
+runningcost=35
+fixed_cost=18231
+initial_overhaul_cost=1017383
+max_overhaul_cost=1453404
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=1
 bidirectional=0
@@ -174,6 +205,10 @@ Constraint[Next][10]=br-144-1-front
 Constraint[Next][11]=BR-170Front
 Constraint[Next][12]=br-159-front
 Constraint[Next][13]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=18
 
 liverytype[0]=Regional-Railways-Standard
 

@@ -6,24 +6,35 @@ freight=Bucher
 payload=12
 engine_type=petrol
 power=50
+# Fuel: 110 mL per km at 82 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=110
+calibration_speed=82
 tractive_effort=6
 gear=50
 speed=82
 weight=2
-cost=97500
-runningcost=38
-fixed_cost=8051
+cost=272513
+upgrade_cost=136257
+runningcost=4
+fixed_cost=164
+initial_overhaul_cost=27049
+max_overhaul_cost=81350
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1968
 intro_month=7
 retire_year=1984
 retire_month=11
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=300
+
+driver[5]=1
 
 EmptyImage[E]=./images/austin-morris-ea-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/austin-morris-ea-piece_SE.0.0,-13,0
@@ -44,25 +55,36 @@ payload=12
 engine_type=petrol
 smoke=Diesel
 power=50
+# Fuel: 110 mL per km at 82 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=110
+calibration_speed=82
 tractive_effort=6
 gear=50
 speed=82
 weight=2
-cost=97500
-runningcost=38
-fixed_cost=8051
+cost=690367
+upgrade_cost=345183
+runningcost=13
+fixed_cost=775
+initial_overhaul_cost=69037
+max_overhaul_cost=207110
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1968
 intro_month=7
 retire_year=1984
 retire_month=11
 
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=300
+
+driver[5]=1
 
 EmptyImage[E]=./images/austin-morris-ea-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/austin-morris-ea-cool_SE.0.0,-13,0
@@ -83,24 +105,35 @@ payload=340
 engine_type=petrol
 smoke=Diesel
 power=50
+# Fuel: 110 mL per km at 82 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=110
+calibration_speed=82
 tractive_effort=6
 gear=50
 speed=82
 weight=2
-cost=97500
-runningcost=38
-fixed_cost=8051
+cost=371425
+upgrade_cost=185713
+runningcost=8
+fixed_cost=454
+initial_overhaul_cost=37143
+max_overhaul_cost=111428
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1968
 intro_month=7
 retire_year=1984
 retire_month=11
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=20
 max_loading_time=250
+
+driver[5]=1
 
 EmptyImage[E]=./images/austin-morris-ea-post_E.0.0,-33,14
 EmptyImage[SE]=./images/austin-morris-ea-post_SE.0.0,-13,0

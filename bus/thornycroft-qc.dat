@@ -10,16 +10,26 @@ payload=12
 engine_type=petrol
 # 104hp
 power=76
+# Fuel: 380 mL per km at 47 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=47
 tractive_effort=15
 gear=50
 speed=47
 weight=6
 axle_load=9
+length=5
 way_wear_factor=48054
-cost=140000
+cost=1140518
+upgrade_cost=570259
 # 4.62mpg
-runningcost=76
-fixed_cost=8073
+runningcost=19
+fixed_cost=1107
+initial_overhaul_cost=83571
+max_overhaul_cost=250510
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1938
@@ -30,6 +40,8 @@ max_loading_time=540
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-qc-bulk-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-qc-bulk-empty_SE.0.0,-13,0
@@ -99,15 +111,25 @@ payload=12
 engine_type=petrol
 smoke=Diesel
 power=76
+# Fuel: 380 mL per km at 47 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=47
 tractive_effort=15
 gear=50
 speed=47
 weight=6
 axle_load=9
+length=5
 way_wear_factor=48054
-cost=140000
-runningcost=76
-fixed_cost=8073
+cost=1140518
+upgrade_cost=570259
+runningcost=19
+fixed_cost=1107
+initial_overhaul_cost=83571
+max_overhaul_cost=250510
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1938
@@ -117,6 +139,8 @@ min_loading_time=160
 max_loading_time=540
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-qc-long-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-qc-long-empty_SE.0.0,-13,0
@@ -157,15 +181,25 @@ payload=14
 engine_type=petrol
 smoke=Diesel
 power=76
+# Fuel: 380 mL per km at 47 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=47
 tractive_effort=15
 gear=50
 speed=47
 weight=6
 axle_load=7
+length=5
 way_wear_factor=17586
-cost=140000
-runningcost=76
-fixed_cost=8073
+cost=470338
+upgrade_cost=235169
+runningcost=7
+fixed_cost=264
+initial_overhaul_cost=31894
+max_overhaul_cost=95481
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1938
@@ -176,6 +210,8 @@ max_loading_time=540
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-qc-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-qc-piece_SE.0.0,-13,0
@@ -197,15 +233,25 @@ payload=14
 engine_type=petrol
 smoke=Diesel
 power=77
+# Fuel: 380 mL per km at 47 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=47
 tractive_effort=15
 gear=50
 speed=47
 weight=6
 axle_load=7
+length=5
 way_wear_factor=17586
-cost=140000
-runningcost=77
-fixed_cost=8073
+cost=1279803
+upgrade_cost=639901
+runningcost=20
+fixed_cost=1187
+initial_overhaul_cost=89627
+max_overhaul_cost=268678
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1938
@@ -216,6 +262,8 @@ max_loading_time=540
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-qc-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-qc-cool_SE.0.0,-13,0
@@ -236,15 +284,25 @@ payload=14
 engine_type=petrol
 smoke=Diesel
 power=76
+# Fuel: 380 mL per km at 39 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=39
 tractive_effort=15
 gear=50
 speed=39
 weight=6
 axle_load=6
+length=5
 way_wear_factor=9462
-cost=140000
-runningcost=76
-fixed_cost=8073
+cost=1279803
+upgrade_cost=639901
+runningcost=20
+fixed_cost=1187
+initial_overhaul_cost=89627
+max_overhaul_cost=268678
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1938
@@ -255,6 +313,8 @@ max_loading_time=540
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-qc-livestock_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-qc-livestock_SE.0.0,-13,0
@@ -276,15 +336,25 @@ payload=14
 engine_type=petrol
 smoke=Diesel
 power=76
+# Fuel: 380 mL per km at 47 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=47
 tractive_effort=15
 gear=50
 speed=47
 weight=6
 axle_load=9
+length=5
 way_wear_factor=48054
-cost=140000
-runningcost=76
-fixed_cost=8073
+cost=1279803
+upgrade_cost=639901
+runningcost=20
+fixed_cost=1187
+initial_overhaul_cost=89627
+max_overhaul_cost=268678
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1938
@@ -295,6 +365,8 @@ max_loading_time=540
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-qc-tanker_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-qc-tanker_SE.0.0,-13,0
@@ -315,15 +387,25 @@ payload=1
 engine_type=petrol
 smoke=Diesel
 power=76
+# Fuel: 380 mL per km at 47 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=47
 tractive_effort=15
 gear=50
 speed=47
 weight=6
 axle_load=6
+length=5
 way_wear_factor=9469
-cost=140000
-runningcost=76
-fixed_cost=8073
+cost=262420
+upgrade_cost=131210
+runningcost=3
+fixed_cost=108
+initial_overhaul_cost=13121
+max_overhaul_cost=39363
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1938
@@ -334,6 +416,8 @@ max_loading_time=540
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-qc-cars-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-qc-cars-empty_SE.0.0,-13,0

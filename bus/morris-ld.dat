@@ -8,24 +8,35 @@ freight=Bucher
 payload=12
 engine_type=petrol
 power=41
+# Fuel: 120 mL per km at 77 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=120
+calibration_speed=77
 tractive_effort=9
 gear=50
 speed=77
 weight=2
-cost=97500
-runningcost=33
-fixed_cost=8051
+cost=312886
+upgrade_cost=156443
+runningcost=4
+fixed_cost=151
+initial_overhaul_cost=18168
+max_overhaul_cost=54503
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1952
 intro_month=5
 retire_year=1968
 retire_month=7
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=300
+
+driver[5]=1
 
 EmptyImage[E]=./images/morris-ld-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/morris-ld-piece_SE.0.0,-13,0
@@ -45,24 +56,35 @@ freight=meat
 payload=12
 engine_type=petrol
 power=41
+# Fuel: 120 mL per km at 77 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=120
+calibration_speed=77
 tractive_effort=9
 gear=50
 speed=77
 weight=2
-cost=97500
-runningcost=33
-fixed_cost=8051
+cost=797354
+upgrade_cost=398677
+runningcost=12
+fixed_cost=688
+initial_overhaul_cost=51878
+max_overhaul_cost=155635
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1952
 intro_month=5
 retire_year=1968
 retire_month=7
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=300
+
+driver[5]=1
 
 EmptyImage[E]=./images/morris-ld-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/morris-ld-cool_SE.0.0,-13,0
@@ -81,24 +103,35 @@ freight=Post
 payload=340
 engine_type=petrol
 power=41
+# Fuel: 120 mL per km at 76 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=120
+calibration_speed=76
 tractive_effort=9
 gear=50
 speed=76
 weight=2
-cost=97500
-runningcost=33
-fixed_cost=8051
+cost=427947
+upgrade_cost=213973
+runningcost=7
+fixed_cost=386
+initial_overhaul_cost=29068
+max_overhaul_cost=87406
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1952
 intro_month=5
 retire_year=1968
 retire_month=7
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=25
 max_loading_time=250
+
+driver[5]=1
 
 EmptyImage[E]=./images/morris-ld-post_E.0.0,-33,14
 EmptyImage[SE]=./images/morris-ld-post_SE.0.0,-13,0

@@ -8,6 +8,9 @@ sound=ship-horn_a.wav
 speed=26
 power=5400
 #gear=1200
+# Fuel: 303325 g per km at 26 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=303325
+calibration_speed=26
 freight=Passagiere
 payload[0]=0
 payload[1]=3000
@@ -16,9 +19,15 @@ payload[3]=0
 payload[4]=450
 weight=3000
 length=14
-cost=532224000
-runningcost=573
-fixed_cost=1893760
+cost=940027428
+upgrade_cost=267466712
+runningcost=0
+fixed_cost=649693
+initial_overhaul_cost=23988635
+max_overhaul_cost=59971689
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1858
 intro_month=1
 retire_year=1889
@@ -37,6 +46,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=SSGreatEasternAddMail
 Constraint[Prev][0]=none
+
+staff[7]=21
+staff[8]=333
+staff[9]=64
 
 EmptyImage[E]=../images/ss-great-eastern_E.0.0,-31,-46
 EmptyImage[SE]=../images/ss-great-eastern_SE.0.0,-31,-46

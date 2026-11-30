@@ -7,6 +7,10 @@ speed=72
 # Extrapolated
 power=72
 # Calculated using data from: https://en.wikipedia.org/wiki/Lew_(locomotive)
+# Fuel: 6150 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for Manning-Wardle tank (s'heated).
+fuel_per_km=6150
+calibration_speed=72
 tractive_effort=32
 copyright=JamesPetts
 intro_year=1925
@@ -23,16 +27,25 @@ rolling_resistance=18
 weight=27.7
 # http://orion.math.iastate.edu/jdhsmith/term/slgblb.htm
 axle_load=6
-cost=3611645
-upgrade_price=656663
-runningcost=36
-fixed_cost=16875
+cost=3314569
+upgrade_cost=1160099
+upgrade_price=1160099
+runningcost=23
+fixed_cost=7362
+initial_overhaul_cost=339733
+max_overhaul_cost=1019401
+overhauls_before_max_cost=4
+max_distance_between_overhauls=150000
+overhaul_month_tenths=10
 sound=the-mart-ban-wllr-tank.wav
 
 #upgrade[0]=manning-wardle-2-6-2t-superheated
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=SR-Olive-Green
 liverytype[1]=SR-Malachite-Green

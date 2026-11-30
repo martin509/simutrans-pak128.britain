@@ -1,6 +1,6 @@
 ---
 status: draft
-verified: New master @ 96a2c9593
+verified: New ex-15 working tree, 2026-11-23; simutrans-extended master @ d09e920
 ---
 # Vehicle fields
 
@@ -69,6 +69,17 @@ The general rule is a hard-coded default in makeobj: absent keys are read as emp
   the force of the brakes on the wheels. If omitted it is `BRAKE_FORCE_UNKNOWN` (65535), which
   the engine treats as unknown rather than zero; a value of 0 means an unbraked vehicle.
   `[CODE simutrans-extended master @ d09e920]`
+- An unknown `brake_force` is not treated as zero: `potential_convoy_t::get_brake_summary`
+  substitutes a force derived from the vehicle's weight, about half the weight in kilogrammes
+  expressed in newtons. A vehicle that is meant to brake must therefore still declare a value,
+  or its braking will silently follow that fallback rather than the pakset's convention.
+  `[CODE simutrans-extended ex-15]`
+- Pakset convention for continuous-braked carriages: about 0.42 kN per tonne, rounded to a whole
+  number and never below the unfitted counterpart. The fitted four-wheel carriage of 9.6 t uses 4,
+  the fitted suburban carriage of 10 t uses 4, and the same ratio reproduces the hand-brake brake
+  vans already in the data (7.2 t at 3, 17.5 t at 7). Every fitted carriage in `New/` now declares
+  a value; before 2026-11-23 seventeen of them omitted the field and fell back to the weight
+  estimate. `[CODE New ex-15 working tree, 2026-11-23]`
 - `weight` is in kilogrammes; if omitted it is 0.
   `[CODE simutrans-extended master @ d09e920]`
 - `axles` counts the vehicle's axles; it is not stored directly. If omitted it is 1 for water
@@ -76,8 +87,11 @@ The general rule is a hard-coded default in makeobj: absent keys are read as emp
 - `axle_load` is the load of the heaviest axle, used in routing against each way's limit. If
   omitted it is computed as `weight / axles` in tonnes.
   `[CODE simutrans-extended master @ d09e920]`
-- `length` is in eighths of a tile, so 8 is half a tile. If omitted it is 8.
-  `[CODE simutrans-extended master @ d09e920]`
+- `length` is in carunits, of which there are 16 to a tile: 8 is half a tile and 4 a quarter.
+  If omitted it is 8. One carunit is 1.875 m at the pak's graphics scale (30 m per tile); the
+  value, however, must cover the drawn sprite rather than the real body, because the field
+  spaces the images. Derivation and method: [road-vehicle-lengths](road-vehicle-lengths.md).
+  `[CODE simutrans-extended master @ d09e920]` `[CODE New master @ fc87c0424]`
 - `waytype` selects the way system: `track`, `road`, `tram_track`, `water`, `air`,
   `narrowgauge_track`, `maglev_track`. It is required: if omitted, makeobj aborts with an
   invalid-waytype error. `[CODE simutrans-extended master @ d09e920]`
@@ -95,6 +109,12 @@ The general rule is a hard-coded default in makeobj: absent keys are read as emp
 - `range` is the maximum kilometres between stops, used by aircraft and some road vehicles;
   if omitted it is 0 (no limit). `minimum_runway_length` gates aircraft by airfield size; if
   omitted it is 0. `[CODE simutrans-extended master @ d09e920]`
+- `fuel_per_km`, `calibration_speed` and `cut_off_speed` make the engine charge fuel on top of the
+  maintenance in `runningcost`. `fuel_per_km` is the fuel consumed per kilometre in thousandths of
+  the fuel unit — grammes of coal, millilitres of liquid fuel or watt-hours of electricity — and
+  `calibration_speed` is the speed it was measured at. If either is omitted it is 0, and a fuel figure
+  with no calibration speed charges nothing. Full model and the researched figures:
+  [fuel-consumption](../fuel-consumption.md).
 - `way_wear_factor` is the wear the vehicle inflicts on ways, in standard 8-tonne axle loads
   times 10,000, applied on every tile traversed. If omitted it is left uninitialised and the
   engine computes it from waytype, axle load, weight and steam hammer-blow during scaling.

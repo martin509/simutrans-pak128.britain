@@ -12,14 +12,23 @@ overcrowded_capacity=26
 speed=75
 # Cummins 6BT engine
 power=123
+# Fuel: 290 mL per km at 75 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=290
+calibration_speed=75
 tractive_effort=22
 gear=50
 weight=7.3
 axles=2
 length=6
-cost=2950000
-runningcost=37
-fixed_cost=9073
+cost=2511159
+upgrade_cost=1255580
+runningcost=13
+fixed_cost=957
+initial_overhaul_cost=186520
+max_overhaul_cost=298352
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1989
 intro_month=11
 retire_year=1999
@@ -33,6 +42,8 @@ max_loading_time=160
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=LT-revised
 liverytype[1]=Metroline-blue-skirt
@@ -90,14 +101,23 @@ overcrowded_capacity=28
 speed=75
 # Cummins 6BT engine
 power=123
+# Fuel: 290 mL per km at 75 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=290
+calibration_speed=75
 tractive_effort=22
 gear=50
 weight=7.3
 axles=2
 length=6
-cost=2980000
-runningcost=37
-fixed_cost=9104
+cost=2424359
+upgrade_cost=1212179
+runningcost=13
+fixed_cost=946
+initial_overhaul_cost=184502
+max_overhaul_cost=295122
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1989
 intro_month=11
 retire_year=1999
@@ -111,6 +131,8 @@ max_loading_time=114
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=LT-revised
 liverytype[1]=Metroline-blue-skirt

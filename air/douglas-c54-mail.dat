@@ -5,6 +5,9 @@ waytype=air
 engine_type=petrol
 speed=365
 power=3760
+# Fuel: 2679 mL per km at 365 km/h (M: C-54/DC-4, 4x1,450 hp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=2679
+calibration_speed=365
 tractive_effort=28
 freight=Post
 #capacity: 11.0t
@@ -12,9 +15,15 @@ payload[0]=0
 payload[1]=11000
 weight=22.1
 #length=8
-cost=8000000
-runningcost=151
-fixed_cost=15556
+cost=224286482
+upgrade_cost=112143241
+runningcost=0
+fixed_cost=1668831
+initial_overhaul_cost=5607112
+max_overhaul_cost=11214425
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1942
 intro_month=2
 retire_year=1947
@@ -35,6 +44,8 @@ sound=betteraircraftfabric-dc4.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/Douglas_DC4_C54_Mail.0.2
 EmptyImage[SE]=./images/Douglas_DC4_C54_Mail.0.1

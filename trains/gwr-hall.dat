@@ -12,6 +12,11 @@ speed=137
 # by in-game tests adjusted for by gradient. That is to be preferred
 # given the better efficiency given. 
 power=410
+# Fuel: 10940 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 4900 Hall Class; coal range at full bunker about 557 km.
+fuel_per_km=10940
+calibration_speed=137
+range=557
 tractive_effort=121
 copyright=James
 intro_year=1928
@@ -25,10 +30,16 @@ length=7
 
 weight=76.2
 axle_load=19
-cost=9121000
-upgrade_price=1894200
-runningcost=235
-fixed_cost=31601
+cost=7548246
+upgrade_cost=3337985
+upgrade_price=3337985
+runningcost=24
+fixed_cost=7735
+initial_overhaul_cost=327420
+max_overhaul_cost=982461
+overhauls_before_max_cost=2
+max_distance_between_overhauls=141528
+overhaul_month_tenths=15
 sound=keithpeter-gwr-hall.wav
 increase_maintenance_after_years=16
 years_before_maintenance_max_reached=13
@@ -36,6 +47,9 @@ years_before_maintenance_max_reached=13
 upgrade[0]=GWR-Modified-Hall
 
 Constraint[Next][0]=GWR-Hall-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-chocolate-cream-lined
 liverytype[1]=WW2-Austerity
@@ -98,8 +112,14 @@ length=4
 weight=47
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=141528
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=16
 years_before_maintenance_max_reached=13

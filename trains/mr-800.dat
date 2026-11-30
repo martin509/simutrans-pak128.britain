@@ -11,6 +11,10 @@ tractive_effort=53
 # This was on the flat. This is average, not top, speed, so is too low for calibration purposes.
 # Therefore, extrapolated.
 power=208
+# Fuel: 9350 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for MR 800 class (rebuilt).
+fuel_per_km=9350
+calibration_speed=125
 copyright=Kieron/JamesPetts
 intro_year=1875
 intro_month=3
@@ -25,15 +29,24 @@ brake_force=0
 # Weight given by Ahrons, p. 189
 weight=41.1
 axle_load=15
-cost=10500000
-upgrade_price=2100000
-runningcost=252
-fixed_cost=32755
+cost=5276664
+upgrade_cost=1715017
+upgrade_price=1715017
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=40
 years_before_maintenance_max_reached=40
 
 Constraint[Next][0]=MR-Kirtley156Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=MR-Early
 liverytype[1]=MR-Standard

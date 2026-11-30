@@ -6,6 +6,11 @@ speed=90
 # Extrapolated
 power=445
 # https://en.wikipedia.org/wiki/GWR_2884_Class
+# Fuel: 18800 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 2884 Class; coal range at full bunker about 218 km.
+fuel_per_km=18800
+calibration_speed=90
+range=218
 tractive_effort=157
 copyright=James/JamesPetts
 intro_year=1938
@@ -20,14 +25,23 @@ length=6
 weight=77.5
 # https://en.wikipedia.org/wiki/GWR_2884_Class
 axle_load=17
-cost=5940000
-runningcost=156
-fixed_cost=44550
+cost=10549291
+upgrade_cost=3692252
+runningcost=28
+fixed_cost=9069
+initial_overhaul_cost=347606
+max_overhaul_cost=1042817
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=keithpeter-gwr-hall.wav
 
 Constraint[Next][0]=gwr-2884-tender
 
 # NOTE: This shares a .blend file with the 2800
+driver[0]=1
+staff[1]=1
+
 liverytype[0]=GWR-chocolate-cream-lined
 liverytype[1]=WW2-Austerity
 liverytype[2]=BR-Early
@@ -79,8 +93,14 @@ length=4
 weight=40.6
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 Constraint[Prev][0]=gwr-2884
 

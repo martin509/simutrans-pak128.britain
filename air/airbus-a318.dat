@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=828
 power=36000
+# Fuel: 3579 mL per km at 828 km/h (M: CFM56-5A1, cruise SFC 0.596; A320 L/D 16.3). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3579
+calibration_speed=828
 tractive_effort=200
 freight=Passagiere
 payload[0]=0
@@ -13,11 +16,17 @@ payload[2]=0
 payload[3]=8
 weight=48
 #length=8
-cost=30000000
+cost=693384741
+upgrade_cost=20801643
 # Upgrade consists just of changing seats
-upgrade_price=5000
-runningcost=90
-fixed_cost=70833
+upgrade_price=20801643
+runningcost=0
+fixed_cost=5159214
+initial_overhaul_cost=17334669
+max_overhaul_cost=34669338
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=2003
 intro_month=7
 comfort[0]=0
@@ -41,6 +50,9 @@ upgrade[0]=airbus-a318-high-density
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+staff[11]=3
+
 EmptyImage[E]=./images/A318_BritishAirways.0.2
 EmptyImage[SE]=./images/A318_BritishAirways.0.1
 EmptyImage[S]=./images/A318_BritishAirways.0.0
@@ -59,16 +71,25 @@ waytype=air
 engine_type=turbine
 speed=828
 power=36000
+# Fuel: 3579 mL per km at 828 km/h (M: CFM56-5A1, cruise SFC 0.596; A320 L/D 16.3). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3579
+calibration_speed=828
 tractive_effort=200
 freight=Passagiere
 payload[0]=132
 weight=48
 #length=8
-cost=30000000
+cost=831833585
+upgrade_cost=24954947
 # Upgrade consists just of changing seats
-upgrade_price=5000
-runningcost=90
-fixed_cost=70833
+upgrade_price=24954947
+runningcost=0
+fixed_cost=6189361
+initial_overhaul_cost=20795789
+max_overhaul_cost=41591780
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=2003
 intro_month=7
 comfort[0]=92
@@ -88,6 +109,9 @@ upgrade[0]=airbus-a318
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=3
 
 EmptyImage[E]=./images/A318_BritishAirways.0.2
 EmptyImage[SE]=./images/A318_BritishAirways.0.1

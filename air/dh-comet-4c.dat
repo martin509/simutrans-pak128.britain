@@ -8,6 +8,9 @@ waytype=air
 engine_type=turbine
 speed=805
 power=28195
+# Fuel: 5149 mL per km at 805 km/h (M: Avon RA.29 turbojet). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=5149
+calibration_speed=805
 tractive_effort=187
 #gear=1
 freight=Passagiere
@@ -20,12 +23,18 @@ payload[4]=28
 # http://www.oocities.org/capecanaveral/lab/8803/fcomette.htm
 weight=36.1
 #length=8
-cost=14400000
-upgrade_price=5000
+cost=509218265
+upgrade_cost=15276487
+upgrade_price=15276487
 # 5,560lb/h per engine: 
 # http://www.oocities.org/capecanaveral/lab/8803/fcomette.htm
-runningcost=170
-fixed_cost=60000
+runningcost=0
+fixed_cost=3788910
+initial_overhaul_cost=12730406
+max_overhaul_cost=25461014
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1960
 intro_month=1
 retire_year=1966
@@ -53,6 +62,9 @@ upgrade[0]=dh-comet-4c-high-density
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=4
+staff[11]=2
+
 EmptyImage[E]=./images/dh-comet-4c_E.0.0
 EmptyImage[SE]=./images/dh-comet-4c_SE.0.0
 EmptyImage[S]=./images/dh-comet-4c_S.0.0
@@ -73,6 +85,9 @@ waytype=air
 engine_type=turbine
 speed=805
 power=28195
+# Fuel: 5149 mL per km at 805 km/h (M: Avon RA.29 turbojet). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=5149
+calibration_speed=805
 tractive_effort=187
 #gear=1
 freight=Passagiere
@@ -83,12 +98,18 @@ payload[2]=119
 # http://www.oocities.org/capecanaveral/lab/8803/fcomette.htm
 weight=36.1
 #length=8
-cost=14400000
-upgrade_price=5000
+cost=726374993
+upgrade_cost=21791169
+upgrade_price=21791169
 # 5,560lb/h per engine: 
 # http://www.oocities.org/capecanaveral/lab/8803/fcomette.htm
-runningcost=170
-fixed_cost=60000
+runningcost=0
+fixed_cost=5404691
+initial_overhaul_cost=18159476
+max_overhaul_cost=36318750
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1960
 intro_month=1
 retire_year=1966
@@ -113,6 +134,9 @@ upgrade[0]=dh-comet-4c
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
+staff[11]=3
 
 EmptyImage[E]=./images/dh-comet-4c_E.0.0
 EmptyImage[SE]=./images/dh-comet-4c_SE.0.0

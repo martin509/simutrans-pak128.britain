@@ -4,6 +4,9 @@ engine_type=electric
 speed=72
 gear=80
 power=220
+# Fuel: 2157 Wh per km at 72 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2157
+calibration_speed=72
 tractive_effort=51
 length=8
 copyright=James
@@ -19,9 +22,15 @@ overcrowded_capacity=138
 
 weight=26
 axles=4
-cost=1000000
-runningcost=88
-fixed_cost=6833
+cost=3108670
+upgrade_cost=1088034
+runningcost=12
+fixed_cost=6313
+initial_overhaul_cost=352249
+max_overhaul_cost=503241
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 upgrade[0]=BR-Class483Front
 
@@ -43,6 +52,9 @@ Constraint[Prev][1]=none
 
 Constraint[Next][0]=1938TubeStockNDM
 
+driver[0]=1
+multiple_working_type=20
+
 EmptyImage[E]=./images/lu-1938.0.0
 EmptyImage[SE]=./images/lu-1938.0.1
 EmptyImage[S]=./images/lu-1938.0.2
@@ -58,6 +70,9 @@ engine_type=electric
 speed=72
 gear=80
 power=220
+# Fuel: 2157 Wh per km at 72 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2157
+calibration_speed=72
 tractive_effort=51
 length=8
 copyright=James
@@ -73,9 +88,15 @@ overcrowded_capacity=130
 
 weight=25
 axles=4
-cost=800000
-runningcost=88
-fixed_cost=6667
+cost=3108670
+upgrade_cost=1088034
+runningcost=12
+fixed_cost=6313
+initial_overhaul_cost=352249
+max_overhaul_cost=503241
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 
 upgrade[0]=BR-Class483NDM
 
@@ -96,6 +117,7 @@ Constraint[Prev][0]=1938TubeStockFront
 
 Constraint[Next][0]=1938TubeStockTrailer
 Constraint[Next][1]=1938TubeStockRear
+
 
 EmptyImage[E]=./images/lu-1938.1.0
 EmptyImage[SE]=./images/lu-1938.1.1
@@ -123,9 +145,15 @@ payload[1]=40
 overcrowded_capacity=150
 
 weight=18
-cost=400000
-runningcost=0
-fixed_cost=476
+cost=2781654
+upgrade_cost=973579
+runningcost=12
+fixed_cost=6313
+initial_overhaul_cost=352249
+max_overhaul_cost=503241
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 
 upgrade[0]=BR-Class483Trailer
 
@@ -146,6 +174,7 @@ Constraint[Prev][0]=1938TubeStockNDM
 
 Constraint[Next][0]=1938TubeStockRear
 
+
 EmptyImage[E]=./images/lu-1938.1.0
 EmptyImage[SE]=./images/lu-1938.1.1
 EmptyImage[S]=./images/lu-1938.1.2
@@ -161,6 +190,9 @@ engine_type=electric
 speed=72
 gear=80
 power=220
+# Fuel: 2157 Wh per km at 72 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2157
+calibration_speed=72
 tractive_effort=51
 length=8
 copyright=James
@@ -176,9 +208,15 @@ overcrowded_capacity=138
 
 weight=26
 axles=4
-cost=1000000
-runningcost=88
-fixed_cost=6833
+cost=3108670
+upgrade_cost=1088034
+runningcost=12
+fixed_cost=6313
+initial_overhaul_cost=352249
+max_overhaul_cost=503241
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 upgrade[0]=BR-Class483Rear
 
@@ -201,6 +239,10 @@ Constraint[Prev][1]=1938TubeStockTrailer
 Constraint[Next][0]=1938TubeStockFront
 Constraint[Next][1]=none
 
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=20
 
 EmptyImage[E]=./images/lu-1938.2.0
 EmptyImage[SE]=./images/lu-1938.2.1

@@ -5,6 +5,9 @@ smoke=Diesel
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=56
 copyright=Kieron
 intro_year=2000
@@ -25,9 +28,15 @@ air_resistance=108
 
 weight=52
 axles=4
-cost=2705000
-runningcost=112
-fixed_cost=7409
+cost=15680614
+upgrade_cost=5488215
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=video47-class-175.wav
 
 can_lead_from_rear=1
@@ -48,6 +57,9 @@ Constraint[Next][1]=BR-180Middle
 Constraint[Next][2]=BR-180Middle-Buffet
 Constraint[Next][3]=BR-180Middle-first
 
+driver[0]=1
+multiple_working_type=19
+
 liverytype[0]=Firstgroup-Mauve
 
 EmptyImage[E][0]=./railcars/br-180-front-fgw_E.0.0
@@ -67,6 +79,9 @@ smoke=Diesel
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=56
 copyright=Kieron
 intro_year=2000
@@ -86,9 +101,15 @@ rolling_resistance=13
 
 weight=50
 axles=4
-cost=2705000
-runningcost=112
-fixed_cost=1409
+cost=15680614
+upgrade_cost=5488215
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -111,6 +132,7 @@ Constraint[Next][0]=BR-180Rear
 Constraint[Next][1]=BR-180Middle
 Constraint[Next][2]=BR-180Middle-Buffet
 Constraint[Next][3]=BR-180Middle-first
+
 
 liverytype[0]=Firstgroup-Mauve
 
@@ -132,6 +154,9 @@ smoke=Diesel
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=56
 copyright=Kieron
 intro_year=2000
@@ -151,9 +176,15 @@ rolling_resistance=13
 
 weight=50
 axles=4
-cost=2705000
-runningcost=112
-fixed_cost=1409
+cost=15680614
+upgrade_cost=5488215
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -177,6 +208,7 @@ Constraint[Next][1]=BR-180Middle
 Constraint[Next][2]=BR-180Middle-Buffet
 Constraint[Next][3]=BR-180Middle-first
 
+
 liverytype[0]=Firstgroup-Mauve
 
 EmptyImage[E][0]=./railcars/br-180-middle-fgw_E.0.0
@@ -196,6 +228,9 @@ smoke=Diesel
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=56
 copyright=Kieron
 intro_year=2000
@@ -213,9 +248,15 @@ length=13
 
 weight=50
 axles=4
-cost=2957000
-runningcost=112
-fixed_cost=19540
+cost=15680614
+upgrade_cost=5488215
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -235,6 +276,7 @@ Constraint[Prev][2]=BR-180Middle-first
 Constraint[Next][0]=BR-180Rear
 Constraint[Next][1]=BR-180Middle
 Constraint[Next][2]=BR-180Middle-first
+
 
 liverytype[0]=Firstgroup-Mauve
 
@@ -256,6 +298,9 @@ smoke=Diesel
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=56
 copyright=Kieron
 intro_year=2000
@@ -275,9 +320,15 @@ rolling_resistance=13
 
 weight=51
 axles=4
-cost=2705000
-runningcost=112
-fixed_cost=7409
+cost=15680614
+upgrade_cost=5488215
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=video47-class-175.wav
 
 can_lead_from_rear=1
@@ -298,6 +349,10 @@ Constraint[Prev][3]=BR-180Middle-first
 
 Constraint[Next][0]=BR-180Front
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=19
 
 liverytype[0]=Firstgroup-Mauve
 

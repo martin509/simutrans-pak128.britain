@@ -6,6 +6,10 @@ speed=82
 # Extrapolated
 power=167
 # Tractive effort as given by Ahrons, p. 123 - as calculated is lower.
+# Fuel: 13240 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR DX Goods.
+fuel_per_km=13240
+calibration_speed=82
 tractive_effort=50
 copyright=James
 intro_year=1858
@@ -23,12 +27,21 @@ way_wear_factor=56025
 # Weight given by Ahrons, p. 123
 weight=27
 axles=3
-cost=7912500
-runningcost=224
-fixed_cost=30594
+cost=3675901
+upgrade_cost=1286464
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=265852
+max_overhaul_cost=797354
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=LNWR-DXgoods-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Early
 liverytype[1]=LNWR-Black

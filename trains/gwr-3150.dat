@@ -7,6 +7,11 @@ speed=105
 # Extrapolated
 power=293
 # https://en.wikipedia.org/wiki/GWR_3150_Class
+# Fuel: 12820 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 3150 Class; coal range at full bunker about 265 km.
+fuel_per_km=12820
+calibration_speed=105
+range=265
 tractive_effort=114
 copyright=James/JamesPetts
 intro_year=1906
@@ -21,15 +26,24 @@ length=7
 # https://en.wikipedia.org/wiki/GWR_3150_Class
 weight=82.9
 axle_load=18
-cost=5059584
-runningcost=122
-fixed_cost=43550
+cost=9400698
+upgrade_cost=3290143
+runningcost=16
+fixed_cost=5273
+initial_overhaul_cost=228709
+max_overhaul_cost=685724
+overhauls_before_max_cost=2
+max_distance_between_overhauls=115421
+overhaul_month_tenths=15
 sound=nick-parry-gwr-city-class.wav
 
 can_lead_from_rear=0
 bidirectional=1
 upgrade[0]=GWR-Prairie-Tank-Modified
 upgrade[1]=gwr-3150-superheated
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

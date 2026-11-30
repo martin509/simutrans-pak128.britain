@@ -5,6 +5,11 @@ smoke=Steam
 speed=126
 # Extrapolated
 power=377
+# Fuel: 13070 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS 4P Tank (Fowler); coal range at full bunker about 275 km.
+fuel_per_km=13070
+calibration_speed=126
+range=275
 tractive_effort=106
 copyright=Kieron/JamesPetts
 intro_year=1927
@@ -17,9 +22,15 @@ payload=0
 
 weight=88
 axle_load=16
-cost=3755000
-runningcost=189
-fixed_cost=27129
+cost=11479873
+upgrade_cost=4017855
+runningcost=23
+fixed_cost=7609
+initial_overhaul_cost=298755
+max_overhaul_cost=895862
+overhauls_before_max_cost=2
+max_distance_between_overhauls=130000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 length=7
 increase_maintenance_after_years=25
@@ -27,6 +38,9 @@ years_before_maintenance_max_reached=16
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LMS-Standard
 liverytype[1]=WW2-Austerity
@@ -70,6 +84,11 @@ smoke=Steam
 speed=126
 # Extrapolated
 power=377
+# Fuel: 13070 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS 4P Tank (Fowler); coal range at full bunker about 275 km.
+fuel_per_km=13070
+calibration_speed=126
+range=275
 tractive_effort=110
 copyright=Kieron/JamesPetts
 intro_year=1935
@@ -82,9 +101,15 @@ payload=0
 
 weight=89
 axle_load=16
-cost=3845000
-runningcost=189
-fixed_cost=27204
+cost=10406373
+upgrade_cost=4056814
+runningcost=27
+fixed_cost=8653
+initial_overhaul_cost=316115
+max_overhaul_cost=947942
+overhauls_before_max_cost=2
+max_distance_between_overhauls=130000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 length=7
 increase_maintenance_after_years=16
@@ -92,6 +117,9 @@ years_before_maintenance_max_reached=16
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early
@@ -126,6 +154,11 @@ speed=126
 # Extrapolated
 power=377
 # Calculated figure: data not otherwise available.
+# Fuel: 13070 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS 3 cylinder 4P Tank; coal range at full bunker about 272 km.
+fuel_per_km=13070
+calibration_speed=126
+range=272
 tractive_effort=168
 copyright=Kieron/JamesPetts
 intro_year=1934
@@ -139,9 +172,15 @@ way_wear_factor=129250
 
 weight=94
 axle_load=17
-cost=4130000
-runningcost=189
-fixed_cost=27442
+cost=10406373
+upgrade_cost=4443177
+runningcost=26
+fixed_cost=8517
+initial_overhaul_cost=313895
+max_overhaul_cost=941281
+overhauls_before_max_cost=2
+max_distance_between_overhauls=130000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 length=7
 increase_maintenance_after_years=16
@@ -149,6 +188,9 @@ years_before_maintenance_max_reached=16
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early
@@ -180,6 +222,11 @@ smoke=Steam
 speed=126
 # Extrapolated
 power=349
+# Fuel: 13620 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS Fairburn 4P Tank; coal range at full bunker about 264 km.
+fuel_per_km=13620
+calibration_speed=126
+range=264
 tractive_effort=109
 copyright=Kieron/JamesPetts
 intro_year=1945
@@ -192,9 +239,15 @@ payload=0
 
 weight=86
 axle_load=16
-cost=3925000
-runningcost=261
-fixed_cost=27271
+cost=11124597
+upgrade_cost=3893508
+runningcost=31
+fixed_cost=10093
+initial_overhaul_cost=339128
+max_overhaul_cost=1017383
+overhauls_before_max_cost=2
+max_distance_between_overhauls=130000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 length=7
 increase_maintenance_after_years=14
@@ -202,6 +255,9 @@ years_before_maintenance_max_reached=19
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early

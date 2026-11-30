@@ -6,6 +6,10 @@ speed=142
 # Extrapolated
 power=278
 # http://en.wikipedia.org/wiki/Midland_Railway_483_Class
+# Fuel: 10100 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for MR 483 Class.
+fuel_per_km=10100
+calibration_speed=142
 tractive_effort=78
 copyright=James
 # The Wikipedia article is unclear on the introduction date.
@@ -27,15 +31,24 @@ length=5
 
 weight=54.2
 axle_load=17
-cost=6841000
-upgrade_price=3420500
-runningcost=120
-fixed_cost=29701
+cost=6471685
+upgrade_cost=776562
+upgrade_price=776562
+runningcost=17
+fixed_cost=5677
+initial_overhaul_cost=529887
+max_overhaul_cost=1589257
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=16
 years_before_maintenance_max_reached=25
 
 Constraint[Next][0]=MR-483-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=MR-Standard
 liverytype[1]=LMS-Standard
@@ -87,8 +100,14 @@ length=4
 weight=37
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=16
 

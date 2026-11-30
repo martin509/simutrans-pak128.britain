@@ -13,14 +13,23 @@ speed=64
 # Gardner 6LX engine
 # 150hp - Townsin p. 96
 power=112
+# Fuel: 270 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=270
+calibration_speed=64
 tractive_effort=15
 gear=50
 # Guessed
 weight=7.8
-length=7
-cost=1625000
-runningcost=112
-fixed_cost=8610
+length=5
+cost=3589100
+upgrade_cost=1794550
+runningcost=15
+fixed_cost=1098
+initial_overhaul_cost=101335
+max_overhaul_cost=202467
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 # Townsin p. 96
 intro_year=1958
 intro_month=4
@@ -37,6 +46,9 @@ max_loading_time=124
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Birmingham-Corporation
 liverytype[1]=Bradford-standard

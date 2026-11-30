@@ -4,6 +4,9 @@ engine_type=electric
 speed=65
 gear=80
 power=596
+# Fuel: 6877 Wh per km at 65 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=6877
+calibration_speed=65
 tractive_effort=56
 copyright=James
 intro_year=1905
@@ -17,9 +20,15 @@ length=4
 
 weight=45
 axles=4
-cost=884000
-runningcost=358
-fixed_cost=10921
+cost=6086129
+upgrade_cost=2130044
+runningcost=8
+fixed_cost=2163
+initial_overhaul_cost=613659
+max_overhaul_cost=613659
+overhauls_before_max_cost=0
+max_distance_between_overhauls=280000
+overhaul_month_tenths=8
 sound=x24tohayes-epb.wav
 
 bidirectional=1
@@ -28,6 +37,8 @@ is_tall=0
 
 Constraint[Prev][0]=DistrictElectricLoco
 Constraint[Prev][1]=none
+
+driver[0]=1
 
 EmptyImage[E]=./images/district-electric-loco.1.4
 EmptyImage[SE]=./images/district-electric-loco.1.5

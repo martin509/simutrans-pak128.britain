@@ -14,15 +14,24 @@ speed=50
 # multiply by 2.31 (to replicate the relationship between the Titan TD1's 38.8 RAC HP
 # and its 90 BHP)
 power=62
+# Fuel: 435 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=435
+calibration_speed=50
 tractive_effort=7
 gear=50
 # Guessed as mid-point between ST and RT
 weight=6.8
 axles=2
-length=6
-cost=682000
-runningcost=62
-fixed_cost=8355
+length=5
+cost=2488954
+upgrade_cost=1244477
+runningcost=38
+fixed_cost=2750
+initial_overhaul_cost=253336
+max_overhaul_cost=506875
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1932
 intro_month=12
 retire_year=1937
@@ -37,6 +46,9 @@ max_loading_time=98
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT

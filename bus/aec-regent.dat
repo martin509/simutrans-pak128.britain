@@ -14,15 +14,24 @@ speed=50
 # multiply by 2.31 (to replicate the relationship between the Titan TD1's 38.8 RAC HP
 # and its 90 BHP)
 power=62
+# Fuel: 435 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=435
+calibration_speed=50
 tractive_effort=7
 gear=50
 # A Regent ST 'bus in the London 'Bus Museum is marked as being 6t 11cwt
 weight=6.7
 axles=2
 length=5
-cost=420000
-runningcost=62
-fixed_cost=8219
+cost=2274981
+upgrade_cost=1137491
+runningcost=39
+fixed_cost=2876
+initial_overhaul_cost=115869
+max_overhaul_cost=115869
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1929
 intro_month=10
 retire_year=1934
@@ -37,6 +46,9 @@ max_loading_time=98
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT

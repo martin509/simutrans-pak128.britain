@@ -5,6 +5,9 @@ smoke=Diesel-heavy
 speed=120
 gear=50
 power=746
+# Fuel: 1442 mL per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1442
+calibration_speed=120
 tractive_effort=186
 copyright=Kieron
 intro_year=1957
@@ -19,9 +22,15 @@ rolling_resistance=13
 
 weight=73.2
 axles=4
-cost=4435000
-runningcost=747
-fixed_cost=14620
+cost=20234614
+upgrade_cost=7082115
+runningcost=31
+fixed_cost=13378
+initial_overhaul_cost=3108468
+max_overhaul_cost=3108468
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 sound=laurie-class-20.wav
 
 can_lead_from_rear=0
@@ -40,6 +49,9 @@ Constraint[Prev][8]=BR-Class37
 Constraint[Prev][9]=BR-Class40
 Constraint[Prev][10]=BR-Class45
 Constraint[Prev][11]=none
+
+driver[0]=1
+multiple_working_type=1
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

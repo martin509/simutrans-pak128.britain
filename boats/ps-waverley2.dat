@@ -7,6 +7,9 @@ smoke=Steam
 sound=ship-horn_b.wav
 speed=35
 power=700
+# Fuel: 15590 g per km at 35 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=15590
+calibration_speed=35
 freight=Passagiere
 payload[0]=0
 payload[1]=900
@@ -14,9 +17,15 @@ payload[2]=0
 payload[3]=300
 weight=500
 length=12
-cost=62000000
-runningcost=79
-fixed_cost=225833
+cost=48621310
+upgrade_cost=20243698
+runningcost=0
+fixed_cost=26335
+initial_overhaul_cost=972368
+max_overhaul_cost=2431222
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1899
 intro_month=3
 retire_year=1948
@@ -37,6 +46,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=PSWaverley2Mail
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=10
+staff[9]=7
 
 EmptyImage[E]=./images/ps-waverly_E.0.0
 EmptyImage[SE]=./images/ps-waverly_SE.0.0

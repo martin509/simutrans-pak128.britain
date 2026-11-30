@@ -10,6 +10,9 @@ engine_type=turbine
 speed=903
 # Power data not available - inferred from tractive force
 power=103381
+# Fuel: 6523 mL per km at 903 km/h (S: 787-8 at 8,610 km sector: 5.38 kg/km, x0.97, /0.80; Trent). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=6523
+calibration_speed=903
 tractive_effort=560
 freight=Passagiere
 payload[0]=0
@@ -19,9 +22,15 @@ payload[3]=35
 payload[4]=0
 weight=119.9
 #length=8
-cost=65000000
-runningcost=362
-fixed_cost=95139
+cost=2955297228
+upgrade_cost=842655389
+runningcost=0
+fixed_cost=12539774
+initial_overhaul_cost=42132769
+max_overhaul_cost=84265539
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=2011
 intro_month=10
 
@@ -45,6 +54,9 @@ range=13621
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+staff[11]=5
+
 EmptyImage[E]=../images/boeing-787-8_E.0.0,-64,-56
 EmptyImage[SE]=../images/boeing-787-8_SE.0.0,-32,-32
 EmptyImage[S]=../images/boeing-787-8_S.0.0,-110,0
@@ -64,6 +76,9 @@ engine_type=turbine
 speed=903
 # Power data not available - inferred from tractive force
 power=103381
+# Fuel: 6523 mL per km at 903 km/h (S: 787-8 at 8,610 km sector: 5.38 kg/km, x0.97, /0.80; Trent). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=6523
+calibration_speed=903
 tractive_effort=560
 freight=Passagiere
 payload[0]=0
@@ -71,9 +86,15 @@ payload[1]=259
 payload[2]=32
 weight=119.9
 #length=8
-cost=65000000
-runningcost=362
-fixed_cost=95139
+cost=2955297228
+upgrade_cost=1099959375
+runningcost=0
+fixed_cost=16368768
+initial_overhaul_cost=54998019
+max_overhaul_cost=109996038
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=2011
 intro_month=10
 
@@ -94,6 +115,9 @@ range=13621
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=6
 
 EmptyImage[E]=../images/boeing-787-8_E.0.0,-64,-56
 EmptyImage[SE]=../images/boeing-787-8_SE.0.0,-32,-32

@@ -10,6 +10,9 @@ engine_type=turbine
 speed=930
 # Power data not available - inferred from tractive force
 power=67752
+# Fuel: 7180 mL per km at 930 km/h (M: Conway). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=7180
+calibration_speed=930
 tractive_effort=376
 freight=Passagiere
 # 109 in a mixed class arrangement
@@ -20,10 +23,16 @@ payload[3]=0
 payload[4]=12
 weight=123.2
 #length=8
-cost=25000000
-upgrade_price=5000
-runningcost=407
-fixed_cost=67361
+cost=935103369
+upgrade_cost=390066387
+upgrade_price=390066387
+runningcost=0
+fixed_cost=6454787
+initial_overhaul_cost=19503269
+max_overhaul_cost=39006740
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1964
 intro_month=4
 # Were only produced until 1970, but allow people to buy these later.
@@ -48,6 +57,9 @@ upgrade[0]=vickers-vc10-high-density
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
+staff[11]=3
 
 liverytype[0]=BOAC-speedbird
 liverytype[1]=BA-Union-flag
@@ -81,6 +93,9 @@ engine_type=turbine
 speed=930
 # Power data not available - inferred from tractive force
 power=67752
+# Fuel: 7180 mL per km at 930 km/h (M: Conway). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=7180
+calibration_speed=930
 tractive_effort=376
 freight=Passagiere
 # http://www.michaelprophet.com/News_articles/News_articles2010/images_VC10/logo4.jpg
@@ -89,10 +104,16 @@ payload[1]=0
 payload[2]=135
 weight=123.2
 #length=8
-cost=25000000
-upgrade_price=5000
-runningcost=407
-fixed_cost=67361
+cost=935103369
+upgrade_cost=469557494
+upgrade_price=469557494
+runningcost=0
+fixed_cost=7770193
+initial_overhaul_cost=23477925
+max_overhaul_cost=46955850
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1964
 intro_month=4
 # Were only produced until 1970, but allow people to buy these later.
@@ -115,6 +136,9 @@ upgrade[0]=vickers-vc10
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
+staff[11]=3
 
 liverytype[0]=BOAC-speedbird
 liverytype[1]=BA-Union-flag

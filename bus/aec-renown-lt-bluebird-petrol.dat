@@ -11,15 +11,24 @@ overcrowded_capacity=5
 speed=50
 # Assuming to be the same as the AEC STL, into which these engines were fitted later in life.
 power=62
+# Fuel: 435 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=435
+calibration_speed=50
 tractive_effort=7
 gear=50
 # Guessed
 weight=7.7
 axles=3
-length=6
-cost=702000
-runningcost=73
-fixed_cost=8978
+length=5
+cost=2606034
+upgrade_cost=1303017
+runningcost=38
+fixed_cost=2797
+initial_overhaul_cost=257777
+max_overhaul_cost=515353
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1932
 intro_month=3
 retire_year=1935
@@ -35,6 +44,9 @@ max_loading_time=120
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT

@@ -11,14 +11,23 @@ payload=57
 speed=90
 power=86
 # Different gear ratio to permit higher speeds, so lower TE
+# Fuel: 265 mL per km at 90 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=265
+calibration_speed=90
 tractive_effort=11
 gear=50
 weight=7.9
 axle_load=5
-length=7
-cost=2610000
-runningcost=43
-fixed_cost=9359
+length=5
+cost=3064260
+upgrade_cost=1532130
+runningcost=14
+fixed_cost=1046
+initial_overhaul_cost=96490
+max_overhaul_cost=192778
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1962
 intro_month=8
 retire_year=1968
@@ -33,6 +42,9 @@ max_loading_time=285
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Green-Line-Coaches
 liverytype[1]=Green-Line-two-tone

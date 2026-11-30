@@ -5,6 +5,11 @@ smoke=Steam
 speed=148
 # Extrapolated
 power=407
+# Fuel: 12370 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR Hawksworth County; coal range at full bunker about 574 km.
+fuel_per_km=12370
+calibration_speed=148
+range=574
 tractive_effort=145
 copyright=James
 intro_year=1945
@@ -19,14 +24,23 @@ length=7
 weight=78
 # http://en.wikipedia.org/wiki/GWR_1000_Class
 axle_load=20
-cost=9994500
-runningcost=349
-fixed_cost=32329
+cost=10466528
+upgrade_cost=3663184
+runningcost=31
+fixed_cost=10093
+initial_overhaul_cost=367590
+max_overhaul_cost=1103376
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140958
+overhaul_month_tenths=15
 sound=keithpeter-gwr-hall.wav
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=10
 
 Constraint[Next][0]=GWR-Hawksworth-County-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-hawksworth
 liverytype[1]=BR-Early
@@ -78,8 +92,14 @@ length=4
 weight=49
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140958
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=10

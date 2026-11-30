@@ -8,24 +8,35 @@ freight=Bucher
 payload=5
 engine_type=petrol
 power=22
+# Fuel: 100 mL per km at 80 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=100
+calibration_speed=80
 gear=50
 tractive_effort=4
 speed=80
 weight=0.9
 axle_load=3
-cost=97500
-runningcost=22
-fixed_cost=8051
+cost=333072
+upgrade_cost=166536
+runningcost=5
+fixed_cost=165
+initial_overhaul_cost=19984
+max_overhaul_cost=59751
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=10
 retire_year=1953
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=300
+
+driver[5]=1
 
 EmptyImage[E]=./images/morris-eight-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/morris-eight-piece_SE.0.0,-13,0
@@ -45,24 +56,35 @@ freight=meat
 payload=5
 engine_type=petrol
 power=22
+# Fuel: 100 mL per km at 80 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=100
+calibration_speed=80
 gear=50
 tractive_effort=4
 speed=80
 weight=0.9
 axle_load=3
-cost=97500
-runningcost=22
-fixed_cost=8051
+cost=664125
+upgrade_cost=332062
+runningcost=13
+fixed_cost=744
+initial_overhaul_cost=56118
+max_overhaul_cost=168353
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=10
 retire_year=1953
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=300
+
+driver[5]=1
 
 EmptyImage[E]=./images/morris-eight-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/morris-eight-cool_SE.0.0,-13,0
@@ -81,24 +103,35 @@ freight=Post
 payload=160
 engine_type=petrol
 power=22
+# Fuel: 100 mL per km at 80 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=100
+calibration_speed=80
 gear=50
 tractive_effort=4
 speed=80
 weight=0.9
 axle_load=1
-cost=97500
-runningcost=22
-fixed_cost=8051
+cost=472356
+upgrade_cost=236178
+runningcost=8
+fixed_cost=278
+initial_overhaul_cost=33509
+max_overhaul_cost=100527
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=10
 retire_year=1953
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=200
+
+driver[5]=1
 
 EmptyImage[E]=./images/morris-eight-post_E.0.0,-33,14
 EmptyImage[SE]=./images/morris-eight-post_SE.0.0,-13,0

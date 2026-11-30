@@ -10,15 +10,24 @@ payload=28
 overcrowded_capacity=0
 speed=60
 power=31
+# Fuel: 280 mL per km at 60 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=280
+calibration_speed=60
 gear=50
 tractive_effort=4
 # Guessed
 weight=5.5
 axle_load=3
 length=5
-cost=528750
-runningcost=31
-fixed_cost=8275
+cost=1564428
+upgrade_cost=782214
+runningcost=35
+fixed_cost=2560
+initial_overhaul_cost=103151
+max_overhaul_cost=103151
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1928
 intro_month=11
 retire_year=1932
@@ -32,6 +41,10 @@ comfort=74
 # Coach: 7.5 seconds per passenger
 min_loading_time=30
 max_loading_time=210
+
+driver[5]=1
+
+staff[6]=1
 
 liverytype[0]=Green-Line-Coaches
 liverytype[1]=LT-Green

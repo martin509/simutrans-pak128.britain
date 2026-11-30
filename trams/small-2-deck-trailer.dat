@@ -16,9 +16,15 @@ overcrowded_capacity=3
 length=4
 weight=1.9
 axles=2
-cost=175000
-runningcost=0
-fixed_cost=6208
+cost=1352473
+upgrade_cost=297544
+runningcost=6
+fixed_cost=1307
+initial_overhaul_cost=59347
+max_overhaul_cost=127173
+overhauls_before_max_cost=3
+max_distance_between_overhauls=96000
+overhaul_month_tenths=4
 
 is_tall=1
 
@@ -43,6 +49,10 @@ Constraint[Prev][10]=merryweather-standard-1
 Constraint[Prev][11]=merryweather-standard-2
 
 Constraint[Next][0]=none
+
+staff[6]=1
+
+driver[5]=1
 
 EmptyImage[E]=./images/small-2-deck-trailer_E.0.0
 EmptyImage[SE]=./images/small-2-deck-trailer_SE.0.0

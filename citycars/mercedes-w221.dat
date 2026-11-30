@@ -10,7 +10,7 @@
 #
 # Weight: 30 in total (black 12, silver 9, grey 5, white 4).
 #
-# Speed 250 km/h; comfort 170/435 (line). Class 4.
+# Speed 250 km/h; comfort 170/585 (line). Classes 3,4.
 # Dates: 2005-2013 with a road tail to about 2026.
 #
 # Metres master: citycars/4.5/mercedes-w221.blend. References:
@@ -26,9 +26,10 @@ intro_month=9
 retire_year=2026
 retire_month=6
 speed=250
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=170
-maximum_tolerable_journey_minutes=435
+maximum_tolerable_journey_minutes=585
 
 Image[E]=./images/mercedes-w221-black_E.0.0,-33,14
 Image[SE]=./images/mercedes-w221-black_SE.0.0,-13,0
@@ -49,9 +50,10 @@ intro_month=9
 retire_year=2025
 retire_month=6
 speed=250
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=170
-maximum_tolerable_journey_minutes=435
+maximum_tolerable_journey_minutes=585
 
 Image[E]=./images/mercedes-w221-silver_E.0.0,-33,14
 Image[SE]=./images/mercedes-w221-silver_SE.0.0,-13,0
@@ -72,9 +74,10 @@ intro_month=3
 retire_year=2024
 retire_month=6
 speed=250
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=170
-maximum_tolerable_journey_minutes=435
+maximum_tolerable_journey_minutes=585
 
 Image[E]=./images/mercedes-w221-grey_E.0.0,-33,14
 Image[SE]=./images/mercedes-w221-grey_SE.0.0,-13,0
@@ -95,9 +98,10 @@ intro_month=3
 retire_year=2023
 retire_month=6
 speed=250
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=170
-maximum_tolerable_journey_minutes=435
+maximum_tolerable_journey_minutes=585
 
 Image[E]=./images/mercedes-w221-white_E.0.0,-33,14
 Image[SE]=./images/mercedes-w221-white_SE.0.0,-13,0

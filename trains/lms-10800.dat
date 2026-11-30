@@ -6,6 +6,9 @@ engine_type=diesel
 smoke=Diesel
 speed=110
 power=617
+# Fuel: 1302 mL per km at 110 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1302
+calibration_speed=110
 gear=50
 tractive_effort=153
 copyright=Junna/Cake/JamesPetts
@@ -21,9 +24,15 @@ weight=70.9
 # Wikipedia says 450kN, but this seems inconsistent with in-game measurements.
 brake_force=45
 axles=4
-cost=3935000
-runningcost=618
-fixed_cost=14099
+cost=17091628
+upgrade_cost=5981969
+runningcost=22
+fixed_cost=9420
+initial_overhaul_cost=1686352
+max_overhaul_cost=1686352
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 
 increase_maintenance_after_years=15
 rolling_resistance=13
@@ -33,6 +42,8 @@ bidirectional=1
 
 # None fitted
 Constraint[Prev][0]=none
+
+driver[0]=1
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised

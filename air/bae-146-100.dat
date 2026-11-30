@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=775
 power=22500
+# Fuel: 3033 mL per km at 775 km/h (M: ALF502R-5, cruise SFC 0.72). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3033
+calibration_speed=775
 tractive_effort=125
 #gear=1
 freight=Passagiere
@@ -12,9 +15,15 @@ payload[0]=0
 payload[1]=82
 weight=29
 #length=8
-cost=15000000
-runningcost=90
-fixed_cost=60417
+cost=751769191
+upgrade_cost=375884596
+runningcost=0
+fixed_cost=5593623
+initial_overhaul_cost=18794331
+max_overhaul_cost=37588460
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1983
 intro_month=5
 retire_year=2001
@@ -36,6 +45,9 @@ range=2909
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=2
 
 EmptyImage[E]=images/BAE_146_100_DanAir.0.2
 EmptyImage[SE]=images/BAE_146_100_DanAir.0.1

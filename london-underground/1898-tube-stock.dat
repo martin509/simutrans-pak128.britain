@@ -4,6 +4,9 @@ engine_type=electric
 speed=50
 gear=80
 power=50
+# Fuel: 750 Wh per km at 50 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=750
+calibration_speed=50
 tractive_effort=26
 length=8
 copyright=James
@@ -19,9 +22,15 @@ overcrowded_capacity=64
 
 weight=20
 axles=4
-cost=350000
-runningcost=30
-fixed_cost=6292
+cost=444096
+upgrade_cost=155433
+runningcost=4
+fixed_cost=2359
+initial_overhaul_cost=131614
+max_overhaul_cost=188135
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 
 can_lead_from_rear=1
@@ -41,6 +50,9 @@ Constraint[Prev][0]=1898TubeStockRear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=1898TubeStockMiddle
+
+driver[0]=1
+multiple_working_type=20
 
 EmptyImage[E]=./images/wcr-1898.0.0
 EmptyImage[SE]=./images/wcr-1898.0.1
@@ -69,9 +81,15 @@ overcrowded_capacity=101
 
 weight=16
 axles=4
-cost=150000
-runningcost=0
-fixed_cost=179
+cost=2569699
+upgrade_cost=899294
+runningcost=4
+fixed_cost=2359
+initial_overhaul_cost=131614
+max_overhaul_cost=188135
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 
 
 min_loading_time=22
@@ -93,6 +111,7 @@ Constraint[Prev][1]=1898TubeStockMiddle
 Constraint[Next][0]=1898TubeStockMiddle
 Constraint[Next][1]=1898TubeStockRear
 
+
 EmptyImage[E]=./images/wcr-1898.1.0
 EmptyImage[SE]=./images/wcr-1898.1.1
 EmptyImage[S]=./images/wcr-1898.1.2
@@ -108,6 +127,9 @@ engine_type=electric
 speed=50
 gear=80
 power=50
+# Fuel: 750 Wh per km at 50 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=750
+calibration_speed=50
 tractive_effort=26
 length=8
 copyright=James
@@ -123,9 +145,15 @@ overcrowded_capacity=64
 
 weight=20
 axles=4
-cost=350000
-runningcost=30
-fixed_cost=6292
+cost=444096
+upgrade_cost=155433
+runningcost=4
+fixed_cost=2359
+initial_overhaul_cost=131614
+max_overhaul_cost=188135
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 
 way_constraint_prohibitive[1]=1
@@ -143,6 +171,10 @@ Constraint[Prev][0]=1898TubeStockMiddle
 Constraint[Next][0]=1898TubeStockFront
 Constraint[Next][1]=none
 
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=20
 
 EmptyImage[E]=./images/wcr-1898.2.0
 EmptyImage[SE]=./images/wcr-1898.2.1

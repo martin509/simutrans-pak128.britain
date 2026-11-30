@@ -21,9 +21,15 @@ rolling_resistance=13
 
 weight=34
 axles=4
-cost=2000000
-runningcost=0
-fixed_cost=4167
+cost=8669959
+upgrade_cost=3034385
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=stuart-class-91.wav
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=12
@@ -81,9 +87,15 @@ rolling_resistance=13
 
 weight=24.0
 axles=4
-cost=2500000
-runningcost=0
-fixed_cost=5208
+cost=8669959
+upgrade_cost=3034385
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=12
@@ -144,9 +156,15 @@ rolling_resistance=13
 
 weight=24.3
 axles=4
-cost=2500000
-runningcost=0
-fixed_cost=5208
+cost=8669959
+upgrade_cost=3034385
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=12
@@ -208,9 +226,15 @@ rolling_resistance=13
 
 weight=24.3
 axles=4
-cost=2700000
-runningcost=0
-fixed_cost=5625
+cost=12569926
+upgrade_cost=4399373
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=12
@@ -233,6 +257,8 @@ Constraint[Prev][1]=BR-370TrailerSecond
 Constraint[Prev][2]=BR-370TrailerFirst
 
 Constraint[Next][0]=BR-370BrakeFirstFront
+
+staff[3]=3
 
 EmptyImage[E]=./railcars/br-370-buffet-front-ic_E.0.0
 EmptyImage[SE]=./railcars/br-370-buffet-front-ic_SE.0.0
@@ -268,9 +294,15 @@ rolling_resistance=13
 
 weight=31.9
 axles=4
-cost=2500000
-runningcost=0
-fixed_cost=5208
+cost=8669959
+upgrade_cost=3034385
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=12
@@ -291,6 +323,8 @@ Constraint[Prev][0]=BR-370RestaurantFront
 
 Constraint[Next][0]=BR-370FrontPower
 
+staff[2]=1
+
 EmptyImage[E]=./railcars/br-370-brake-first-front-ic_E.0.0
 EmptyImage[SE]=./railcars/br-370-brake-first-front-ic_SE.0.0
 EmptyImage[S]=./railcars/br-370-brake-first-front-ic_S.0.0
@@ -307,6 +341,9 @@ name=BR-370FrontPower
 engine_type=electric
 speed=250
 power=2983
+# Fuel: 9178 Wh per km at 250 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=9178
+calibration_speed=250
 tractive_effort=110
 gear=80
 copyright=Kieron
@@ -323,9 +360,15 @@ rolling_resistance=13
 
 weight=68
 axles=4
-cost=11290000
-runningcost=299
-fixed_cost=15408
+cost=69371781
+upgrade_cost=24280123
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=12
@@ -343,6 +386,9 @@ Constraint[Prev][0]=BR-370BrakeFirstFront
 Constraint[Next][0]=BR-370RearPower
 Constraint[Next][1]=BR-370BrakeFirstRear
 
+driver[0]=1
+multiple_working_type=53
+
 EmptyImage[E]=./railcars/br-370-power-front-ic_E.0.0
 EmptyImage[SE]=./railcars/br-370-power-front-ic_SE.0.0
 EmptyImage[S]=./railcars/br-370-power-front-ic_S.0.0
@@ -359,6 +405,9 @@ name=BR-370RearPower
 engine_type=electric
 speed=250
 power=2983
+# Fuel: 9178 Wh per km at 250 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=9178
+calibration_speed=250
 tractive_effort=110
 gear=80
 copyright=Kieron
@@ -375,9 +424,15 @@ rolling_resistance=13
 
 weight=68
 axles=4
-cost=11290000
-runningcost=299
-fixed_cost=15408
+cost=69371781
+upgrade_cost=24280123
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=12
@@ -394,6 +449,9 @@ Constraint[Prev][0]=BR-370BrakeFirstFront
 Constraint[Prev][1]=BR-370FrontPower
 
 Constraint[Next][0]=BR-370BrakeFirstRear
+
+driver[0]=1
+multiple_working_type=53
 
 EmptyImage[E]=./railcars/br-370-power-rear-ic_E.0.0
 EmptyImage[SE]=./railcars/br-370-power-rear-ic_SE.0.0
@@ -429,9 +487,15 @@ rolling_resistance=13
 
 weight=31.9
 axles=4
-cost=2550000
-runningcost=0
-fixed_cost=5313
+cost=12569926
+upgrade_cost=4399373
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=12
@@ -453,6 +517,8 @@ Constraint[Prev][0]=BR-370FrontPower
 Constraint[Prev][1]=BR-370RearPower
 
 Constraint[Next][0]=BR-370RestaurantRear
+
+staff[2]=1
 
 EmptyImage[E]=./railcars/br-370-brake-first-rear-ic_E.0.0
 EmptyImage[SE]=./railcars/br-370-brake-first-rear-ic_SE.0.0
@@ -489,9 +555,15 @@ rolling_resistance=13
 
 weight=24.3
 axles=4
-cost=2700000
-runningcost=0
-fixed_cost=5625
+cost=12569926
+upgrade_cost=4399373
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=12
@@ -514,6 +586,8 @@ Constraint[Prev][0]=BR-370BrakeFirstRear
 Constraint[Next][0]=BR-370RearCab
 Constraint[Next][1]=BR-370TrailerSecond
 Constraint[Next][2]=BR-370TrailerFirst
+
+staff[3]=3
 
 EmptyImage[E]=./railcars/br-370-buffet-rear-ic_E.0.0
 EmptyImage[SE]=./railcars/br-370-buffet-rear-ic_SE.0.0
@@ -549,9 +623,15 @@ rolling_resistance=13
 
 weight=34
 axles=4
-cost=2000000
-runningcost=0
-fixed_cost=4167
+cost=8669959
+upgrade_cost=3034385
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=stuart-class-91.wav
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=12

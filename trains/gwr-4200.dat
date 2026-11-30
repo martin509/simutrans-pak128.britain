@@ -6,6 +6,11 @@ speed=90
 # Extrapolated
 power=336
 # https://en.wikipedia.org/wiki/GWR_4200_Class
+# Fuel: 13940 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 4200 Class; coal range at full bunker about 294 km.
+fuel_per_km=13940
+calibration_speed=90
+range=294
 tractive_effort=139
 copyright=James/JamesPetts
 intro_year=1910
@@ -21,12 +26,21 @@ length=7
 weight=82.9
 # Guessed
 axle_load=19
-cost=5940000
-runningcost=120
-fixed_cost=43650
+cost=9594485
+upgrade_cost=3357969
+runningcost=17
+fixed_cost=5677
+initial_overhaul_cost=285432
+max_overhaul_cost=855692
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=nick-parry-gwr-city-class.wav
 
 upgrade[0]=gwr-5205
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-overall-brown
 liverytype[1]=WW1-Austerity

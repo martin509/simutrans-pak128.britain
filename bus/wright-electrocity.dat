@@ -13,14 +13,23 @@ overcrowded_capacity=32
 speed=70
 # https://en.wikipedia.org/wiki/Cummins_B_Series_engine
 power=175
+# Fuel: 340 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=340
+calibration_speed=70
 tractive_effort=35
 gear=80
 weight=12
 axles=2
 length=6
-cost=5100000
-runningcost=35
-fixed_cost=10656
+cost=2503085
+upgrade_cost=1251542
+runningcost=12
+fixed_cost=862
+initial_overhaul_cost=168151
+max_overhaul_cost=268880
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=2002
 intro_month=2
 retire_year=2014
@@ -37,6 +46,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add multiple liveries and a one door option
+
+driver[5]=1
 
 EmptyImage[E]=./images/wright-electrocity_E.0.0,-33,14
 EmptyImage[SE]=./images/wright-electrocity_SE.0.0,-13,0

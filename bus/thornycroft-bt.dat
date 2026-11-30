@@ -7,15 +7,25 @@ mixed_load_prohibition=1
 payload=4
 engine_type=petrol
 power=18
+# Fuel: 190 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=190
+calibration_speed=34
 tractive_effort=10
 gear=50
 speed=34
 weight=2
 axle_load=3
+length=4
 way_wear_factor=792
-cost=100000
-runningcost=21
-fixed_cost=8052
+cost=783223
+upgrade_cost=391612
+runningcost=13
+fixed_cost=782
+initial_overhaul_cost=40372
+max_overhaul_cost=121319
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1913
 intro_month=1
 retire_year=1927
@@ -26,6 +36,8 @@ max_loading_time=360
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-bt-bulk-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-bt-bulk-empty_SE.0.0,-13,0
@@ -94,15 +106,25 @@ freight=Bretter
 payload=6
 engine_type=petrol
 power=18
+# Fuel: 190 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=190
+calibration_speed=34
 tractive_effort=10
 gear=50
 speed=34
 weight=2
 axle_load=3
+length=4
 way_wear_factor=792
-cost=100000
-runningcost=21
-fixed_cost=8052
+cost=886173
+upgrade_cost=443086
+runningcost=16
+fixed_cost=940
+initial_overhaul_cost=48649
+max_overhaul_cost=145744
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1913
 intro_month=1
 retire_year=1927
@@ -113,6 +135,8 @@ max_loading_time=360
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-bt-long-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-bt-long-empty_SE.0.0,-13,0
@@ -152,15 +176,25 @@ freight=Bucher
 payload=7
 engine_type=petrol
 power=18
+# Fuel: 190 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=190
+calibration_speed=34
 tractive_effort=10
 gear=50
 speed=34
 weight=2
 axle_load=3
+length=4
 way_wear_factor=792
-cost=100000
-runningcost=21
-fixed_cost=8052
+cost=464282
+upgrade_cost=232141
+runningcost=5
+fixed_cost=193
+initial_overhaul_cost=23214
+max_overhaul_cost=69642
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1913
 intro_month=1
 retire_year=1927
@@ -171,6 +205,8 @@ max_loading_time=360
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-bt-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-bt-piece_SE.0.0,-13,0
@@ -191,15 +227,25 @@ freight=meat
 payload=7
 engine_type=petrol
 power=18
+# Fuel: 190 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=190
+calibration_speed=34
 tractive_effort=10
 gear=50
 speed=34
 weight=2
 axle_load=3
+length=4
 way_wear_factor=792
-cost=100000
-runningcost=21
-fixed_cost=8052
+cost=926545
+upgrade_cost=463273
+runningcost=17
+fixed_cost=1006
+initial_overhaul_cost=52080
+max_overhaul_cost=156039
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1913
 intro_month=1
 retire_year=1927
@@ -210,6 +256,8 @@ max_loading_time=360
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-bt-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-bt-cool_SE.0.0,-13,0
@@ -229,15 +277,25 @@ freight=livestock
 payload=7
 engine_type=petrol
 power=18
+# Fuel: 190 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=190
+calibration_speed=34
 tractive_effort=10
 gear=50
 speed=34
 weight=2
 axle_load=3
+length=4
 way_wear_factor=792
-cost=100000
-runningcost=21
-fixed_cost=8052
+cost=926545
+upgrade_cost=463273
+runningcost=17
+fixed_cost=1006
+initial_overhaul_cost=52080
+max_overhaul_cost=156039
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1913
 intro_month=1
 retire_year=1927
@@ -248,6 +306,8 @@ max_loading_time=360
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-bt-livestock_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-bt-livestock_SE.0.0,-13,0
@@ -268,15 +328,25 @@ freight=Post
 payload=120
 engine_type=petrol
 power=18
+# Fuel: 190 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=190
+calibration_speed=34
 tractive_effort=10
 gear=50
 speed=34
 weight=2
 axle_load=3
+length=4
 way_wear_factor=792
-cost=100000
-runningcost=21
-fixed_cost=8052
+cost=547045
+upgrade_cost=273523
+runningcost=7
+fixed_cost=259
+initial_overhaul_cost=27453
+max_overhaul_cost=82158
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1913
 intro_month=1
 retire_year=1927
@@ -287,6 +357,8 @@ max_loading_time=360
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-bt-post_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-bt-post_SE.0.0,-13,0
@@ -306,15 +378,25 @@ freight=Autos
 payload=1
 engine_type=petrol
 power=18
+# Fuel: 190 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=190
+calibration_speed=34
 tractive_effort=10
 gear=50
 speed=34
 weight=2
 axle_load=3
+length=4
 way_wear_factor=792
-cost=100000
-runningcost=21
-fixed_cost=8052
+cost=318941
+upgrade_cost=159471
+runningcost=3
+fixed_cost=97
+initial_overhaul_cost=14938
+max_overhaul_cost=44611
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1913
 intro_month=1
 retire_year=1927
@@ -325,6 +407,8 @@ max_loading_time=360
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-bt-cars-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-bt-cars-empty_SE.0.0,-13,0

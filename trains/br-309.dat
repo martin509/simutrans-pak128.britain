@@ -3,6 +3,9 @@ name=BR-309-1Front
 engine_type=electric
 speed=160
 power=846
+# Fuel: 4067 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4067
+calibration_speed=160
 tractive_effort=70
 gear=80
 copyright=Kieron
@@ -21,9 +24,15 @@ length=11
 
 weight=41
 axles=4
-cost=1272000
-runningcost=127
-fixed_cost=7060
+cost=22628693
+upgrade_cost=7920043
+runningcost=22
+fixed_cost=11321
+initial_overhaul_cost=631827
+max_overhaul_cost=902524
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=13
 
@@ -42,6 +51,9 @@ Constraint[Prev][0]=BR-309Rear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-309Rear
+
+driver[0]=1
+multiple_working_type=32
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -108,9 +120,15 @@ length=11
 
 weight=41
 axles=4
-cost=1272000
-runningcost=0
-fixed_cost=1514
+cost=6780533
+upgrade_cost=2373086
+runningcost=22
+fixed_cost=11321
+initial_overhaul_cost=631827
+max_overhaul_cost=902524
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=13
 
@@ -129,6 +147,10 @@ Constraint[Prev][0]=BR-309Rear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-309Power
+
+
+driver[0]=1
+multiple_working_type=32
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -194,9 +216,15 @@ length=11
 
 weight=34
 axles=4
-cost=1272000
-runningcost=0
-fixed_cost=1514
+cost=6780533
+upgrade_cost=2373086
+runningcost=22
+fixed_cost=11321
+initial_overhaul_cost=631827
+max_overhaul_cost=902524
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=13
 
@@ -213,6 +241,7 @@ comfort[3]=154
 
 Constraint[Prev][0]=BR-309Power
 Constraint[Next][0]=BR-309Rear
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -277,9 +306,15 @@ length=11
 
 weight=36
 axles=4
-cost=1332000
-runningcost=0
-fixed_cost=1586
+cost=7797916
+upgrade_cost=2729170
+runningcost=22
+fixed_cost=11321
+initial_overhaul_cost=631827
+max_overhaul_cost=902524
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=13
 
@@ -297,6 +332,7 @@ catering_level=3
 
 Constraint[Prev][0]=BR-309Power
 Constraint[Next][0]=BR-309Rear
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -347,6 +383,9 @@ name=BR-309Power
 engine_type=electric
 speed=160
 power=846
+# Fuel: 4067 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4067
+calibration_speed=160
 tractive_effort=70
 gear=80
 copyright=Kieron
@@ -365,9 +404,15 @@ length=11
 
 weight=51
 axles=4
-cost=1272000
-runningcost=127
-fixed_cost=7060
+cost=22628693
+upgrade_cost=7920043
+runningcost=22
+fixed_cost=11321
+initial_overhaul_cost=631827
+max_overhaul_cost=902524
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=13
 
@@ -386,6 +431,7 @@ Constraint[Prev][0]=BR-309-2Front
 
 Constraint[Next][0]=BR-309Middle
 Constraint[Next][1]=BR-309Griddle
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -451,9 +497,15 @@ length=11
 
 weight=41
 axles=4
-cost=1272000
-runningcost=0
-fixed_cost=1514
+cost=6780533
+upgrade_cost=2373086
+runningcost=22
+fixed_cost=11321
+initial_overhaul_cost=631827
+max_overhaul_cost=902524
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=13
 
@@ -475,6 +527,12 @@ Constraint[Prev][2]=BR-309-1Front
 Constraint[Next][0]=BR-309-1Front
 Constraint[Next][1]=BR-309-2Front
 Constraint[Next][2]=none
+
+
+staff[2]=1
+
+driver[0]=1
+multiple_working_type=32
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

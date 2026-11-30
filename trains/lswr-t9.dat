@@ -5,6 +5,10 @@ smoke=Steam
 speed=143
 # Extrapolated
 power=295
+# Fuel: 9070 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LSWR T9 'Greyhound'.
+fuel_per_km=9070
+calibration_speed=143
 tractive_effort=79
 copyright=James/JamesPetts
 intro_year=1899
@@ -18,14 +22,23 @@ length=5
 
 weight=46.9
 axle_load=17
-cost=6532500
-runningcost=199
-fixed_cost=45444
+cost=7021275
+upgrade_cost=2068678
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 upgrade[0]=LSWR-T9-superheated
 
 Constraint[Next][0]=lswr-watercart-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LSWR-royal-green
 liverytype[1]=LSWR-sage

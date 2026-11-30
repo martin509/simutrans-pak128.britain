@@ -5,6 +5,9 @@ name=BR-501(DMB)
 engine_type=electric
 speed=120
 power=740
+# Fuel: 4353 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4353
+calibration_speed=120
 gear=80
 tractive_effort=113
 copyright=Junna/Cake
@@ -21,9 +24,15 @@ length=11
 
 weight=47
 axles=4
-cost=1843000
-runningcost=148
-fixed_cost=11280
+cost=20089273
+upgrade_cost=7031246
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=15
 
@@ -40,6 +49,9 @@ Constraint[Prev][0]=BR-501(DTB)
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-501(T)
+
+driver[0]=1
+multiple_working_type=63
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -93,9 +105,15 @@ length=11
 
 weight=29
 axles=4
-cost=1843000
-runningcost=0
-fixed_cost=2194
+cost=6255693
+upgrade_cost=2189392
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=15
 
@@ -111,6 +129,7 @@ comfort[1]=77
 Constraint[Prev][0]=BR-501(DMB)
 
 Constraint[Next][0]=BR-501(DTB)
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -164,9 +183,15 @@ length=11
 
 weight=30
 axles=4
-cost=1843000
-runningcost=0
-fixed_cost=2194
+cost=6255693
+upgrade_cost=2189392
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=15
 
@@ -183,6 +208,12 @@ Constraint[Prev][0]=BR-501(T)
 
 Constraint[Next][0]=BR-501(DMB)
 Constraint[Next][1]=none
+
+
+staff[2]=1
+
+driver[0]=1
+multiple_working_type=63
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

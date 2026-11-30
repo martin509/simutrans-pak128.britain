@@ -10,16 +10,25 @@ payload=24
 overcrowded_capacity=0
 speed=50
 power=36
+# Fuel: 390 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=390
+calibration_speed=50
 tractive_effort=5
 gear=50
 # Guessing to be similar to the Regal
 weight=6.3
 axles=2
 length=5
-cost=405000
-upgrade_price=73636
-runningcost=39
-fixed_cost=8200
+cost=1382752
+upgrade_cost=691376
+upgrade_price=691376
+runningcost=34
+fixed_cost=2465
+initial_overhaul_cost=99316
+max_overhaul_cost=99316
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1928
 intro_month=12
 retire_year=1932
@@ -33,6 +42,10 @@ max_loading_time=180
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+
+staff[6]=1
 
 liverytype[0]=Tilling-early
 liverytype[1]=Tilling-standard

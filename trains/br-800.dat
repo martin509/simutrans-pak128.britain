@@ -26,10 +26,16 @@ air_resistance=105
 
 weight=46
 axles=4
-cost=2250000
-runningcost=0
-fixed_cost=10688
-upgrade_price=266
+cost=8879895
+upgrade_cost=2886016
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=2886016
 sound=johno4521-class-800-diesel.wav
 
 min_loading_time=28
@@ -50,6 +56,10 @@ Constraint[Prev][2]=BR-800Rear-trolley
 Constraint[Prev][3]=none
 
 Constraint[Next][0]=BR-800FrontMS
+
+
+driver[0]=1
+multiple_working_type=41
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER
@@ -108,6 +118,9 @@ name=BR-800MiddlePower
 engine_type=diesel
 speed=200
 power=700
+# Fuel: 712 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=712
+calibration_speed=200
 tractive_effort=122
 gear=50
 copyright=Kieron/James/jonbridg
@@ -127,10 +140,16 @@ rolling_resistance=13
 
 weight=53
 axles=4
-cost=2212500
-runningcost=210
-fixed_cost=4690
-upgrade_price=338564
+cost=19120337
+upgrade_cost=6214110
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=6214110
 
 min_loading_time=28
 max_loading_time=160
@@ -152,6 +171,7 @@ Constraint[Next][1]=BR-800MiddleTrailer
 Constraint[Next][2]=BR-800MiddleFirst
 Constraint[Next][3]=BR-800MiddleComposite
 Constraint[Next][4]=BR-800Composite18+58
+
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER
@@ -225,10 +245,16 @@ rolling_resistance=13
 
 weight=40.5
 axles=4
-cost=1125000
-runningcost=0
-fixed_cost=2344
-upgrade_price=0
+cost=8879895
+upgrade_cost=2886016
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=2886016
 
 min_loading_time=28
 max_loading_time=160
@@ -249,6 +275,7 @@ Constraint[Next][1]=BR-800MiddlePower
 Constraint[Next][2]=BR-800MiddleFirst
 Constraint[Next][3]=BR-800MiddleComposite
 Constraint[Next][4]=BR-800Composite18+58
+
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER
@@ -307,6 +334,9 @@ name=BR-800MiddleComposite
 engine_type=diesel
 speed=200
 power=700
+# Fuel: 712 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=712
+calibration_speed=200
 tractive_effort=122
 gear=50
 copyright=Kieron/James/jonbridg
@@ -326,10 +356,16 @@ rolling_resistance=13
 
 weight=53
 axles=4
-cost=2256750
-runningcost=210
-fixed_cost=4702
-upgrade_price=338564
+cost=19120337
+upgrade_cost=6214110
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=6214110
 
 min_loading_time=28
 max_loading_time=160
@@ -351,6 +387,7 @@ Constraint[Next][0]=BR-800Rear
 Constraint[Next][1]=BR-800Rear-compact
 Constraint[Next][2]=BR-800Rear-trolley
 Constraint[Next][3]=BR-800MiddleFirst
+
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER
@@ -409,6 +446,9 @@ name=BR-800MiddleFirst
 engine_type=diesel
 speed=200
 power=700
+# Fuel: 712 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=712
+calibration_speed=200
 tractive_effort=122
 gear=50
 copyright=Kieron/James/jonbridg
@@ -428,10 +468,16 @@ rolling_resistance=13
 
 weight=53
 axles=4
-cost=2323125
-runningcost=210
-fixed_cost=4840
-upgrade_price=338564
+cost=19120337
+upgrade_cost=6214110
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=6214110
 
 min_loading_time=28
 max_loading_time=160
@@ -454,6 +500,7 @@ Constraint[Prev][4]=BR-800FrontMS
 Constraint[Next][0]=BR-800Rear
 Constraint[Next][1]=BR-800Rear-compact
 Constraint[Next][2]=BR-800Rear-trolley
+
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER
@@ -529,10 +576,16 @@ air_resistance=105
 
 weight=46
 axles=4
-cost=2475000
-runningcost=0
-fixed_cost=23156
-upgrade_price=0
+cost=10212182
+upgrade_cost=3319010
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=3319010
 sound=johno4521-class-800-diesel.wav
 
 min_loading_time=28
@@ -555,6 +608,10 @@ Constraint[Prev][3]=BR-800MiddleFirst
 
 Constraint[Next][0]=BR-800Front
 Constraint[Next][1]=none
+
+
+driver[0]=1
+multiple_working_type=41
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER
@@ -613,6 +670,9 @@ name=BR-800FrontMS
 engine_type=diesel
 speed=200
 power=700
+# Fuel: 712 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=712
+calibration_speed=200
 tractive_effort=122
 gear=50
 copyright=Kieron/James/jonbridg
@@ -632,10 +692,16 @@ rolling_resistance=13
 
 weight=53
 axles=4
-cost=2212500
-runningcost=210
-fixed_cost=4609
-upgrade_price=338564
+cost=19120337
+upgrade_cost=6214110
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=6214110
 
 min_loading_time=28
 max_loading_time=160
@@ -656,6 +722,7 @@ Constraint[Next][1]=BR-800MiddleFirst
 Constraint[Next][2]=BR-800MiddleComposite
 Constraint[Next][3]=BR-800Composite18+58
 Constraint[Next][4]=BR-800RearMS
+
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER
@@ -714,6 +781,9 @@ name=BR-800RearMS
 engine_type=diesel
 speed=200
 power=700
+# Fuel: 712 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=712
+calibration_speed=200
 tractive_effort=122
 gear=50
 copyright=Kieron/James/jonbridg
@@ -733,10 +803,16 @@ rolling_resistance=13
 
 weight=53
 axles=4
-cost=2212500
-runningcost=210
-fixed_cost=4609
-upgrade_price=338564
+cost=19120337
+upgrade_cost=6214110
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=6214110
 
 min_loading_time=28
 max_loading_time=160
@@ -757,6 +833,7 @@ Constraint[Prev][2]=BR-800FrontMS
 Constraint[Next][0]=BR-800Rear
 Constraint[Next][1]=BR-800Rear-compact
 Constraint[Next][2]=BR-800Rear-trolley
+
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER
@@ -833,10 +910,16 @@ air_resistance=105
 
 weight=46
 axles=4
-cost=2362500
-runningcost=0
-fixed_cost=16922
-upgrade_price=0
+cost=10212182
+upgrade_cost=3319010
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=3319010
 sound=johno4521-class-800-diesel.wav
 
 min_loading_time=28
@@ -859,6 +942,10 @@ Constraint[Prev][3]=BR-800MiddleFirst
 
 Constraint[Next][0]=BR-800Front
 Constraint[Next][1]=none
+
+
+driver[0]=1
+multiple_working_type=41
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER
@@ -918,6 +1005,9 @@ name=BR-800Composite18+58
 engine_type=diesel
 speed=200
 power=700
+# Fuel: 712 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=712
+calibration_speed=200
 tractive_effort=122
 gear=50
 copyright=Kieron/James/jonbridg
@@ -937,10 +1027,16 @@ rolling_resistance=13
 
 weight=53
 axles=4
-cost=2256750
-runningcost=210
-fixed_cost=4702
-upgrade_price=338564
+cost=19120337
+upgrade_cost=6214110
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=6214110
 
 min_loading_time=28
 max_loading_time=160
@@ -962,6 +1058,7 @@ Constraint[Next][0]=BR-800Rear
 Constraint[Next][1]=BR-800Rear-compact
 Constraint[Next][2]=BR-800Rear-trolley
 Constraint[Next][3]=BR-800MiddleFirst
+
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER
@@ -1037,10 +1134,16 @@ air_resistance=105
 
 weight=46
 axles=4
-cost=2250000
-runningcost=0
-fixed_cost=10688
-upgrade_price=0
+cost=8879895
+upgrade_cost=2886016
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=2886016
 sound=johno4521-class-800-diesel.wav
 
 min_loading_time=28
@@ -1063,6 +1166,10 @@ Constraint[Prev][3]=BR-800MiddleFirst
 
 Constraint[Next][0]=BR-800Front
 Constraint[Next][1]=none
+
+
+driver[0]=1
+multiple_working_type=41
 
 liverytype[0]=Firstgroup-GWR
 liverytype[1]=LNER

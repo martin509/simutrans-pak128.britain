@@ -8,11 +8,20 @@ sound=ship-horn_a.wav
 speed=35
 power=8835
 #gear=500
+# Fuel: 41020 mL per km at 35 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=41020
+calibration_speed=35
 weight=7500
 length=10
-cost=82100000
-runningcost=447
-fixed_cost=234208
+cost=308917471
+upgrade_cost=116488313
+runningcost=0
+fixed_cost=167331
+initial_overhaul_cost=6178380
+max_overhaul_cost=15445849
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1975
 intro_month=11
 retire_year=1991
@@ -40,6 +49,10 @@ Constraint[Next][5]=TTEuropeanFreightAddLong
 Constraint[Next][6]=TTEuropeanFreightAddLivestock
 Constraint[Next][7]=TTEuropeanFreightAddCar
 Constraint[Next][8]=none
+
+staff[7]=8
+staff[8]=10
+staff[9]=2
 
 EmptyImage[E][0]=../images/tt-european.1.0,-20,-30
 EmptyImage[SE][0]=../images/tt-european.1.1,-20,-30

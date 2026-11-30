@@ -6,13 +6,22 @@ engine_type=diesel
 speed=30
 power=1250
 #gear=1200
+# Fuel: 1264 mL per km at 30 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=1264
+calibration_speed=30
 freight=FreshFish
 payload=50
 weight=40
 length=12
-cost=273750
-runningcost=25
-fixed_cost=16114
+cost=720646
+upgrade_cost=706516
+runningcost=0
+fixed_cost=390
+initial_overhaul_cost=14332
+max_overhaul_cost=36133
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1927
 intro_month=1
 # 1-2 hours
@@ -25,6 +34,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=3
+staff[8]=2
 
 EmptyImage[E]=./images/seine-netter.0.0
 EmptyImage[SE]=./images/seine-netter.0.1
@@ -44,13 +56,22 @@ engine_type=steam
 speed=25
 power=1000
 #gear=1200
+# Fuel: 3518 g per km at 25 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3518
+calibration_speed=25
 freight=FreshFish
 payload=55
 weight=40
 length=12
-cost=5475000
-runningcost=14
-fixed_cost=18281
+cost=4735675
+upgrade_cost=1776383
+runningcost=0
+fixed_cost=2565
+initial_overhaul_cost=94673
+max_overhaul_cost=236784
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1864
 intro_month=1
 retire_year=1927
@@ -65,6 +86,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=3
+staff[8]=3
 
 EmptyImage[E]=./images/seine-netter.1.0
 EmptyImage[SE]=./images/seine-netter.1.1

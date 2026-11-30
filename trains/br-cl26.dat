@@ -4,6 +4,9 @@ engine_type=diesel
 smoke=Diesel-heavy
 speed=130
 power=865
+# Fuel: 1544 mL per km at 130 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1544
+calibration_speed=130
 gear=50
 tractive_effort=187
 copyright=Junna/Cake
@@ -17,9 +20,15 @@ payload=0
 length=9
 weight=76
 axles=4
-cost=9450000
-runningcost=867
-fixed_cost=19844
+cost=23078845
+upgrade_cost=8077495
+runningcost=33
+fixed_cost=13979
+initial_overhaul_cost=3392083
+max_overhaul_cost=3392083
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 
 increase_maintenance_after_years=25
 rolling_resistance=13
@@ -40,6 +49,9 @@ Constraint[Prev][8]=BR-Class37
 Constraint[Prev][9]=BR-Class40
 Constraint[Prev][10]=BR-Class45
 Constraint[Prev][11]=none
+
+driver[0]=1
+multiple_working_type=1
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Blue

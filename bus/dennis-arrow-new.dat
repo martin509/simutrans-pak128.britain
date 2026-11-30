@@ -14,15 +14,24 @@ overcrowded_capacity=8
 speed=80
 # https://en.wikipedia.org/wiki/Cummins_C_Series_engine
 power=209
+# Fuel: 360 mL per km at 80 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=80
 tractive_effort=32
 gear=50
 # Guessed
 weight=15.5
 axles=2
-length=8
-cost=3610000
-runningcost=66
-fixed_cost=8271
+length=6
+cost=4105866
+upgrade_cost=2052933
+runningcost=16
+fixed_cost=1146
+initial_overhaul_cost=223461
+max_overhaul_cost=357497
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1991
 intro_month=6
 retire_year=2000
@@ -37,6 +46,8 @@ max_loading_time=328
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Private
 liverytype[1]=London-Buses
@@ -96,15 +107,24 @@ overcrowded_capacity=16
 speed=80
 # https://en.wikipedia.org/wiki/Cummins_C_Series_engine
 power=209
+# Fuel: 360 mL per km at 80 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=80
 tractive_effort=32
 gear=50
 # Guessed
 weight=15.5
 axles=2
-length=8
-cost=3610000
-runningcost=66
-fixed_cost=8271
+length=6
+cost=4004936
+upgrade_cost=2002468
+runningcost=16
+fixed_cost=1135
+initial_overhaul_cost=221442
+max_overhaul_cost=354267
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1991
 intro_month=6
 retire_year=2000
@@ -119,6 +139,8 @@ max_loading_time=234
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Private
 liverytype[1]=London-Buses

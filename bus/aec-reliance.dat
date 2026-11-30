@@ -10,15 +10,24 @@ payload=28
 overcrowded_capacity=0
 speed=45
 power=31
+# Fuel: 375 mL per km at 45 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=375
+calibration_speed=45
 gear=50
 tractive_effort=5
 # Guessed
 weight=5.5
 axle_load=3
-length=5
-cost=525000
-runningcost=31
-fixed_cost=8273
+length=4
+cost=1564428
+upgrade_cost=782214
+runningcost=35
+fixed_cost=2560
+initial_overhaul_cost=103151
+max_overhaul_cost=103151
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1928
 intro_month=11
 retire_year=1932
@@ -32,6 +41,9 @@ comfort=41
 # Single door with conductor: 2.5 seconds per passenger
 min_loading_time=4
 max_loading_time=70
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT

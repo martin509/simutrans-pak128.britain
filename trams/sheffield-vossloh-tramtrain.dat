@@ -7,6 +7,9 @@ gear=80
 # Tractive and brake forces calculated from acceleration
 # 4 doors, total weight 66t
 power=290
+# Fuel: 3295 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3295
+calibration_speed=100
 tractive_effort=32
 brake_force=20
 copyright=James
@@ -21,9 +24,15 @@ length=7
 overcrowded_capacity=63
 weight=16.5
 axles=2
-cost=680000
-runningcost=29
-fixed_cost=6483
+cost=49135149
+upgrade_cost=24567574
+runningcost=118
+fixed_cost=46528
+initial_overhaul_cost=1782035
+max_overhaul_cost=1782035
+overhauls_before_max_cost=1
+max_distance_between_overhauls=1080000
+overhaul_month_tenths=8
 sound=zabuhailo-modern-tram.wav
 
 can_lead_from_rear=1
@@ -39,6 +48,9 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=Sheffield-VosslohTramtrain(Middle)
 
 # TODO: Consider adding earlier liveries.
+driver[5]=1
+multiple_working_type=16
+
 EmptyImage[E]=./images/sheffield-vossloh-tramtrain-front.1.4
 EmptyImage[SE]=./images/sheffield-vossloh-tramtrain-front.1.5
 EmptyImage[S]=./images/sheffield-vossloh-tramtrain-front.1.6
@@ -55,6 +67,9 @@ speed=100
 gear=80
 # https://en.wikipedia.org/wiki/British_Rail_Class_399
 power=290
+# Fuel: 3295 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3295
+calibration_speed=100
 tractive_effort=32
 brake_force=40
 copyright=James
@@ -70,8 +85,14 @@ overcrowded_capacity=14
 weight=33
 axles=4
 cost=0
-runningcost=29
-fixed_cost=6000
+upgrade_cost=0
+runningcost=0
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=3
+max_distance_between_overhauls=600000
+overhaul_month_tenths=5
 
 
 can_lead_from_rear=0
@@ -85,6 +106,9 @@ max_loading_time=40
 
 Constraint[Next][0]=Sheffield-VosslohTramtrain(Rear)
 Constraint[Prev][0]=Sheffield-VosslohTramtrain(Front)
+
+driver[5]=1
+multiple_working_type=16
 
 EmptyImage[E]=./images/sheffield-vossloh-tramtrain-middle.1.4
 EmptyImage[SE]=./images/sheffield-vossloh-tramtrain-middle.1.5
@@ -102,6 +126,9 @@ speed=100
 gear=80
 # https://en.wikipedia.org/wiki/British_Rail_Class_399
 power=290
+# Fuel: 3295 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3295
+calibration_speed=100
 tractive_effort=32
 brake_force=20
 copyright=James
@@ -117,8 +144,14 @@ overcrowded_capacity=63
 weight=16.5
 axles=2
 cost=0
-runningcost=29
-fixed_cost=6000
+upgrade_cost=0
+runningcost=0
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=3
+max_distance_between_overhauls=600000
+overhaul_month_tenths=5
 
 
 can_lead_from_rear=1
@@ -131,6 +164,9 @@ max_loading_time=40
 
 Constraint[Prev][0]=Sheffield-VosslohTramtrain(Middle)
 Constraint[Next][0]=none
+
+driver[5]=1
+multiple_working_type=16
 
 EmptyImage[E]=./images/sheffield-vossloh-tramtrain-rear.1.4
 EmptyImage[SE]=./images/sheffield-vossloh-tramtrain-rear.1.5

@@ -5,6 +5,9 @@ smoke=Diesel-heavy
 speed=130
 gear=50
 power=930
+# Fuel: 1660 mL per km at 130 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1660
+calibration_speed=130
 tractive_effort=120
 copyright=Kieron
 intro_year=1957
@@ -17,9 +20,15 @@ payload=0
 length=10
 weight=107
 axles=6
-cost=8870000
-runningcost=932
-fixed_cost=19240
+cost=24615012
+upgrade_cost=8615254
+runningcost=31
+fixed_cost=13378
+initial_overhaul_cost=3108468
+max_overhaul_cost=3108468
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 
 # The original engines suffered early failure: see
 # http://www.therailwaycentre.com/Pages%20Loco/Recognition%20loco/Illus_30_31A.html
@@ -41,6 +50,9 @@ Constraint[Prev][2]=BR-Class28
 Constraint[Prev][3]=BR-Class29
 Constraint[Prev][4]=BR-Class30
 Constraint[Prev][5]=none
+
+driver[0]=1
+multiple_working_type=1
 
 EmptyImage[E]=./locomotives/br-cl30-g_E.0.0
 EmptyImage[SE]=./locomotives/br-cl30-g_SE.0.0

@@ -7,11 +7,20 @@ smoke=Steam
 sound=ship-horn_b.wav
 speed=20
 power=4550
+# Fuel: 30065 g per km at 20 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=30065
+calibration_speed=20
 weight=3500
 length=10
-cost=178000000
-runningcost=939
-fixed_cost=154167
+cost=182704997
+upgrade_cost=13865878
+runningcost=0
+fixed_cost=98971
+initial_overhaul_cost=3654706
+max_overhaul_cost=9135250
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1869
 intro_month=11
 retire_year=1912
@@ -34,6 +43,10 @@ Constraint[Next][4]=ClydeCargoSteamerAddBulk
 Constraint[Next][5]=ClydeCargoSteamerAddLong
 
 Constraint[Prev][0]=none
+
+staff[7]=6
+staff[8]=12
+staff[9]=2
 
 EmptyImage[E]=./images/clyde-cargo-steamer_E.0.0
 EmptyImage[SE]=./images/clyde-cargo-steamer_SE.0.0

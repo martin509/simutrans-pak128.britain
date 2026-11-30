@@ -9,6 +9,9 @@ engine_type=turbine
 # LRC (TAS)
 speed=794
 power=32040
+# Fuel: 3926 mL per km at 794 km/h (S: 737-300 at 939 km sector: 3.49 kg/km, x0.90, /0.80; CFM56). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3926
+calibration_speed=794
 tractive_effort=178
 freight=Passagiere
 payload[0]=0
@@ -18,10 +21,16 @@ payload[3]=8
 payload[4]=0
 weight=32.9
 #length=8
-cost=45000000
-upgrade_price=5000
-runningcost=128
-fixed_cost=81250
+cost=647786208
+upgrade_cost=19433627
+upgrade_price=19433627
+runningcost=0
+fixed_cost=4819933
+initial_overhaul_cost=16194756
+max_overhaul_cost=32389310
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1984
 intro_month=11
 retire_year=1999
@@ -48,6 +57,9 @@ upgrade[0]=boeing-737-300-high-density
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+staff[11]=3
+
 EmptyImage[E]=./images/boeing-737-300_E.0.0
 EmptyImage[SE]=./images/boeing-737-300_SE.0.0
 EmptyImage[S]=./images/boeing-737-300_S.0.0
@@ -66,16 +78,25 @@ engine_type=turbine
 # LRC (TAS)
 speed=794
 power=32040
+# Fuel: 3926 mL per km at 794 km/h (S: 737-300 at 939 km sector: 3.49 kg/km, x0.90, /0.80; CFM56). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3926
+calibration_speed=794
 tractive_effort=178
 freight=Passagiere
 payload[0]=0
 payload[1]=149
 weight=32.9
 #length=8
-cost=45000000
-upgrade_price=5000
-runningcost=128
-fixed_cost=81250
+cost=749140952
+upgrade_cost=22474269
+upgrade_price=22474269
+runningcost=0
+fixed_cost=5574069
+initial_overhaul_cost=18728524
+max_overhaul_cost=37457048
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1984
 intro_month=11
 retire_year=1999
@@ -99,6 +120,9 @@ upgrade[0]=boeing-737-300
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=3
 
 EmptyImage[E]=./images/boeing-737-300_E.0.0
 EmptyImage[SE]=./images/boeing-737-300_SE.0.0

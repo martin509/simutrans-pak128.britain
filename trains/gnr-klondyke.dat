@@ -7,6 +7,10 @@ speed=145
 # reprinted by Charles Fryer, "British Locomotive Practice and Performance", p. 110. 
 power=314
 # http://en.wikipedia.org/wiki/GNR_Class_C1_%28small_boiler%29
+# Fuel: 12510 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GNR C1 'Klondyke' Class.
+fuel_per_km=12510
+calibration_speed=145
 tractive_effort=70
 copyright=Kieron&jamespetts
 intro_year=1898
@@ -22,17 +26,26 @@ length=6
 weight=61
 # http://www.lner.info/locos/C/c2.shtml
 axle_load=16
-cost=7344700
+cost=7410342
+upgrade_cost=2593519
 # Should be somewhat uneconomic, as cylinders were too small for the boiler
 # and locomotives had to be worked hard to get required performance: see
 # above link
-runningcost=210
-fixed_cost=46121
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=398879
+max_overhaul_cost=1196030
+overhauls_before_max_cost=2
+max_distance_between_overhauls=210000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=28
 years_before_maintenance_max_reached=25
 
 Constraint[Next][0]=GNR-C1-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GNR-Standard
 liverytype[1]=LNER-Standard

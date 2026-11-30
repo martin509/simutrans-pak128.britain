@@ -4,6 +4,9 @@ name=LMS-502Front
 engine_type=electric
 speed=112
 power=705
+# Fuel: 4443 Wh per km at 112 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4443
+calibration_speed=112
 tractive_effort=64
 gear=80
 copyright=Kieron
@@ -22,9 +25,15 @@ length=11
 
 weight=41.1
 axles=4
-cost=6064000
-runningcost=283
-fixed_cost=14211
+cost=9961873
+upgrade_cost=3486555
+runningcost=15
+fixed_cost=6477
+initial_overhaul_cost=361534
+max_overhaul_cost=516362
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -45,6 +54,9 @@ Constraint[Next][0]=LMS-502Middle
 Constraint[Next][1]=LMS-502Rear
 Constraint[Next][2]=LMS-502MiddleComposite
 #fixed_coupling[next]=1
+
+driver[0]=1
+multiple_working_type=30
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early
@@ -110,9 +122,15 @@ length=11
 
 weight=23.6
 axles=4
-cost=163200
-runningcost=0
-fixed_cost=194
+cost=4366268
+upgrade_cost=1528093
+runningcost=15
+fixed_cost=6477
+initial_overhaul_cost=361534
+max_overhaul_cost=516362
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -133,6 +151,7 @@ Constraint[Next][0]=LMS-502Rear
 Constraint[Next][1]=LMS-502MiddleComposite
 Constraint[Next][2]=LMS-502Middle
 #fixed_coupling[next]=1
+
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early
@@ -198,9 +217,15 @@ length=11
 
 weight=23.6
 axles=4
-cost=163200
-runningcost=0
-fixed_cost=194
+cost=4366268
+upgrade_cost=1528093
+runningcost=15
+fixed_cost=6477
+initial_overhaul_cost=361534
+max_overhaul_cost=516362
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -221,6 +246,7 @@ Constraint[Next][0]=LMS-502Rear
 Constraint[Next][1]=LMS-502MiddleComposite
 Constraint[Next][2]=LMS-502Middle
 #fixed_coupling[next]=1
+
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early
@@ -287,9 +313,15 @@ length=11
 
 weight=25.4
 axles=4
-cost=6064000
-runningcost=1
-fixed_cost=7219
+cost=4366268
+upgrade_cost=1528093
+runningcost=15
+fixed_cost=6477
+initial_overhaul_cost=361534
+max_overhaul_cost=516362
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -308,6 +340,12 @@ Constraint[Prev][2]=LMS-502MiddleComposite
 
 Constraint[Next][0]=LMS-502Front
 Constraint[Next][1]=none
+
+
+staff[2]=1
+
+driver[0]=1
+multiple_working_type=30
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early

@@ -4,6 +4,9 @@ name=SR-4DD-front
 engine_type=electric
 speed=120
 power=373
+# Fuel: 2194 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2194
+calibration_speed=120
 gear=80
 tractive_effort=35
 copyright=Junna/Cake
@@ -20,9 +23,15 @@ length=11
 
 weight=39
 axles=4
-cost=1850000
-runningcost=75
-fixed_cost=7542
+cost=5270608
+upgrade_cost=1844612
+runningcost=19
+fixed_cost=8393
+initial_overhaul_cost=468319
+max_overhaul_cost=669171
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -38,6 +47,9 @@ Constraint[Prev][0]=SR-4DD-rear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=SR-4DD-TT1
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -77,6 +89,9 @@ name=SR-4DD-rear
 engine_type=electric
 speed=120
 power=373
+# Fuel: 2194 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2194
+calibration_speed=120
 gear=80
 tractive_effort=35
 copyright=Junna/Cake
@@ -93,9 +108,15 @@ length=11
 
 weight=39
 axles=4
-cost=1850000
-runningcost=75
-fixed_cost=7542
+cost=0
+upgrade_cost=0
+runningcost=19
+fixed_cost=8393
+initial_overhaul_cost=468319
+max_overhaul_cost=669171
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -111,6 +132,10 @@ Constraint[Prev][0]=SR-4DD-TT2
 
 Constraint[Next][0]=SR-4DD-front
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -165,9 +190,15 @@ length=11
 
 weight=28
 axles=4
-cost=872000
-runningcost=0
-fixed_cost=1038
+cost=5415949
+upgrade_cost=1895481
+runningcost=19
+fixed_cost=8393
+initial_overhaul_cost=468319
+max_overhaul_cost=669171
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=7
 
 can_lead_from_rear=0
 bidirectional=1
@@ -181,6 +212,7 @@ comfort[1]=65
 Constraint[Prev][0]=SR-4DD-front
 
 Constraint[Next][0]=SR-4DD-TT2
+
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -235,9 +267,15 @@ length=11
 
 weight=28
 axles=4
-cost=872000
-runningcost=0
-fixed_cost=1038
+cost=5415949
+upgrade_cost=1895481
+runningcost=19
+fixed_cost=8393
+initial_overhaul_cost=468319
+max_overhaul_cost=669171
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=7
 
 can_lead_from_rear=0
 bidirectional=1
@@ -251,6 +289,7 @@ comfort[1]=65
 Constraint[Next][0]=SR-4DD-rear
 
 Constraint[Prev][0]=SR-4DD-TT1
+
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised

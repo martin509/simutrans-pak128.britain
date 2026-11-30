@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=450
 power=3132
+# Fuel: 1282 mL per km at 450 km/h (M: ATR 42-300, 2x PW120). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1282
+calibration_speed=450
 tractive_effort=25
 freight=Passagiere
 #
@@ -12,9 +15,15 @@ payload[0]=0
 payload[1]=48
 weight=13
 #length=8
-cost=10000000
-runningcost=13
-fixed_cost=56944
+cost=158192934
+upgrade_cost=79096467
+runningcost=0
+fixed_cost=1177053
+initial_overhaul_cost=3954874
+max_overhaul_cost=7909748
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1987
 intro_month=12
 comfort[0]=0
@@ -35,6 +44,9 @@ range=885
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=1
 
 EmptyImage[E]=images/ATR_42_320_BlueIsland.0.2
 EmptyImage[SE]=images/ATR_42_320_BlueIsland.0.1

@@ -9,6 +9,9 @@ engine_type=petrol
 speed=306
 # https://en.wikipedia.org/wiki/Lockheed_Model_10_Electra#Specifications_(Electra_10A)
 power=680
+# Fuel: 513 mL per km at 306 km/h (M: Lockheed 10 Electra, 2x450 hp Wasp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=513
+calibration_speed=306
 tractive_effort=6
 freight=Passagiere
 # 1,560kg
@@ -19,9 +22,15 @@ payload[3]=0
 payload[4]=10
 weight=3.2
 #length=8
-cost=2350000
-runningcost=24
-fixed_cost=51632
+cost=15246612
+upgrade_cost=7623306
+runningcost=0
+fixed_cost=113444
+initial_overhaul_cost=381115
+max_overhaul_cost=762432
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1935
 intro_month=1
 retire_year=1940
@@ -47,6 +56,8 @@ sound=x705547-lockheed-electra-10a.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/lockheed-10-electra_E.0.0
 EmptyImage[SE]=./images/lockheed-10-electra_SE.0.0

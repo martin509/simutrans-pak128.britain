@@ -7,6 +7,11 @@ speed=141
 # Extrapolated
 power=393
 # http://en.wikipedia.org/wiki/LMS_Compound_4-4-0
+# Fuel: 12330 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS 4P; coal range at full bunker about 454 km.
+fuel_per_km=12330
+calibration_speed=141
+range=454
 tractive_effort=101
 copyright=James
 intro_year=1924
@@ -23,14 +28,23 @@ way_wear_factor=88625
 # http://en.wikipedia.org/wiki/LMS_Compound_4-4-0
 weight=63
 axle_load=17
-cost=7800000
-runningcost=226
-fixed_cost=46500
+cost=8665921
+upgrade_cost=3032972
+runningcost=22
+fixed_cost=7241
+initial_overhaul_cost=584995
+max_overhaul_cost=1754380
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=24
 years_before_maintenance_max_reached=17
 
 Constraint[Next][0]=LMS-4P-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early
@@ -73,8 +87,14 @@ length=4
 weight=37
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=23
 

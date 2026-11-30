@@ -3,6 +3,9 @@ name=TyneWearMetroClass994Front
 engine_type=electric
 speed=80
 power=220
+# Fuel: 1941 Wh per km at 80 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1941
+calibration_speed=80
 copyright=James
 intro_year=1980
 intro_month=1
@@ -16,9 +19,15 @@ length=7
 overcrowded_capacity=116
 weight=19.5
 axles=4
-cost=587500
-runningcost=22
-fixed_cost=6490
+cost=6833018
+upgrade_cost=2391657
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=spompeytransportvideo-tyne-wear-metro.wav
 
 can_lead_from_rear=1
@@ -34,6 +43,9 @@ max_loading_time=45
 Constraint[Prev][0]=TyneWearMetroClass994Rear
 Constraint[Prev][1]=none
 Constraint[Next][0]=TyneWearMetroClass994Rear
+
+driver[0]=1
+multiple_working_type=71
 
 EmptyImage[E]=./railcars/tyne-wear-cl994-front.1.4
 EmptyImage[SE]=./railcars/tyne-wear-cl994-front.1.5
@@ -51,6 +63,9 @@ name=TyneWearMetroClass994Rear
 engine_type=electric
 speed=80
 power=220
+# Fuel: 1941 Wh per km at 80 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1941
+calibration_speed=80
 copyright=James
 intro_year=1980
 intro_month=1
@@ -64,9 +79,15 @@ length=7
 overcrowded_capacity=116
 weight=19.5
 axles=4
-cost=0
-runningcost=22
-fixed_cost=6000
+cost=6833018
+upgrade_cost=2391657
+runningcost=30
+fixed_cost=15736
+initial_overhaul_cost=878098
+max_overhaul_cost=1254570
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=spompeytransportvideo-tyne-wear-metro.wav
 
 can_lead_from_rear=1
@@ -82,6 +103,10 @@ max_loading_time=45
 Constraint[Prev][0]=TyneWearMetroClass994Front
 Constraint[Next][0]=TyneWearMetroClass994Front
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=71
 
 EmptyImage[E]=./railcars/tyne-wear-cl994-rear.1.4
 EmptyImage[SE]=./railcars/tyne-wear-cl994-rear.1.5

@@ -6,15 +6,24 @@ engine_type=steam
 speed=15
 power=200
 #gear=1200
+# Fuel: 3780 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3780
+calibration_speed=15
 smoke=Steam
 sound=ship-horn_b.wav
 freight=Kohle
 payload=75
 weight=30
 length=6
-cost=11000000
-runningcost=107
-fixed_cost=20583
+cost=4521701
+upgrade_cost=908378
+runningcost=0
+fixed_cost=2449
+initial_overhaul_cost=90434
+max_overhaul_cost=226085
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1856
 intro_month=5
 retire_year=1975
@@ -31,6 +40,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=2
 
 EmptyImage[E]=./images/clyde-puffer-empty.1.0
 EmptyImage[SE]=./images/clyde-puffer-empty.1.1
@@ -100,14 +112,23 @@ engine_type=steam
 speed=15
 power=200
 #gear=1200
+# Fuel: 3780 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3780
+calibration_speed=15
 smoke=Steam
 freight=Bretter
 payload=75
 weight=75
 length=6
-cost=11000000
-runningcost=107
-fixed_cost=20583
+cost=4521701
+upgrade_cost=908378
+runningcost=0
+fixed_cost=2449
+initial_overhaul_cost=90434
+max_overhaul_cost=226085
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1856
 intro_month=5
 retire_year=1975
@@ -124,6 +145,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=2
 
 EmptyImage[E]=./images/clyde-puffer-empty.1.0
 EmptyImage[SE]=./images/clyde-puffer-empty.1.1
@@ -163,14 +187,23 @@ engine_type=steam
 speed=15
 power=200
 #gear=1200
+# Fuel: 3780 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3780
+calibration_speed=15
 smoke=Steam
 freight=vegetables
 payload=75
 weight=75
 length=6
-cost=11000000
-runningcost=107
-fixed_cost=20583
+cost=4521701
+upgrade_cost=635864
+runningcost=0
+fixed_cost=2449
+initial_overhaul_cost=90434
+max_overhaul_cost=226085
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1856
 intro_month=5
 retire_year=1975
@@ -187,6 +220,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=2
 
 EmptyImage[E]=./images/clyde-puffer-empty.1.0
 EmptyImage[SE]=./images/clyde-puffer-empty.1.1
@@ -214,14 +250,23 @@ engine_type=steam
 speed=15
 power=200
 #gear=1200
+# Fuel: 3780 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3780
+calibration_speed=15
 smoke=Steam
 freight=meat
 payload=75
 weight=75
 length=6
-cost=11000000
-runningcost=107
-fixed_cost=20583
+cost=4521701
+upgrade_cost=373444
+runningcost=0
+fixed_cost=2449
+initial_overhaul_cost=90434
+max_overhaul_cost=226085
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1856
 intro_month=5
 retire_year=1975
@@ -235,6 +280,9 @@ range=180
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=2
 
 way_constraint_prohibitive[5]=5 # Ship
 way_constraint_prohibitive[6]=6 # Large ship
@@ -265,14 +313,23 @@ engine_type=steam
 speed=15
 power=200
 #gear=1200
+# Fuel: 3780 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3780
+calibration_speed=15
 smoke=Steam
 freight=livestock
 payload=75
 weight=75
 length=6
-cost=11000000
-runningcost=107
-fixed_cost=20583
+cost=4521701
+upgrade_cost=109005
+runningcost=0
+fixed_cost=2466
+initial_overhaul_cost=90434
+max_overhaul_cost=222048
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1856
 intro_month=5
 retire_year=1975
@@ -289,6 +346,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=2
 
 EmptyImage[E]=./images/clyde-puffer-empty.1.0
 EmptyImage[SE]=./images/clyde-puffer-empty.1.1
@@ -316,14 +376,23 @@ engine_type=steam
 speed=15
 power=200
 #gear=1200
+# Fuel: 3780 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3780
+calibration_speed=15
 smoke=Steam
 freight=Oel
 payload=75
 weight=75
 length=6
-cost=11000000
-runningcost=107
-fixed_cost=20583
+cost=4521701
+upgrade_cost=779186
+runningcost=0
+fixed_cost=2447
+initial_overhaul_cost=90232
+max_overhaul_cost=226085
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1856
 intro_month=5
 retire_year=1975
@@ -340,6 +409,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=2
 
 EmptyImage[E]=./images/clyde-puffer-oil.1.0
 EmptyImage[SE]=./images/clyde-puffer-oil.1.1

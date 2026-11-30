@@ -18,9 +18,15 @@ length=11
 
 weight=41
 axles=4
-cost=1690000
-runningcost=0
-fixed_cost=2012
+cost=6990470
+upgrade_cost=2446563
+runningcost=23
+fixed_cost=11849
+initial_overhaul_cost=661299
+max_overhaul_cost=944713
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -45,6 +51,10 @@ Constraint[Prev][7]=BR-2EPB(rear)
 Constraint[Prev][8]=none
 
 Constraint[Next][0]=BR-421[CIG]Motor
+
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -105,6 +115,9 @@ engine_type=electric
 speed=145
 gear=80
 power=750
+# Fuel: 3651 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3651
+calibration_speed=145
 tractive_effort=136
 copyright=Kieron/JamesPetts
 intro_year=1964
@@ -122,9 +135,15 @@ length=11
 
 weight=36
 axles=4
-cost=1690000
-runningcost=113
-fixed_cost=11174
+cost=20329489
+upgrade_cost=7115220
+runningcost=23
+fixed_cost=11849
+initial_overhaul_cost=661299
+max_overhaul_cost=944713
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -140,6 +159,7 @@ Constraint[Prev][0]=BR-421[CIG]Front
 
 Constraint[Next][0]=BR-421[CIG]Middle
 Constraint[Next][1]=BR-421[CIG]Buffet
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -214,9 +234,15 @@ length=11
 
 weight=34
 axles=4
-cost=1690000
-runningcost=0
-fixed_cost=2012
+cost=6990470
+upgrade_cost=2446563
+runningcost=23
+fixed_cost=11849
+initial_overhaul_cost=661299
+max_overhaul_cost=944713
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -231,6 +257,7 @@ comfort[3]=154
 Constraint[Prev][0]=BR-421[CIG]Motor
 
 Constraint[Next][0]=BR-421[CIG]Rear
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -304,9 +331,15 @@ overcrowded_capacity=6
 length=11
 
 weight=36
-cost=1720000
-runningcost=0
-fixed_cost=20048
+cost=6754291
+upgrade_cost=2364002
+runningcost=23
+fixed_cost=11849
+initial_overhaul_cost=661299
+max_overhaul_cost=944713
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -322,6 +355,9 @@ catering_level=3
 Constraint[Prev][0]=BR-421[CIG]Motor
 
 Constraint[Next][0]=BR-421[CIG]Rear
+
+staff[3]=1
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -396,9 +432,15 @@ length=11
 
 weight=41
 axles=4
-cost=1690000
-runningcost=0
-fixed_cost=2012
+cost=6990470
+upgrade_cost=2446563
+runningcost=23
+fixed_cost=11849
+initial_overhaul_cost=661299
+max_overhaul_cost=944713
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -424,6 +466,12 @@ Constraint[Next][4]=BR-423-DTCL-Front
 Constraint[Next][5]=BR-421[CIG]Front
 Constraint[Next][6]=BR-4EPB(front)
 Constraint[Next][7]=none
+
+
+staff[2]=1
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

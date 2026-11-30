@@ -19,9 +19,15 @@ length=4
 
 weight=7.2
 axles=2
-cost=217000
-runningcost=0
-fixed_cost=262
+cost=1400920
+upgrade_cost=490322
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -97,9 +103,15 @@ length=4
 
 weight=7.2
 axles=2
-cost=220000
-runningcost=0
-fixed_cost=262
+cost=1400920
+upgrade_cost=490322
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -175,9 +187,15 @@ length=4
 
 weight=7.2
 axles=2
-cost=225000
-runningcost=0
-fixed_cost=262
+cost=1400920
+upgrade_cost=490322
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -253,9 +271,15 @@ length=4
 
 weight=7.2
 axles=2
-cost=210000
-runningcost=0
-fixed_cost=5050
+cost=1400920
+upgrade_cost=490322
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -277,6 +301,8 @@ Constraint[Next][4]=district-4-wheel-second-unfitted
 Constraint[Next][5]=district-4-wheel-first-unfitted
 Constraint[Next][6]=met-ashbury-1863-composite-unfitted
 Constraint[Next][7]=met-ashbury-1863-first-unfitted
+
+staff[2]=1
 
 liverytype[0]=District-Standard
 liverytype[1]=LT
@@ -322,9 +348,15 @@ length=4
 
 weight=7.2
 axles=2
-cost=210000
-runningcost=0
-fixed_cost=5050
+cost=1400920
+upgrade_cost=490322
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -346,6 +378,8 @@ Constraint[Prev][4]=district-4-wheel-second-unfitted
 Constraint[Prev][5]=district-4-wheel-first-unfitted
 Constraint[Prev][6]=met-ashbury-1863-composite-unfitted
 Constraint[Prev][7]=met-ashbury-1863-first-unfitted
+
+staff[2]=1
 
 liverytype[0]=District-Standard
 liverytype[1]=LT
@@ -388,13 +422,20 @@ payload[3]=0
 overcrowded_capacity=20
 rolling_resistance=18
 length=4
+brake_force=3
 
 weight=7.2
 axles=2
-cost=240000
-upgrade_price=65000
-runningcost=0
-fixed_cost=286
+cost=1683526
+upgrade_cost=107794
+upgrade_price=107794
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -487,13 +528,20 @@ payload[3]=0
 overcrowded_capacity=20
 rolling_resistance=18
 length=4
+brake_force=3
 
 weight=7.2
 axles=2
-cost=241000
-upgrade_price=65000
-runningcost=0
-fixed_cost=286
+cost=1683526
+upgrade_cost=107794
+upgrade_price=107794
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -586,13 +634,20 @@ payload[3]=24
 overcrowded_capacity=20
 rolling_resistance=18
 length=4
+brake_force=3
 
 weight=7.2
 axles=2
-cost=241000
-upgrade_price=65000
-runningcost=0
-fixed_cost=286
+cost=1683526
+upgrade_cost=107794
+upgrade_price=107794
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -685,13 +740,20 @@ payload[3]=0
 overcrowded_capacity=15
 rolling_resistance=18
 length=4
+brake_force=3
 
 weight=7.2
 axles=2
-cost=230000
-upgrade_price=65000
-runningcost=0
-fixed_cost=5074
+cost=1683526
+upgrade_cost=107794
+upgrade_price=107794
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -703,6 +765,8 @@ comfort[0]=0
 comfort[1]=39
 comfort[2]=42
 comfort[3]=58
+
+staff[2]=1
 
 liverytype[0]=District-Standard
 liverytype[1]=LT
@@ -764,13 +828,20 @@ payload[3]=0
 overcrowded_capacity=15
 rolling_resistance=18
 length=4
+brake_force=3
 
 weight=7.2
 axles=2
-cost=230000
-upgrade_price=65000
-runningcost=0
-fixed_cost=5074
+cost=1683526
+upgrade_cost=107794
+upgrade_price=107794
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -802,6 +873,8 @@ Constraint[Prev][15]=met-jubilee-first
 Constraint[Prev][16]=met-bogie-second
 Constraint[Prev][17]=met-bogie-first
 Constraint[Prev][18]=met-dreadnought-first
+
+staff[2]=1
 
 liverytype[0]=District-Standard
 liverytype[1]=LT

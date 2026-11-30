@@ -5,6 +5,9 @@ engine_type=electric
 speed=160
 gear=80
 power=2240
+# Fuel: 10769 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=10769
+calibration_speed=160
 tractive_effort=169
 copyright=Kieron/JamesPetts/Rollmaterial
 intro_year=1960
@@ -19,9 +22,15 @@ rolling_resistance=13
 
 weight=77.6
 axles=4
-cost=8795000
-runningcost=460
-fixed_cost=16000
+cost=53775949
+upgrade_cost=18821582
+runningcost=18
+fixed_cost=7584
+initial_overhaul_cost=2019828
+max_overhaul_cost=2019828
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 sound=treacher-rail-class-86.wav
 increase_maintenance_after_years=20
 
@@ -31,6 +40,8 @@ way_constraint_permissive[2]=2
 
 # No multiple working fitted
 Constraint[Prev][0]=none
+
+driver[0]=1
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

@@ -12,6 +12,9 @@ engine_type=turbine
 # LRC (TAS)
 speed=843
 power=38736
+# Fuel: 4039 mL per km at 843 km/h (S: 737-800 at 930 km sector: 3.59 kg/km, x0.90, /0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=4039
+calibration_speed=843
 tractive_effort=215
 #gear=1
 freight=Passagiere
@@ -22,9 +25,15 @@ payload[3]=12
 payload[4]=0
 weight=41.1
 #length=8
-cost=50000000
-runningcost=155
-fixed_cost=84722
+cost=930037269
+upgrade_cost=465018634
+runningcost=0
+fixed_cost=6920059
+initial_overhaul_cost=23250831
+max_overhaul_cost=46501863
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1998
 intro_month=4
 retire_year=2020
@@ -45,6 +54,9 @@ range=5436
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=4
 
 liverytype[0]=BA-new
 liverytype[1]=Private-operator
@@ -76,15 +88,24 @@ engine_type=turbine
 # LRC (TAS)
 speed=843
 power=38736
+# Fuel: 4039 mL per km at 843 km/h (S: 737-800 at 930 km sector: 3.59 kg/km, x0.90, /0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=4039
+calibration_speed=843
 tractive_effort=215
 #gear=1
 freight=Passagiere
 payload[0]=184
 weight=41.1
 #length=8
-cost=50000000
-runningcost=155
-fixed_cost=84722
+cost=1049844188
+upgrade_cost=524922094
+runningcost=0
+fixed_cost=7811505
+initial_overhaul_cost=26246054
+max_overhaul_cost=52492310
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1998
 intro_month=4
 retire_year=2020
@@ -102,6 +123,9 @@ range=5436
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=4
 
 EmptyImage[E]=./images/boeing-737-800-ryanair_E.0.0
 EmptyImage[SE]=./images/boeing-737-800-ryanair_SE.0.0

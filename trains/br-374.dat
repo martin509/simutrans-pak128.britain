@@ -6,6 +6,9 @@ name=BR-374(front)
 engine_type=electric
 speed=320
 power=2000
+# Fuel: 7895 Wh per km at 320 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=7895
+calibration_speed=320
 tractive_effort=71
 gear=80
 copyright=James
@@ -24,9 +27,15 @@ air_resistance=105
 
 weight=60
 axles=4
-cost=1057500
-runningcost=400
-fixed_cost=6881
+cost=48622420
+upgrade_cost=17017746
+runningcost=37
+fixed_cost=25977
+initial_overhaul_cost=1449771
+max_overhaul_cost=2071101
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=35
 max_loading_time=165
@@ -42,6 +51,9 @@ Constraint[Prev][0]=BR-374(rear)
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-374(panto)
+
+driver[0]=1
+multiple_working_type=55
 
 EmptyImage[E]=./railcars/br-374-front.1.4
 EmptyImage[SE]=./railcars/br-374-front.1.5
@@ -75,9 +87,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=37
+fixed_cost=25977
+initial_overhaul_cost=1449771
+max_overhaul_cost=2071101
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=35
 max_loading_time=165
@@ -97,6 +115,7 @@ Constraint[Next][0]=BR-374(power)
 Constraint[Next][1]=BR-374(panto)
 Constraint[Next][2]=BR-374(rear)
 
+
 EmptyImage[E]=./railcars/br-374-panto.1.4
 EmptyImage[SE]=./railcars/br-374-panto.1.5
 EmptyImage[S]=./railcars/br-374-panto.1.6
@@ -113,6 +132,9 @@ name=BR-374(power)
 engine_type=electric
 speed=320
 power=2000
+# Fuel: 7895 Wh per km at 320 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=7895
+calibration_speed=320
 tractive_effort=71
 gear=80
 copyright=James
@@ -130,9 +152,15 @@ rolling_resistance=13
 
 weight=60
 axles=4
-cost=1899100
-runningcost=400
-fixed_cost=7583
+cost=48622420
+upgrade_cost=17017746
+runningcost=37
+fixed_cost=25977
+initial_overhaul_cost=1449771
+max_overhaul_cost=2071101
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=35
 max_loading_time=165
@@ -152,6 +180,7 @@ Constraint[Next][0]=BR-374(power)
 Constraint[Next][1]=BR-374(panto)
 Constraint[Next][2]=BR-374(buffet)
 
+
 EmptyImage[E]=./railcars/br-374-power.1.4
 EmptyImage[SE]=./railcars/br-374-power.1.5
 EmptyImage[S]=./railcars/br-374-power.1.6
@@ -168,6 +197,9 @@ name=BR-374(buffet)
 engine_type=electric
 speed=320
 power=2000
+# Fuel: 7895 Wh per km at 320 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=7895
+calibration_speed=320
 tractive_effort=71
 gear=80
 copyright=James
@@ -185,9 +217,15 @@ rolling_resistance=13
 
 weight=60
 axles=4
-cost=1899100
-runningcost=400
-fixed_cost=19583
+cost=48622420
+upgrade_cost=17017746
+runningcost=37
+fixed_cost=25977
+initial_overhaul_cost=1449771
+max_overhaul_cost=2071101
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 catering_level=4
 
@@ -210,6 +248,7 @@ Constraint[Next][1]=BR-374(panto)
 Constraint[Next][2]=BR-374(buffet)
 
 # TODO: Create proper graphics for this buffet car
+
 EmptyImage[E]=./railcars/br-374-power.1.4
 EmptyImage[SE]=./railcars/br-374-power.1.5
 EmptyImage[S]=./railcars/br-374-power.1.6
@@ -226,6 +265,9 @@ name=BR-374(first)
 engine_type=electric
 speed=320
 power=2000
+# Fuel: 7895 Wh per km at 320 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=7895
+calibration_speed=320
 tractive_effort=71
 gear=80
 copyright=James
@@ -243,9 +285,15 @@ rolling_resistance=13
 
 weight=60
 axles=4
-cost=1899100
-runningcost=400
-fixed_cost=7583
+cost=48622420
+upgrade_cost=17017746
+runningcost=37
+fixed_cost=25977
+initial_overhaul_cost=1449771
+max_overhaul_cost=2071101
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 catering_level=4
 
@@ -267,6 +315,7 @@ Constraint[Next][0]=BR-374(power)
 Constraint[Next][1]=BR-374(panto)
 Constraint[Next][2]=BR-374(buffet)
 
+
 EmptyImage[E]=./railcars/br-374-power.1.4
 EmptyImage[SE]=./railcars/br-374-power.1.5
 EmptyImage[S]=./railcars/br-374-power.1.6
@@ -283,6 +332,9 @@ name=BR-374(rear)
 engine_type=electric
 speed=320
 power=2000
+# Fuel: 7895 Wh per km at 320 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=7895
+calibration_speed=320
 tractive_effort=71
 gear=80
 copyright=James
@@ -301,9 +353,15 @@ air_resistance=105
 
 weight=60
 axles=4
-cost=1057500
-runningcost=400
-fixed_cost=6881
+cost=48622420
+upgrade_cost=17017746
+runningcost=37
+fixed_cost=25977
+initial_overhaul_cost=1449771
+max_overhaul_cost=2071101
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=35
 max_loading_time=165
@@ -321,6 +379,9 @@ Constraint[Prev][2]=BR-374(buffet)
 
 Constraint[Next][0]=BR-374(front)
 Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=55
 
 EmptyImage[E]=./railcars/br-374-rear.1.4
 EmptyImage[SE]=./railcars/br-374-rear.1.5

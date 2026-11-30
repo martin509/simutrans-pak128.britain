@@ -7,14 +7,23 @@ smoke=Diesel
 sound=hovercraft.wav
 speed=90
 power=900
+# Fuel: 3446 mL per km at 90 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3446
+calibration_speed=90
 gear=100
 freight=Bucher
 payload=30
 weight=54
 length=10
-cost=175000000
-runningcost=57
-fixed_cost=47292
+cost=417854
+upgrade_cost=208927
+runningcost=0
+fixed_cost=223
+initial_overhaul_cost=8276
+max_overhaul_cost=20994
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=2005
 intro_month=11
 
@@ -28,6 +37,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=2
+staff[9]=2
 
 EmptyImage[E]=./images/BHT-150-cargo-empty.1.0
 EmptyImage[SE]=./images/BHT-150-cargo-empty.1.1
@@ -56,14 +68,23 @@ smoke=Diesel
 sound=hovercraft.wav
 speed=90
 power=900
+# Fuel: 3446 mL per km at 90 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3446
+calibration_speed=90
 gear=100
 freight=meat
 payload=30
 weight=54
 length=10
-cost=175000000
-runningcost=60
-fixed_cost=112917
+cost=211955
+upgrade_cost=105977
+runningcost=0
+fixed_cost=115
+initial_overhaul_cost=4239
+max_overhaul_cost=10497
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=2005
 intro_month=11
 
@@ -77,6 +98,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=2
+staff[9]=2
 
 EmptyImage[E]=./images/BHT-150-cargo-empty.1.0
 EmptyImage[SE]=./images/BHT-150-cargo-empty.1.1

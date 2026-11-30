@@ -8,6 +8,10 @@ power=221
 # Calculated from data from http://orion.math.iastate.edu/jdhsmith/term/slgbmr.htm
 # (Note: that site has the class incorrectly named as the 1740 class)
 # Loss factor set at 0.8
+# Fuel: 8420 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for MR 1738 Class.
+fuel_per_km=8420
+calibration_speed=140
 tractive_effort=58
 copyright=Kieron/JamesPetts
 intro_year=1885
@@ -24,9 +28,15 @@ length=5
 # http://orion.math.iastate.edu/jdhsmith/term/slgbmr.htm
 weight=43
 axle_load=14
-cost=5935000
-runningcost=148
-fixed_cost=28946
+cost=5484582
+upgrade_cost=1919503
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493552
+max_overhaul_cost=1481261
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 # These were rebuilt, strictly, rather than
@@ -37,6 +47,9 @@ sound=lwalker-br-4mt-tank.wav
 upgrade[0]=MR-483
 
 Constraint[Next][0]=MR-Kirtley156Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/mr-1738-class_E.0.0
 EmptyImage[SE]=./locomotives/mr-1738-class_SE.0.0

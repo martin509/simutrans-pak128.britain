@@ -22,11 +22,20 @@ weight=1.2
 engine_type=petrol
 # 20bhp, 15kw (per Wikipedia)
 power=15
+# Fuel: 95 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=95
+calibration_speed=70
 way_wear_factor=1
-length=1
-cost=40000
-runningcost=10
-fixed_cost=10000
+length=3
+cost=335090
+upgrade_cost=167545
+runningcost=9
+fixed_cost=552
+initial_overhaul_cost=27857
+max_overhaul_cost=27857
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 axle_load=1
 min_loading_time=7
 max_loading_time=15
@@ -35,6 +44,8 @@ years_before_maintenance_max_reached=15
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=../citycars/images/austin-twelve-black_E.0.0,-33,14
 EmptyImage[SE]=../citycars/images/austin-twelve-black_SE.0.0,-13,0
@@ -75,11 +86,20 @@ weight=1.2
 engine_type=petrol
 # 40bhp (per Wikipedia) = 30kw
 power=30
+# Fuel: 100 mL per km at 87 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=100
+calibration_speed=87
 way_wear_factor=1
-length=1
-cost=40000
-runningcost=10
-fixed_cost=8000
+length=3
+cost=335090
+upgrade_cost=167545
+runningcost=9
+fixed_cost=537
+initial_overhaul_cost=50264
+max_overhaul_cost=100527
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 axle_load=1
 min_loading_time=7
 max_loading_time=15
@@ -88,6 +108,8 @@ years_before_maintenance_max_reached=20
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=../citycars/images/austin-twelve-black_E.0.0,-33,14
 EmptyImage[SE]=../citycars/images/austin-twelve-black_SE.0.0,-13,0

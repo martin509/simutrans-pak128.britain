@@ -14,15 +14,24 @@ speed=32
 # means that it will have been based on inaccurate assumptions.
 # It requires multiplying by approx. 1.3: see: http://www.austin7.org/Other%20Articles/RAC%20HP%20Rating/
 power=40
+# Fuel: 500 mL per km at 32 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=500
+calibration_speed=32
 tractive_effort=5
 gear=50
 # Guessed
 weight=4.7
 axles=2
 length=4
-cost=266000
-runningcost=42
-fixed_cost=8053
+cost=1639117
+upgrade_cost=819558
+runningcost=37
+fixed_cost=2734
+initial_overhaul_cost=110216
+max_overhaul_cost=110216
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1926
 intro_month=2
 retire_year=1929
@@ -36,6 +45,9 @@ max_loading_time=75
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Sheffield-dark

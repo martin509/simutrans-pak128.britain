@@ -4,6 +4,9 @@ engine_type=electric
 speed=100
 gear=80
 power=500
+# Fuel: 3409 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3409
+calibration_speed=100
 tractive_effort=75
 length=9
 copyright=James
@@ -19,9 +22,15 @@ rolling_resistance=13
 
 weight=27
 axles=4
-cost=1950000
-runningcost=75
-fixed_cost=7625
+cost=14176745
+upgrade_cost=4961760
+runningcost=45
+fixed_cost=23861
+initial_overhaul_cost=1331480
+max_overhaul_cost=1902143
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=panos-g-2009-stock.wav
 
 can_lead_from_rear=1
@@ -42,6 +51,9 @@ Constraint[Prev][1]=none
 
 Constraint[Next][0]=2009TubeStockMiddle1
 
+driver[0]=1
+multiple_working_type=20
+
 EmptyImage[E]=./images/lu-2009.0.0
 EmptyImage[SE]=./images/lu-2009.0.1
 EmptyImage[S]=./images/lu-2009.0.2
@@ -57,6 +69,9 @@ engine_type=electric
 speed=100
 gear=80
 power=500
+# Fuel: 3409 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3409
+calibration_speed=100
 tractive_effort=75
 length=9
 copyright=James
@@ -72,9 +87,15 @@ rolling_resistance=13
 
 weight=27
 axles=4
-cost=1500000
-runningcost=75
-fixed_cost=7250
+cost=14176745
+upgrade_cost=4961760
+runningcost=45
+fixed_cost=23861
+initial_overhaul_cost=1331480
+max_overhaul_cost=1902143
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -92,6 +113,7 @@ comfort[1]=54
 Constraint[Prev][0]=2009TubeStockRearUNDM
 
 Constraint[Next][0]=2009TubeStockMiddle1
+
 
 EmptyImage[E]=./images/lu-2009.1.0
 EmptyImage[SE]=./images/lu-2009.1.1
@@ -121,9 +143,15 @@ rolling_resistance=13
 
 weight=21
 axles=4
-cost=950000
-runningcost=0
-fixed_cost=1979
+cost=5795449
+upgrade_cost=2028306
+runningcost=45
+fixed_cost=23861
+initial_overhaul_cost=1331480
+max_overhaul_cost=1902143
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -146,6 +174,7 @@ Constraint[Next][1]=2009TubeStockRearDM
 Constraint[Next][2]=2009TubeStockRearUNDM
 
 
+
 EmptyImage[E]=./images/lu-2009.1.0
 EmptyImage[SE]=./images/lu-2009.1.1
 EmptyImage[S]=./images/lu-2009.1.2
@@ -162,6 +191,9 @@ speed=100
 length=9
 gear=80
 power=500
+# Fuel: 3409 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3409
+calibration_speed=100
 tractive_effort=75
 copyright=James
 intro_year=2009
@@ -176,9 +208,15 @@ rolling_resistance=13
 
 weight=27
 axles=4
-cost=950000
-runningcost=75
-fixed_cost=792
+cost=14176745
+upgrade_cost=4961760
+runningcost=45
+fixed_cost=23861
+initial_overhaul_cost=1331480
+max_overhaul_cost=1902143
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -199,6 +237,7 @@ Constraint[Next][0]=2009TubeStockRearDM
 Constraint[Next][1]=2009TubeStockRearUNDM
 
 
+
 EmptyImage[E]=./images/lu-2009.1.0
 EmptyImage[SE]=./images/lu-2009.1.1
 EmptyImage[S]=./images/lu-2009.1.2
@@ -214,6 +253,9 @@ engine_type=electric
 speed=100
 gear=80
 power=500
+# Fuel: 3409 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3409
+calibration_speed=100
 tractive_effort=75
 length=9
 copyright=James
@@ -229,9 +271,15 @@ rolling_resistance=13
 
 weight=27
 axles=4
-cost=1500000
-runningcost=75
-fixed_cost=7250
+cost=14176745
+upgrade_cost=4961760
+runningcost=45
+fixed_cost=23861
+initial_overhaul_cost=1331480
+max_overhaul_cost=1902143
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -252,6 +300,7 @@ Constraint[Prev][1]=2009TubeStockMiddle2
 Constraint[Next][0]=2009TubeStockFrontUNDM
 
 
+
 EmptyImage[E]=./images/lu-2009.1.0
 EmptyImage[SE]=./images/lu-2009.1.1
 EmptyImage[S]=./images/lu-2009.1.2
@@ -268,6 +317,9 @@ engine_type=electric
 speed=100
 gear=80
 power=500
+# Fuel: 3409 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3409
+calibration_speed=100
 tractive_effort=75
 length=9
 copyright=James
@@ -283,9 +335,15 @@ rolling_resistance=13
 
 weight=27
 axles=4
-cost=1950000
-runningcost=75
-fixed_cost=7625
+cost=14176745
+upgrade_cost=4961760
+runningcost=45
+fixed_cost=23861
+initial_overhaul_cost=1331480
+max_overhaul_cost=1902143
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=panos-g-2009-stock.wav
 
 can_lead_from_rear=1
@@ -307,6 +365,9 @@ Constraint[Prev][1]=2009TubeStockMiddle2
 Constraint[Next][0]=2009TubeStockFrontDM
 Constraint[Next][1]=none
 
+
+driver[0]=1
+multiple_working_type=20
 
 EmptyImage[E]=./images/lu-2009.2.0
 EmptyImage[SE]=./images/lu-2009.2.1

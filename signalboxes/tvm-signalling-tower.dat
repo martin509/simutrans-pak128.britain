@@ -1,3 +1,8 @@
+# Building staff, added 2026-11-29. staff[N] is the headcount for the whole
+# building, not per tile; wages come from config/staff.tab. Type 4 general
+# labourer; 12 workshop and maintenance; 13 signalling; 14 station and office.
+# Evidence and the per-type table: New/ai/staff-wages/building-staff.md.
+
 Obj=building
 Name=tvm-signalling-tower
 Type=signalbox
@@ -9,10 +14,11 @@ retire_year=2020
 retire_month=12
 
 allow_underground=0
-maintenance=10000
-cost=5000000
+maintenance=153078
+cost=635785532
 population_and_visitor_demand_capacity=0
-employment_capacity=16
+employment_capacity=2
+staff[15]=2
 mail_demand=2
 class_proportion[0]=0
 class_proportion[1]=4

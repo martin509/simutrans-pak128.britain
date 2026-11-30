@@ -8,6 +8,9 @@ smoke=Steam
 sound=ship-horn_b.wav
 speed=30
 power=600
+# Fuel: 17314 g per km at 30 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=17314
+calibration_speed=30
 freight=Passagiere
 payload[0]=0
 payload[1]=800
@@ -15,9 +18,15 @@ payload[2]=0
 payload[3]=183
 weight=450
 length=12
-cost=90000000
-runningcost=66
-fixed_cost=237500
+cost=21778613
+upgrade_cost=16585964
+runningcost=0
+fixed_cost=11797
+initial_overhaul_cost=435617
+max_overhaul_cost=1089044
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1886
 intro_month=1
 retire_year=1899
@@ -39,6 +48,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=PSMadgeWildfireMail
 Constraint[Prev][0]=none
+
+staff[7]=6
+staff[8]=11
+staff[9]=5
 
 EmptyImage[E]=./images/ps-madge-wildfire_E.0.0
 EmptyImage[SE]=./images/ps-madge-wildfire_SE.0.0

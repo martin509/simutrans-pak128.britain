@@ -11,15 +11,25 @@ overcrowded_capacity=0
 engine_type=petrol
 # C type engine: 36hp. See Baldwin p. 35
 power=27
+# Fuel: 295 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=295
+calibration_speed=50
 tractive_effort=9
 gear=50
 speed=50
 weight=2.5
 axle_load=2
+length=3
 way_wear_factor=64
-cost=101225
-runningcost=18
-fixed_cost=8060
+cost=1053718
+upgrade_cost=526859
+runningcost=31
+fixed_cost=2281
+initial_overhaul_cost=92049
+max_overhaul_cost=92049
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1927
 intro_month=8
 retire_year=1930
@@ -35,6 +45,9 @@ constraint[prev][0]=none
 # Rear platform with conductor: 2.0 seconds per passenger
 min_loading_time=3
 max_loading_time=32
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT

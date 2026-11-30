@@ -7,6 +7,9 @@ gear=80
 # Taken as the earlier batch of 2x 30hp motors.
 # The E/1s will represent those with 42hp motors.
 power=45
+# Fuel: 1758 Wh per km at 32 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1758
+calibration_speed=32
 tractive_effort=35
 copyright=James/jamespetts
 intro_year=1906
@@ -22,9 +25,15 @@ is_tall=1
 
 weight=16.5
 axles=4
-cost=411000
-runningcost=27
-fixed_cost=6343
+cost=1413032
+upgrade_cost=310867
+runningcost=6
+fixed_cost=1307
+initial_overhaul_cost=59347
+max_overhaul_cost=127173
+overhauls_before_max_cost=3
+max_distance_between_overhauls=96000
+overhaul_month_tenths=4
 sound=tom-tait-tram.wav
 
 upgrade[0]=lcc-e3-class
@@ -46,6 +55,9 @@ Constraint[Next][0]=none
 # the LCC red livery of post 1926 and the LPTB livery.
 # They were very similar, but must have been at least
 # slightly different. Using the same graphics for now.
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=LCC-plum
 liverytype[1]=LCC-red

@@ -4,6 +4,9 @@ engine_type=diesel
 smoke=Diesel-heavy
 speed=120
 power=895
+# Fuel: 1731 mL per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1731
+calibration_speed=120
 gear=50
 tractive_effort=222
 copyright=Junna/Cake
@@ -17,9 +20,15 @@ payload=0
 length=10
 weight=98
 axle_load=20
-cost=4500000
-runningcost=896
-fixed_cost=14688
+cost=23789398
+upgrade_cost=8326390
+runningcost=33
+fixed_cost=13979
+initial_overhaul_cost=3392083
+max_overhaul_cost=3392083
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 
 increase_maintenance_after_years=12
 rolling_resistance=13
@@ -37,6 +46,9 @@ Constraint[Prev][2]=BR-Class28
 Constraint[Prev][3]=BR-Class29
 Constraint[Prev][4]=BR-Class30
 Constraint[Prev][5]=none
+
+driver[0]=1
+multiple_working_type=2
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Blue
@@ -68,6 +80,9 @@ engine_type=diesel
 smoke=Diesel
 speed=120
 power=1230
+# Fuel: 2379 mL per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2379
+calibration_speed=120
 gear=50
 tractive_effort=275
 copyright=Junna/Cake
@@ -81,10 +96,16 @@ payload=0
 length=10
 weight=98
 axle_load=20
-cost=4500000
-upgrade_price=1125000
-runningcost=616
-fixed_cost=13125
+cost=31559053
+upgrade_cost=3787127
+upgrade_price=3787127
+runningcost=40
+fixed_cost=29944
+initial_overhaul_cost=6724820
+max_overhaul_cost=6724820
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=8
 
 # This is a guess, as I can find no recordings of this locomotive anywhere.
 sound=laurie-class-31.wav
@@ -102,6 +123,9 @@ Constraint[Prev][2]=BR-Class28
 Constraint[Prev][3]=BR-Class29
 Constraint[Prev][4]=BR-Class30
 Constraint[Prev][5]=none
+
+driver[0]=1
+multiple_working_type=2
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Blue

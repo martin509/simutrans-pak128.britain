@@ -5,6 +5,9 @@ waytype=air
 engine_type=petrol
 speed=333
 power=1611
+# Fuel: 1006 mL per km at 333 km/h (M: DC-3A, 2x1,200 hp Twin Wasp, higher cruise). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1006
+calibration_speed=333
 tractive_effort=9
 freight=Passagiere
 payload[0]=0
@@ -14,9 +17,15 @@ payload[3]=0
 payload[4]=21
 weight=8.7
 #length=8
-cost=2750000
-runningcost=81
-fixed_cost=51910
+cost=30317604
+upgrade_cost=15158802
+runningcost=0
+fixed_cost=225589
+initial_overhaul_cost=757991
+max_overhaul_cost=1515981
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1939
 intro_month=4
 retire_year=1950
@@ -44,6 +53,9 @@ sound=ylearkisto-dc-3.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=1
 
 liverytype[0]=Private-operator
 liverytype[1]=BOAC-unpainted
@@ -125,6 +137,9 @@ waytype=air
 engine_type=petrol
 speed=333
 power=1611
+# Fuel: 1006 mL per km at 333 km/h (M: DC-3A, 2x1,200 hp Twin Wasp, higher cruise). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1006
+calibration_speed=333
 tractive_effort=9
 #gear=1
 freight=Post
@@ -133,9 +148,15 @@ payload[0]=0
 payload[1]=3300
 weight=7.1
 #length=8
-cost=2750000
-runningcost=81
-fixed_cost=11910
+cost=44863756
+upgrade_cost=22431878
+runningcost=0
+fixed_cost=333816
+initial_overhaul_cost=1121543
+max_overhaul_cost=2243087
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1939
 intro_month=4
 retire_year=1950
@@ -155,6 +176,8 @@ range=2400
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/Douglas_DC3_mail.1.2
 EmptyImage[SE]=./images/Douglas_DC3_mail.1.3

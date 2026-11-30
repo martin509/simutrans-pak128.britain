@@ -6,6 +6,9 @@ smoke=Diesel-light
 speed=160
 gear=50
 power=315
+# Fuel: 401 mL per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=401
+calibration_speed=160
 tractive_effort=55
 copyright=Kieron
 intro_year=1998
@@ -25,9 +28,15 @@ rolling_resistance=13
 
 weight=46
 axles=4
-cost=1930000
-runningcost=95
-fixed_cost=7005
+cost=9402717
+upgrade_cost=3290951
+runningcost=39
+fixed_cost=20418
+initial_overhaul_cost=1139509
+max_overhaul_cost=1627813
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-172.wav
 
 can_lead_from_rear=1
@@ -57,6 +66,9 @@ Constraint[Prev][12]=none
 
 Constraint[Next][0]=BR-170Rear
 Constraint[Next][1]=BR-170Middle
+
+driver[0]=1
+multiple_working_type=18
 
 liverytype[0]=Scotrail-NE
 liverytype[1]=First-Scotrail
@@ -258,6 +270,9 @@ smoke=Diesel-light
 speed=160
 gear=50
 power=315
+# Fuel: 401 mL per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=401
+calibration_speed=160
 tractive_effort=55
 copyright=Kieron
 intro_year=1998
@@ -277,9 +292,15 @@ rolling_resistance=13
 
 weight=42
 axles=4
-cost=1931500
-runningcost=95
-fixed_cost=1006
+cost=9402717
+upgrade_cost=3290951
+runningcost=39
+fixed_cost=20418
+initial_overhaul_cost=1139509
+max_overhaul_cost=1627813
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -295,6 +316,7 @@ comfort[3]=135
 Constraint[Prev][0]=BR-170Front
 
 Constraint[Next][0]=BR-170Rear
+
 
 liverytype[0]=Scotrail-NE
 liverytype[1]=First-Scotrail
@@ -496,6 +518,9 @@ smoke=Diesel-light
 speed=160
 gear=50
 power=315
+# Fuel: 401 mL per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=401
+calibration_speed=160
 tractive_effort=55
 copyright=Kieron
 intro_year=1998
@@ -515,9 +540,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1930000
-runningcost=95
-fixed_cost=7005
+cost=9402717
+upgrade_cost=3290951
+runningcost=39
+fixed_cost=20418
+initial_overhaul_cost=1139509
+max_overhaul_cost=1627813
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-172.wav
 
 can_lead_from_rear=1
@@ -548,6 +579,10 @@ Constraint[Next][10]=br-144-1-front
 Constraint[Next][11]=BR-170Front
 Constraint[Next][12]=br-159-front
 Constraint[Next][13]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=18
 
 liverytype[0]=Scotrail-NE
 liverytype[1]=First-Scotrail

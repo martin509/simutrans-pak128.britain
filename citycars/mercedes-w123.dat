@@ -10,7 +10,7 @@
 #
 # Weight: 150 in total (black 50, silver 40, blue 30, grey 30).
 #
-# Speed 190 km/h; comfort 110/345 (line). Classes 2,3.
+# Speed 190 km/h; comfort 110/495 (line). Classes 2,3.
 # Dates: 1976-1986 with a road tail to about 1998.
 #
 # Metres master: citycars/4.5/mercedes-w123.blend. References:
@@ -26,9 +26,10 @@ intro_month=1
 retire_year=1998
 retire_month=6
 speed=190
+length=3
 class=2,3
 maximum_comfortable_journey_minutes=110
-maximum_tolerable_journey_minutes=345
+maximum_tolerable_journey_minutes=495
 
 Image[E]=./images/mercedes-w123-black_E.0.0,-33,14
 Image[SE]=./images/mercedes-w123-black_SE.0.0,-13,0
@@ -49,9 +50,10 @@ intro_month=1
 retire_year=1997
 retire_month=6
 speed=190
+length=3
 class=2,3
 maximum_comfortable_journey_minutes=110
-maximum_tolerable_journey_minutes=345
+maximum_tolerable_journey_minutes=495
 
 Image[E]=./images/mercedes-w123-silver_E.0.0,-33,14
 Image[SE]=./images/mercedes-w123-silver_SE.0.0,-13,0
@@ -72,9 +74,10 @@ intro_month=3
 retire_year=1996
 retire_month=6
 speed=190
+length=3
 class=2,3
 maximum_comfortable_journey_minutes=110
-maximum_tolerable_journey_minutes=345
+maximum_tolerable_journey_minutes=495
 
 Image[E]=./images/mercedes-w123-blue_E.0.0,-33,14
 Image[SE]=./images/mercedes-w123-blue_SE.0.0,-13,0
@@ -95,9 +98,10 @@ intro_month=3
 retire_year=1995
 retire_month=6
 speed=190
+length=3
 class=2,3
 maximum_comfortable_journey_minutes=110
-maximum_tolerable_journey_minutes=345
+maximum_tolerable_journey_minutes=495
 
 Image[E]=./images/mercedes-w123-grey_E.0.0,-33,14
 Image[SE]=./images/mercedes-w123-grey_SE.0.0,-13,0

@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=907
 power=160200
+# Fuel: 13079 mL per km at 907 km/h (M: JT9D/CF6 freighter). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=13079
+calibration_speed=907
 tractive_effort=890
 freight=Post
 #payload=41.5t
@@ -12,9 +15,15 @@ payload[0]=0
 payload[1]=41500
 weight=235
 #length=8
-cost=90000000
-runningcost=962
-fixed_cost=82500
+cost=3108507108
+upgrade_cost=1656723129
+runningcost=0
+fixed_cost=24654111
+initial_overhaul_cost=82836156
+max_overhaul_cost=165672313
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1972
 intro_month=3
 retire_year=1991
@@ -33,6 +42,8 @@ range=12690
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
 
 EmptyImage[E]=../images/747_200F_SeaboardWorld.0.2,-62,-92
 EmptyImage[SE]=../images/747_200F_SeaboardWorld.0.1,-62,-92
@@ -50,15 +61,24 @@ waytype=air
 engine_type=turbine
 speed=907
 power=160200
+# Fuel: 13079 mL per km at 907 km/h (M: JT9D/CF6 freighter). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=13079
+calibration_speed=907
 tractive_effort=890
 freight=Bucher
 #payload=41.5t
 payload=715
 weight=235
 #length=8
-cost=90000000
-runningcost=962
-fixed_cost=82500
+cost=3108507108
+upgrade_cost=2655127917
+runningcost=0
+fixed_cost=39511630
+initial_overhaul_cost=132756345
+max_overhaul_cost=265512893
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1972
 intro_month=3
 retire_year=1991
@@ -77,6 +97,8 @@ range=12690
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
 
 EmptyImage[E]=../images/747_200F_SeaboardWorld.0.2,-62,-92
 EmptyImage[SE]=../images/747_200F_SeaboardWorld.0.1,-62,-92
@@ -94,15 +116,24 @@ waytype=air
 engine_type=turbine
 speed=907
 power=160200
+# Fuel: 13079 mL per km at 907 km/h (M: JT9D/CF6 freighter). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=13079
+calibration_speed=907
 tractive_effort=890
 freight=fish
 #payload=41.5t
 payload=715
 weight=235
 #length=8
-cost=90000000
-runningcost=962
-fixed_cost=82500
+cost=3108507108
+upgrade_cost=2655127917
+runningcost=0
+fixed_cost=39511630
+initial_overhaul_cost=132756345
+max_overhaul_cost=265512893
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1972
 intro_month=3
 retire_year=1991
@@ -121,6 +152,8 @@ range=12690
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
 
 EmptyImage[E]=../images/747_200F_SeaboardWorld.0.2,-62,-92
 EmptyImage[SE]=../images/747_200F_SeaboardWorld.0.1,-62,-92

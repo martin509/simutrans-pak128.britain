@@ -19,10 +19,16 @@ rolling_resistance=19
 
 weight=3
 axles=2
-cost=90000
-upgrade_price=15000
-runningcost=0
-fixed_cost=188
+cost=666144
+upgrade_cost=216396
+upgrade_price=216396
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=25
@@ -68,10 +74,16 @@ rolling_resistance=19
 
 weight=3
 axles=2
-cost=90000
-upgrade_price=15000
-runningcost=0
-fixed_cost=4988
+cost=666144
+upgrade_cost=216396
+upgrade_price=216396
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=25
@@ -83,6 +95,8 @@ bidirectional=1
 
 upgrade[0]=LBSCR-4wheel-parliamentary-third-brake
 upgrade[1]=milk-van
+
+staff[2]=1
 
 EmptyImage[E]=./carriages/lbscr-4wheel-open-sided_E.0.0
 EmptyImage[SE]=./carriages/lbscr-4wheel-open-sided_SE.0.0

@@ -10,15 +10,24 @@ payload=16
 overcrowded_capacity=2
 speed=20
 power=21
+# Fuel: 570 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=570
+calibration_speed=20
 tractive_effort=2
 gear=50
 weight=2.8
 axles=2
 way_wear_factor=5
 length=4
-cost=82500
-runningcost=25
-fixed_cost=8043
+cost=1075923
+upgrade_cost=537961
+runningcost=33
+fixed_cost=2387
+initial_overhaul_cost=96288
+max_overhaul_cost=96288
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1904
 intro_month=12
 # Guessed retirement date
@@ -33,6 +42,9 @@ max_loading_time=36
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=E-Surrey-Blue
 liverytype[1]=E-Surrey-Red

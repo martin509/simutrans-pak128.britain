@@ -12,15 +12,24 @@ payload=52
 overcrowded_capacity=3
 speed=20
 power=26
+# Fuel: 480 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=480
+calibration_speed=20
 tractive_effort=5
 gear=50
 weight=8
 axles=2
 way_wear_factor=2300
-length=5
-cost=242000
-runningcost=26
-fixed_cost=8126
+length=4
+cost=2367837
+upgrade_cost=1183919
+runningcost=44
+fixed_cost=3206
+initial_overhaul_cost=129191
+max_overhaul_cost=129191
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1923
 intro_month=5
 retire_year=1927
@@ -38,6 +47,9 @@ Constraint[Next][0]=none
 
 upgrade[0]=aec-ns-type-double-covered
 upgrade[1]=aec-ns-type-double-pneumatic
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 
@@ -72,16 +84,25 @@ payload=52
 overcrowded_capacity=3
 speed=20
 power=26
+# Fuel: 480 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=480
+calibration_speed=20
 tractive_effort=5
 gear=50
 weight=8.1
 axles=2
 way_wear_factor=2350
 length=5
-cost=255800
-upgrade_price=13500
-runningcost=26
-fixed_cost=8133
+cost=2367837
+upgrade_cost=1183919
+upgrade_price=1183919
+runningcost=44
+fixed_cost=3206
+initial_overhaul_cost=129191
+max_overhaul_cost=129191
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1925
 intro_month=10
 retire_year=1929
@@ -98,6 +119,9 @@ upgrade[0]=aec-ns-type-double-pneumatic
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT
@@ -144,15 +168,24 @@ payload=52
 overcrowded_capacity=3
 speed=32
 power=26
+# Fuel: 440 mL per km at 32 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=440
+calibration_speed=32
 tractive_effort=5
 gear=50
 weight=8.1
 axles=2
 length=5
-cost=255800
-upgrade_price=15250
-runningcost=26
-fixed_cost=8133
+cost=2367837
+upgrade_cost=1183919
+upgrade_price=1183919
+runningcost=41
+fixed_cost=2991
+initial_overhaul_cost=120511
+max_overhaul_cost=120511
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1928
 intro_month=7
 retire_year=1931
@@ -167,6 +200,9 @@ max_loading_time=114
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT

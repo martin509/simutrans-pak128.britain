@@ -11,15 +11,24 @@ overcrowded_capacity=10
 speed=70
 # https://www.barringtondieselclub.co.za/volvo/volvo-td70.html
 power=153
+# Fuel: 340 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=340
+calibration_speed=70
 tractive_effort=31
 gear=50
 # Guessed
 weight=14.1
 length=6
 # £25,000 in 1972
-cost=3551000
-runningcost=52
-fixed_cost=10018
+cost=3780869
+upgrade_cost=1890435
+runningcost=15
+fixed_cost=1130
+initial_overhaul_cost=220231
+max_overhaul_cost=352652
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1974
 intro_month=3
 retire_year=1982
@@ -34,6 +43,8 @@ sound=ff3170-volvo-alisa-b55.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=London-Buses
 liverytype[1]=LT-revised
@@ -141,14 +152,23 @@ overcrowded_capacity=6
 speed=70
 # https://www.barringtondieselclub.co.za/volvo/volvo-td70.html
 power=153
+# Fuel: 340 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=340
+calibration_speed=70
 tractive_effort=31
 gear=50
 # Guessed
 weight=14.1
 length=6
-cost=3451000
-runningcost=52
-fixed_cost=9959
+cost=3845465
+upgrade_cost=1922732
+runningcost=16
+fixed_cost=1141
+initial_overhaul_cost=222452
+max_overhaul_cost=355882
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1974
 intro_month=3
 retire_year=1982
@@ -163,6 +183,8 @@ sound=ff3170-volvo-alisa-b55.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=London-Buses
 liverytype[1]=LT-revised

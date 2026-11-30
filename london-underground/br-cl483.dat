@@ -4,6 +4,9 @@ engine_type=electric
 speed=72
 gear=80
 power=250
+# Fuel: 2451 Wh per km at 72 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2451
+calibration_speed=72
 tractive_effort=65
 length=8
 copyright=James
@@ -17,10 +20,16 @@ overcrowded_capacity=138
 
 weight=26
 axles=4
-upgrade_price=100000
-runningcost=25
-fixed_cost=6667
-cost=800000
+upgrade_price=2488349
+runningcost=34
+fixed_cost=17966
+initial_overhaul_cost=1002647
+max_overhaul_cost=1432410
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
+cost=7656613
+upgrade_cost=2488349
 sound=lul-1938-stock-ff3170.wav
 
 available_only_as_upgrade=1
@@ -45,6 +54,9 @@ Constraint[Prev][1]=none
 Constraint[Next][0]=BR-Class483NDM
 Constraint[Next][1]=BR-Class483Trailer
 Constraint[Next][2]=BR-Class483Rear
+
+driver[0]=1
+multiple_working_type=20
 
 liverytype[0]=NSE-Standard
 liverytype[1]=Island-Heritage
@@ -75,6 +87,9 @@ engine_type=electric
 speed=72
 gear=80
 power=250
+# Fuel: 2451 Wh per km at 72 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2451
+calibration_speed=72
 tractive_effort=65
 length=8
 copyright=James
@@ -88,10 +103,16 @@ overcrowded_capacity=130
 
 weight=25
 axles=4
-upgrade_price=80000
-runningcost=25
-fixed_cost=6667
-cost=800000
+upgrade_price=2488349
+runningcost=34
+fixed_cost=17966
+initial_overhaul_cost=1002647
+max_overhaul_cost=1432410
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
+cost=7656613
+upgrade_cost=2488349
 
 available_only_as_upgrade=1
 
@@ -112,6 +133,7 @@ Constraint[Prev][0]=BR-Class483Front
 
 Constraint[Next][0]=BR-Class483Trailer
 Constraint[Next][1]=BR-Class483Rear
+
 
 liverytype[0]=NSE-Standard
 liverytype[1]=Island-Heritage
@@ -152,10 +174,16 @@ overcrowded_capacity=150
 
 weight=18
 axles=4
-upgrade_price=40000
-runningcost=0
-fixed_cost=1667
-cost=800000
+upgrade_price=1883571
+runningcost=34
+fixed_cost=17966
+initial_overhaul_cost=1002647
+max_overhaul_cost=1432410
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
+cost=5795449
+upgrade_cost=1883571
 
 available_only_as_upgrade=1
 
@@ -176,6 +204,7 @@ Constraint[Prev][0]=BR-Class483NDM
 Constraint[Prev][1]=BR-Class483Front
 
 Constraint[Next][0]=BR-Class483Rear
+
 
 liverytype[0]=NSE-Standard
 liverytype[1]=Island-Heritage
@@ -204,6 +233,9 @@ engine_type=electric
 speed=72
 gear=80
 power=250
+# Fuel: 2451 Wh per km at 72 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2451
+calibration_speed=72
 tractive_effort=65
 length=8
 copyright=James
@@ -217,10 +249,16 @@ overcrowded_capacity=138
 
 weight=26
 axles=4
-upgrade_price=1000000
-runningcost=25
-fixed_cost=6667
-cost=800000
+upgrade_price=2488349
+runningcost=34
+fixed_cost=17966
+initial_overhaul_cost=1002647
+max_overhaul_cost=1432410
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
+cost=7656613
+upgrade_cost=2488349
 sound=lul-1938-stock-ff3170.wav
 
 available_only_as_upgrade=1
@@ -244,6 +282,10 @@ Constraint[Prev][2]=BR-Class483Front
 
 Constraint[Next][0]=BR-Class483Front
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=20
 
 liverytype[0]=NSE-Standard
 liverytype[1]=Island-Heritage

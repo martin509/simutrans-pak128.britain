@@ -7,6 +7,10 @@ speed=146
 # reprinted by Charles Fryer, "British Locomotive Practice and Performance", p. 96. 
 power=290
 # Tractive effort from Wikipedia: http://en.wikipedia.org/wiki/LNWR_Whale_Precursor_Class
+# Fuel: 10400 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR Precursor.
+fuel_per_km=10400
+calibration_speed=146
 tractive_effort=81
 copyright=James/jamespetts
 intro_year=1904
@@ -21,15 +25,24 @@ length=6
 # Weight from Wikipedia: http://en.wikipedia.org/wiki/LNWR_Whale_Precursor_Class
 weight=60.1
 axle_load=17
-cost=7500000
-runningcost=125
-fixed_cost=30250
+cost=7587980
+upgrade_cost=2655692
+runningcost=16
+fixed_cost=5079
+initial_overhaul_cost=507884
+max_overhaul_cost=1523450
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 years_before_maintenance_max_reached=21
 
 Constraint[Next][0]=LNWR-PrinceOfWales-Tender
 
 # Graphics also used by "Renown" class
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard

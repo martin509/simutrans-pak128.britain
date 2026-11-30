@@ -7,6 +7,9 @@ engine_type=petrol
 speed=73
 # 3x108kW=324kW max, SHP=0,9*kW
 power=292
+# Fuel: 959 mL per km at 73 km/h (M: LZ 10). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=959
+calibration_speed=73
 tractive_effort=11
 #gear=1
 freight=Passagiere
@@ -24,9 +27,15 @@ payload[4]=20
 weight=5
 # For landing pads
 axle_load=1
-cost=15000000
-runningcost=24
-fixed_cost=60417
+cost=21334760
+upgrade_cost=10667380
+runningcost=0
+fixed_cost=158752
+initial_overhaul_cost=533319
+max_overhaul_cost=1066839
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1911
 intro_month=7
 retire_year=1928
@@ -52,6 +61,9 @@ range=1700
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
+staff[11]=1
 
 EmptyImage[E]=../images/Zeppelin_LZ10_Grigio.0.2,-62,-92
 EmptyImage[SE]=../images/Zeppelin_LZ10_Grigio.0.1,-62,-92

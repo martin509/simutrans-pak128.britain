@@ -7,6 +7,11 @@ smoke=Steam
 sound=ship-horn_a.wav
 speed=36
 power=11900
+# Fuel: 184600 g of coal-equivalent per km at 36 km/h. The ship burned oil, 150799 mL/km;
+# converted at 42.7 MJ/kg oil and 29.3 MJ/kg coal because turbine steamers are coded steam.
+# Basis and sources: New/ai/fuel/water.md
+fuel_per_km=184600
+calibration_speed=36
 weight=6500
 length=10
 freight=Passagiere
@@ -14,9 +19,15 @@ payload[0]=0
 payload[1]=550
 payload[2]=0
 payload[3]=150
-cost=84500000
-runningcost=362
-fixed_cost=235208
+cost=251421051
+upgrade_cost=53412598
+runningcost=0
+fixed_cost=136187
+initial_overhaul_cost=5028374
+max_overhaul_cost=12571137
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1951
 intro_month=12
 retire_year=1972
@@ -39,6 +50,10 @@ Constraint[Next][0]=BTCLordWardenAddMail
 Constraint[Next][1]=BTCLordWardenAddPiece
 Constraint[Next][2]=BTCLordWardenAddCool
 Constraint[Prev][0]=none
+
+staff[7]=9
+staff[8]=17
+staff[9]=28
 
 liverytype[0]=BTC
 liverytype[1]=BR-ferries

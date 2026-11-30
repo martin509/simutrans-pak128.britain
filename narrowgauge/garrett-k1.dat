@@ -8,6 +8,10 @@ speed=60
 # Extrapolated
 power=113
 # http://en.wikipedia.org/wiki/TGR_K_class
+# Fuel: 12330 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for TGR K Class (2ft gauge).
+fuel_per_km=12330
+calibration_speed=60
 tractive_effort=72
 copyright=James/jamespetts
 intro_year=1909
@@ -24,15 +28,24 @@ rolling_resistance=19
 # http://en.wikipedia.org/wiki/TGR_K_class
 weight=34.0
 axles=4
-cost=6700000
-runningcost=76
-fixed_cost=21583
+cost=3786925
+upgrade_cost=1325424
+runningcost=17
+fixed_cost=5574
+initial_overhaul_cost=303398
+max_overhaul_cost=910598
+overhauls_before_max_cost=4
+max_distance_between_overhauls=150000
+overhaul_month_tenths=10
 sound=the-mart-ban-ngg16.wav
 
 bidirectional=1
 
 has_front_cab=1
 Constraint[Next][0]=Garrett-K1-middle
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[W]=./images/garrett-k1-front_E.0.0
 EmptyImage[NW]=./images/garrett-k1-front_SE.0.0
@@ -67,7 +80,13 @@ rolling_resistance=19
 # Must be zero, as total weight is 34t on two bogies. Should be shown in front vehicle.
 weight=0
 cost=0
+upgrade_cost=0
 runningcost=0
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=0
+overhaul_month_tenths=0
 
 bidirectional=1
 
@@ -107,7 +126,13 @@ rolling_resistance=19
 # Must be zero, as total weight is 34t on two bogies. Should be shown in front vehicle.
 weight=0
 cost=0
+upgrade_cost=0
 runningcost=0
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=0
+overhaul_month_tenths=0
 sound=the-mart-ban-ngg16.wav
 
 bidirectional=1

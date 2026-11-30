@@ -10,19 +10,28 @@ engine_type=diesel
 smoke=Diesel-light
 # Power/weight values guessed
 power=56
+# Fuel: 110 mL per km at 86 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=110
+calibration_speed=86
 tractive_effort=9
 gear=50
 speed=86
 weight=2.3
 axles=2
-cost=165000
-runningcost=40
-fixed_cost=6200
+cost=1243468
+upgrade_cost=621734
+runningcost=10
+fixed_cost=762
+initial_overhaul_cost=148570
+max_overhaul_cost=237793
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1971
 intro_month=2
 retire_year=1988
 retire_month=4
-length=4
+length=3
 comfort=41
 # TODO: Add sound
 
@@ -32,6 +41,8 @@ constraint[prev][0]=none
 # # Single entrance pay driver: 4.0 seconds per passenger
 min_loading_time=4
 max_loading_time=64
+
+driver[5]=1
 
 liverytype[0]=Private
 liverytype[1]=Leaf-Green

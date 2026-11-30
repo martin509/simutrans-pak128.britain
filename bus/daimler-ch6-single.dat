@@ -12,14 +12,23 @@ overcrowded_capacity=3
 speed=50
 power=36
 # Better TE owing to epicyclic gearbox (assuming that drivers can change gear faster)
+# Fuel: 335 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=335
+calibration_speed=50
 tractive_effort=6
 gear=50
 # Guessed
 weight=5.5
-length=6
-cost=405000
-runningcost=38
-fixed_cost=8250
+length=5
+cost=1834923
+upgrade_cost=917461
+runningcost=35
+fixed_cost=2555
+initial_overhaul_cost=235371
+max_overhaul_cost=470943
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1930
 intro_month=12
 retire_year=1933
@@ -34,6 +43,9 @@ max_loading_time=68
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Birmingham-Corporation
 liverytype[1]=Bradford-standard

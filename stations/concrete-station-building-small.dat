@@ -1,3 +1,14 @@
+# Building staff, added 2026-11-29. staff[N] is the headcount for the whole
+# building, not per tile; wages come from config/staff.tab. Type 4 general
+# labourer; 12 workshop and maintenance; 13 signalling; 14 station and office.
+# Evidence and the per-type table: New/ai/staff-wages/building-staff.md.
+
+# Stop waiting comfort values added 2026-11-27.
+# Sources: Board of Trade Requirements 1892/1902; Hansard 1889-90, 1940;
+# Quick, Railway Passenger Stations (RCHS 2023); NR/GN/CIV/100/03 (2023);
+# NR/GN/CIV/200/03 (2022); DfT disruption handling (2021); CAA CAP 1258 (2015).
+# Method and full table: New/ai/comfort/stop-waiting.md.
+
 Obj=building
 Name=ConcreteStationBuildingSmall
 copyright=Kieron/James
@@ -13,7 +24,10 @@ Dims=1,1,4
 Level=1
 # Passenger data guessed
 population_and_visitor_demand_capacity=1
-employment_capacity=7
+employment_capacity=4
+staff[4]=2
+staff[14]=1
+staff[17]=1
 mail_demand=3
 class_proportion[0]=0
 class_proportion[1]=4
@@ -27,9 +41,13 @@ class_proportion_jobs[3]=5
 class_proportion_jobs[4]=0
 pier_sub_1_mask=0x01
 pier_sub_2_mask=0x03
-maintenance=8000
-cost=615000
+maintenance=1494
+cost=1792532
 capacity=60
+# Stop waiting comfort (see New/ai/comfort/stop-waiting.md)
+maximum_comfortable_wait_minutes=30
+maximum_tolerable_wait_minutes=360
+comfort_capacity=30
 
 layover_enable=1
 replenish_enable=0

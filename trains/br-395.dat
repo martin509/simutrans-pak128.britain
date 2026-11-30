@@ -17,9 +17,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=2067000
-runningcost=0
-fixed_cost=4306
+cost=8879895
+upgrade_cost=3107862
+runningcost=34
+fixed_cost=23861
+initial_overhaul_cost=1331480
+max_overhaul_cost=1902143
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-395.wav
 
 can_lead_from_rear=1
@@ -35,6 +41,10 @@ Constraint[Prev][0]=BR-395Rear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-395Middle
+
+
+driver[0]=1
+multiple_working_type=59
 
 EmptyImage[E]=./railcars/br-395-front-se.1.4
 EmptyImage[SE]=./railcars/br-395-front-se.1.5
@@ -52,6 +62,9 @@ name=BR-395Middle
 engine_type=electric
 speed=225
 power=840
+# Fuel: 2947 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2947
+calibration_speed=225
 tractive_effort=38
 gear=80
 copyright=Kieron
@@ -68,9 +81,15 @@ rolling_resistance=13
 
 weight=47
 axles=4
-cost=2067000
-runningcost=126
-fixed_cost=1723
+cost=22485371
+upgrade_cost=7869779
+runningcost=34
+fixed_cost=23861
+initial_overhaul_cost=1331480
+max_overhaul_cost=1902143
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -85,6 +104,7 @@ Constraint[Prev][1]=BR-395Middle
 
 Constraint[Next][0]=BR-395Middle
 Constraint[Next][1]=BR-395Rear
+
 
 EmptyImage[E]=./railcars/br-395-middle-se.1.4
 EmptyImage[SE]=./railcars/br-395-middle-se.1.5
@@ -116,9 +136,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=2067000
-runningcost=0
-fixed_cost=4306
+cost=8879895
+upgrade_cost=3107862
+runningcost=34
+fixed_cost=23861
+initial_overhaul_cost=1331480
+max_overhaul_cost=1902143
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-395.wav
 
 can_lead_from_rear=1
@@ -134,6 +160,10 @@ Constraint[Next][0]=BR-395Front
 Constraint[Next][1]=none
 
 Constraint[Prev][0]=BR-395Middle
+
+
+driver[0]=1
+multiple_working_type=59
 
 EmptyImage[E]=./railcars/br-395-rear-se.1.4
 EmptyImage[SE]=./railcars/br-395-rear-se.1.5

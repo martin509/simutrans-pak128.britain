@@ -5,8 +5,16 @@ name=merryweather-standard-1
 engine_type=steam
 smoke=Steam
 speed=12
-# Extrapolated (based on estimated figures)
-power=2
+power=11
+# Maximum output: the Kitson no. 3's documented 42 hp duty rating, scaled by engine weight.
+# The steam sheet's power column holds the service average, not this maximum; see New/ai/fuel/steam-tram.md.
+# Fuel: 1600 g of coke per km in street service, 4.8 kg/h per sq ft of grate at 12 km/h.
+# Kinnear Clark, Tramways (1894), company coal accounts; see New/ai/fuel/steam-tram.md.
+fuel_per_km=1600
+calibration_speed=12
+# Coal space: rear bunker, about 0.97 cubic metres for a three-unit body, 470 kg/m3 of lump coke.
+# Capacity 275 kg gives a coal range of 172 km at 1600 g/km. See New/ai/fuel/steam-tram.md.
+range=172
 tractive_effort=6
 copyright=jamespetts
 intro_year=1875
@@ -17,9 +25,15 @@ length=2
 
 weight=4.0
 axles=2
-cost=178000
-runningcost=2
-fixed_cost=16148
+cost=1352473
+upgrade_cost=297544
+runningcost=6
+fixed_cost=1307
+initial_overhaul_cost=59347
+max_overhaul_cost=127173
+overhauls_before_max_cost=3
+max_distance_between_overhauls=96000
+overhaul_month_tenths=4
 sound=laurie-barclay-0-4-0.wav
 
 can_lead_from_rear=0
@@ -27,6 +41,8 @@ bidirectional=1
 way_constraint_prohibitive[0]=0
 
 Constraint[Prev][0]=none
+
+
 
 EmptyImage[E]=./images/merryweather-standard-1_E.0.0
 EmptyImage[SE]=./images/merryweather-standard-1_SE.0.0

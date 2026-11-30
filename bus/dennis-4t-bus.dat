@@ -16,6 +16,9 @@ overcrowded_capacity=3
 speed=20
 # http://www.old-bus-photos.co.uk/?tag=dennis-4-ton : 40-50hp
 power=34
+# Fuel: 430 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=430
+calibration_speed=20
 tractive_effort=6
 gear=50
 # https://www.flickr.com/photos/14730981@N08/33764671432/in/photostream/
@@ -23,9 +26,15 @@ weight=4.3
 axles=2
 way_wear_factor=2900
 length=5
-cost=112000
-runningcost=27
-fixed_cost=8063
+cost=2200292
+upgrade_cost=1100146
+runningcost=43
+fixed_cost=3144
+initial_overhaul_cost=126769
+max_overhaul_cost=126769
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 # http://www.old-bus-photos.co.uk/?tag=dennis-4-ton
 intro_year=1923
 # Month guessed
@@ -44,6 +53,9 @@ upgrade[0]=dennis-4t-bus-pneumatic
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT

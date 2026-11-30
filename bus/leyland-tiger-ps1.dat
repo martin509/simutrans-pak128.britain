@@ -14,15 +14,24 @@ overcrowded_capacity=2
 speed=50
 # 100BHP - Phillips p. 75
 power=74
+# Fuel: 270 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=270
+calibration_speed=50
 tractive_effort=12
 gear=50
 # Guessed
 weight=7.2
 axles=2
 length=5
-cost=720000
-runningcost=74
-fixed_cost=6000
+cost=2125603
+upgrade_cost=1062802
+runningcost=21
+fixed_cost=1519
+initial_overhaul_cost=139890
+max_overhaul_cost=279982
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1946
 intro_month=2
 retire_year=1951
@@ -37,6 +46,9 @@ max_loading_time=70
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Sheffield-light

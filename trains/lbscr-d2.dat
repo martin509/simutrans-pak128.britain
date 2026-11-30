@@ -7,6 +7,10 @@ speed=110
 power=208
 # Tractive effort taken from:
 # http://en.wikipedia.org/wiki/LB%26SCR_D2_class
+# Fuel: 9580 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR D2 Class.
+fuel_per_km=9580
+calibration_speed=110
 tractive_effort=56
 copyright=Kieron/JamesPetts
 intro_year=1876
@@ -27,12 +31,21 @@ years_before_maintenance_max_reached=35
 # http://en.wikipedia.org/wiki/LB%26SCR_D2_class
 weight=35
 axle_load=14
-cost=6412500
-runningcost=202
-fixed_cost=29344
+cost=4826513
+upgrade_cost=1689178
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1480857
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=LBSCR-Belgravia-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Stroudley
 liverytype[1]=LBSCR-Marsh

@@ -5,6 +5,11 @@ smoke=Steam
 speed=80
 # Extrapolated
 power=208
+# Fuel: 13600 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNER J94 Class; coal range at full bunker about 168 km.
+fuel_per_km=13600
+calibration_speed=80
+range=168
 tractive_effort=106
 copyright=James
 intro_year=1943
@@ -19,15 +24,24 @@ way_wear_factor=75600
 
 weight=48
 axles=3
-cost=3168000
-runningcost=195
-fixed_cost=26640
+cost=5581475
+upgrade_cost=1953415
+runningcost=30
+fixed_cost=9793
+initial_overhaul_cost=259190
+max_overhaul_cost=777773
+overhauls_before_max_cost=2
+max_distance_between_overhauls=100783
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 can_lead_from_rear=0
 bidirectional=1
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=10
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNER-Standard
 liverytype[1]=WW2-Austerity

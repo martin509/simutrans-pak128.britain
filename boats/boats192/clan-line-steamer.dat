@@ -8,13 +8,22 @@ sound=ship-horn_a.wav
 speed=20
 # https://en.wikipedia.org/wiki/SS_Clan_Alpine_%281942%29#Propulsion
 power=1870
+# Fuel: 47476 g per km at 20 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=47476
+calibration_speed=20
 freight=vegetables
 payload=5000
 weight=320
 length=16
-cost=66000000
-runningcost=116
-fixed_cost=107500
+cost=506430556
+upgrade_cost=30026923
+runningcost=0
+fixed_cost=274317
+initial_overhaul_cost=10128611
+max_overhaul_cost=25321528
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1912
 intro_month=2
 retire_year=1961
@@ -27,6 +36,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=45
+staff[9]=10
 
 EmptyImage[E]=../images/clan-line-steamer.1.0,-31,-46
 EmptyImage[SE]=../images/clan-line-steamer.1.1,-31,-46
@@ -45,13 +58,22 @@ waytype=water
 engine_type=steam
 speed=20
 power=1870
+# Fuel: 47476 g per km at 20 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=47476
+calibration_speed=20
 freight=fish
 payload=5000
 weight=320
 length=16
-cost=66000000
-runningcost=116
-fixed_cost=107500
+cost=506430556
+upgrade_cost=17587198
+runningcost=0
+fixed_cost=274322
+initial_overhaul_cost=10128611
+max_overhaul_cost=25320115
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1912
 intro_month=2
 retire_year=1961
@@ -63,6 +85,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=45
+staff[9]=10
 
 EmptyImage[E]=../images/clan-line-steamer.1.0,-31,-46
 EmptyImage[SE]=../images/clan-line-steamer.1.1,-31,-46
@@ -82,13 +108,22 @@ engine_type=steam
 smoke=Steam
 speed=20
 power=1870
+# Fuel: 47476 g per km at 20 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=47476
+calibration_speed=20
 freight=Oel
 payload=5000
 weight=320
 length=16
-cost=66000000
-runningcost=116
-fixed_cost=107500
+cost=506430556
+upgrade_cost=36804429
+runningcost=0
+fixed_cost=274319
+initial_overhaul_cost=10128611
+max_overhaul_cost=25320922
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1912
 intro_month=2
 retire_year=1961
@@ -100,6 +135,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=45
+staff[9]=10
 
 EmptyImage[E]=../images/clan-line-steamer.1.0,-31,-46
 EmptyImage[SE]=../images/clan-line-steamer.1.1,-31,-46
@@ -119,13 +158,22 @@ engine_type=steam
 smoke=Steam
 speed=20
 power=1870
+# Fuel: 47476 g per km at 20 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=47476
+calibration_speed=20
 freight=livestock
 payload=5000
 weight=320
 length=16
-cost=66000000
-runningcost=116
-fixed_cost=107500
+cost=506430556
+upgrade_cost=5147473
+runningcost=0
+fixed_cost=274317
+initial_overhaul_cost=10128611
+max_overhaul_cost=25321528
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1912
 intro_month=2
 retire_year=1961
@@ -137,6 +185,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=45
+staff[9]=10
 
 EmptyImage[E]=../images/clan-line-steamer.1.0,-31,-46
 EmptyImage[SE]=../images/clan-line-steamer.1.1,-31,-46
@@ -156,13 +208,22 @@ engine_type=steam
 smoke=Steam
 speed=20
 power=1870
+# Fuel: 47476 g per km at 20 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=47476
+calibration_speed=20
 freight=Autos
 payload=5000
 weight=320
 length=16
-cost=66000000
-runningcost=116
-fixed_cost=107500
+cost=506430556
+upgrade_cost=77212088
+runningcost=0
+fixed_cost=274317
+initial_overhaul_cost=10128611
+max_overhaul_cost=25321528
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1912
 intro_month=2
 retire_year=1961
@@ -174,6 +235,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=45
+staff[9]=10
 
 EmptyImage[E]=../images/clan-line-steamer.1.0,-31,-46
 EmptyImage[SE]=../images/clan-line-steamer.1.1,-31,-46
@@ -194,13 +259,22 @@ engine_type=steam
 smoke=Steam
 speed=20
 power=1870
+# Fuel: 47476 g per km at 20 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=47476
+calibration_speed=20
 freight=Kohle
 payload=5000
 weight=320
 length=16
-cost=66000000
-runningcost=116
-fixed_cost=107500
+cost=506430556
+upgrade_cost=42895605
+runningcost=0
+fixed_cost=274317
+initial_overhaul_cost=10128611
+max_overhaul_cost=25321528
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1912
 intro_month=2
 retire_year=1961
@@ -212,6 +286,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=45
+staff[9]=10
 
 EmptyImage[E]=../images/clan-line-steamer-empty.1.0,-31,-46
 EmptyImage[SE]=../images/clan-line-steamer-empty.1.1,-31,-46
@@ -282,13 +360,22 @@ engine_type=steam
 smoke=Steam
 speed=20
 power=1870
+# Fuel: 47476 g per km at 20 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=47476
+calibration_speed=20
 freight=Bretter
 payload=5000
 weight=320
 length=16
-cost=66000000
-runningcost=116
-fixed_cost=107500
+cost=506430556
+upgrade_cost=42895605
+runningcost=0
+fixed_cost=274317
+initial_overhaul_cost=10128611
+max_overhaul_cost=25321528
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1912
 intro_month=2
 retire_year=1961
@@ -300,6 +387,10 @@ max_loading_time=10800
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=45
+staff[9]=10
 
 EmptyImage[E]=../images/clan-line-steamer-empty.1.0,-31,-46
 EmptyImage[SE]=../images/clan-line-steamer-empty.1.1,-31,-46

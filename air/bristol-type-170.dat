@@ -5,6 +5,9 @@ waytype=air
 engine_type=petrol
 speed=254
 power=2659
+# Fuel: 1746 mL per km at 254 km/h (M: Bristol 170 Freighter, 2x Bristol Hercules). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1746
+calibration_speed=254
 tractive_effort=38
 freight=Passagiere
 #payload=5.45t
@@ -14,9 +17,15 @@ payload[2]=0
 payload[3]=44
 weight=14.4
 #length=8
-cost=3800000
-runningcost=106
-fixed_cost=52639
+cost=60332416
+upgrade_cost=30166208
+runningcost=0
+fixed_cost=464454
+initial_overhaul_cost=1508310
+max_overhaul_cost=3016621
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1946
 intro_month=4
 retire_year=1958
@@ -41,6 +50,9 @@ sound=ylearkisto-dc-3.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=1
 
 EmptyImage[E]=./images/Bristol_Type170_Mk32_BUAF.0.2
 EmptyImage[SE]=./images/Bristol_Type170_Mk32_BUAF.0.1

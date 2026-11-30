@@ -9,6 +9,10 @@ smoke=Steam
 speed=110
 # Extrapolated
 power=174
+# Fuel: 9860 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR Sampson.
+fuel_per_km=9860
+calibration_speed=110
 tractive_effort=39
 copyright=James/jamespetts
 intro_year=1863
@@ -24,13 +28,22 @@ rolling_resistance=19
 
 weight=28
 axle_load=12
-cost=17600000
-runningcost=211
-fixed_cost=38667
+cost=3792981
+upgrade_cost=1327442
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493956
+max_overhaul_cost=1480655
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 upgrade[0]=LNWR-Waterloo
 
 Constraint[Next][0]=LNWR-Sampson-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Early
 liverytype[1]=LNWR-Black
@@ -73,8 +86,14 @@ rolling_resistance=19
 
 weight=23
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=210000
+overhaul_month_tenths=15
 
 
 upgrade[0]=LNWR-Waterloo-Tender

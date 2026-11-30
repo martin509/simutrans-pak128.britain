@@ -7,13 +7,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 774 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=774
+calibration_speed=8
 freight=Kohle
 payload=50
 weight=20
 length=9
-cost=240000
-runningcost=10
-fixed_cost=16100
+cost=2058989
+upgrade_cost=706516
+runningcost=0
+fixed_cost=1115
+initial_overhaul_cost=41180
+max_overhaul_cost=102949
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1930
 intro_month=4
 
@@ -41,6 +50,9 @@ Constraint[Next][9]=WoodenHullDumbBargeCool
 Constraint[Next][10]=WoodenHullDumbBargeOil
 Constraint[Next][11]=WoodenHullDumbBargeLivestock
 Constraint[Next][12]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard
@@ -168,13 +180,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 774 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=774
+calibration_speed=8
 freight=Bretter
 payload=50
 weight=20
 length=9
-cost=240000
-runningcost=10
-fixed_cost=16100
+cost=2058989
+upgrade_cost=706516
+runningcost=0
+fixed_cost=1115
+initial_overhaul_cost=41180
+max_overhaul_cost=102949
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1930
 intro_month=4
 
@@ -202,6 +223,9 @@ Constraint[Next][9]=WoodenHullDumbBargeCool
 Constraint[Next][10]=WoodenHullDumbBargeOil
 Constraint[Next][11]=WoodenHullDumbBargeLivestock
 Constraint[Next][12]=none
+
+staff[7]=1
+staff[8]=1
 
 
 liverytype[0]=Private
@@ -273,13 +297,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 774 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=774
+calibration_speed=8
 freight=vegetables
 payload=50
 weight=20
 length=9
-cost=240000
-runningcost=10
-fixed_cost=16100
+cost=2058989
+upgrade_cost=494561
+runningcost=0
+fixed_cost=1115
+initial_overhaul_cost=41180
+max_overhaul_cost=102949
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1930
 intro_month=4
 
@@ -307,6 +340,9 @@ Constraint[Next][9]=WoodenHullDumbBargeCool
 Constraint[Next][10]=WoodenHullDumbBargeOil
 Constraint[Next][11]=WoodenHullDumbBargeLivestock
 Constraint[Next][12]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard
@@ -356,13 +392,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 774 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=774
+calibration_speed=8
 freight=fish
 payload=50
 weight=20
 length=9
-cost=240000
-runningcost=10
-fixed_cost=16100
+cost=2058989
+upgrade_cost=289671
+runningcost=0
+fixed_cost=1111
+initial_overhaul_cost=41180
+max_overhaul_cost=103959
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1930
 intro_month=4
 
@@ -390,6 +435,9 @@ Constraint[Next][9]=WoodenHullDumbBargeCool
 Constraint[Next][10]=WoodenHullDumbBargeOil
 Constraint[Next][11]=WoodenHullDumbBargeLivestock
 Constraint[Next][12]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard
@@ -439,13 +487,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 774 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=774
+calibration_speed=8
 freight=Oel
 payload=50
 weight=20
 length=9
-cost=240000
-runningcost=10
-fixed_cost=16100
+cost=2058989
+upgrade_cost=606594
+runningcost=0
+fixed_cost=1114
+initial_overhaul_cost=41180
+max_overhaul_cost=103151
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1930
 intro_month=4
 
@@ -473,6 +530,9 @@ Constraint[Next][9]=WoodenHullDumbBargeCool
 Constraint[Next][10]=WoodenHullDumbBargeOil
 Constraint[Next][11]=WoodenHullDumbBargeLivestock
 Constraint[Next][12]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard
@@ -522,13 +582,22 @@ smoke=Diesel
 speed=8
 power=50
 #gear=1200
+# Fuel: 774 mL per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=774
+calibration_speed=8
 freight=livestock
 payload=50
 weight=20
 length=9
-cost=240000
-runningcost=10
-fixed_cost=16100
+cost=2058989
+upgrade_cost=84782
+runningcost=0
+fixed_cost=1120
+initial_overhaul_cost=41180
+max_overhaul_cost=101738
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1930
 intro_month=4
 
@@ -556,6 +625,9 @@ Constraint[Next][9]=WoodenHullDumbBargeCool
 Constraint[Next][10]=WoodenHullDumbBargeOil
 Constraint[Next][11]=WoodenHullDumbBargeLivestock
 Constraint[Next][12]=none
+
+staff[7]=1
+staff[8]=1
 
 liverytype[0]=Private
 liverytype[1]=BW-Standard

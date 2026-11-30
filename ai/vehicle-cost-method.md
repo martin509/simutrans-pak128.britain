@@ -1,6 +1,6 @@
 ---
 status: draft
-verified: New ex-15 @ 8d0603d81
+verified: New ex-15 @ 33cf9b106
 ---
 # Vehicle cost method
 
@@ -89,6 +89,144 @@ workable.
   class where one exists. The surface should reproduce it.
 - Check that the implied price per ton and per horsepower falls within the ranges the engineering
   literature gives for the period.
+
+### The fitted locomotive ladder (2026-11-22)
+
+The locomotive surface is now fitted rather than assumed. Two forms, both in 1900 GBP:
+
+```
+steam, before 1900     price = 107 x weight^0.86
+steam, 1900 onwards    price = 132 x weight^0.86 x (power/600)^0.15
+diesel / electric      price =  28 x power^0.889
+```
+
+`weight` is engine weight in tons as the `.dat` states it; `power` is the `.dat` power field.
+The constants are least-squares fits in log space to the measured rows (Whishaw 1833-40; Planet
+1831; Stirling 1870; Metropolitan A 1871; M7 1897; T9 1899; Stanier 4P/5MT 1934; A4 1936; 9F 1960;
+Class 31/52/55/66/68). Class 57 is excluded from the diesel fit because it is a rebuild at about a
+third of a new-build price.
+
+**Why not a flat price per ton.** On the twelve steam rows, log price on log weight has an
+elasticity of 0.86 and an R² of 0.91: a 10 per cent heavier engine cost about 8.6 per cent more,
+so price per ton *falls* as engines grow. Adding power raises R² only to 0.93, and adding a year
+term to 0.97. Across all traction, weight alone explains 0.70 and, once power is included, weight
+becomes insignificant (power 0.889, R² 0.90) - diesels and electrics are priced by power and
+electrical equipment, not by tonnage. The flat £32-78/ton ladder it replaces had a mean absolute
+log error of 0.31 against the measured rows; the fitted ladder has 0.21.
+
+**Caveats.** The fit rests on 12 steam and 5 diesel points, which is enough to fix the slope and
+the order of magnitude, not to separate builders or specifications. The `.dat` weight may or may
+not include the tender while the measured prices sometimes do, which is worth perhaps 10-20 per
+cent at the light end. The era split at 1900 is a convention, not a measured break. Refit when
+more points arrive; the scripts are `ai/temp/regress_locomotive_price.py`,
+`ai/temp/analyse_price_per_ton.py` and `ai/temp/compare_ladders.py`.
+
+### The fitted road ladders (2026-11-23)
+
+The road ladders were refitted on complete vehicles only, because the old ones mixed chassis,
+body and complete prices and a body is 42-45 per cent of a complete bus. All in 1900 GBP:
+
+```
+bus, complete        price = 1240 x (seats/50)^0.67          flat to 1990, then 1.40 by 2026
+lorry, complete      price =  162 x payload^0.30 up to 7 t
+                             x (payload/7)^0.75 above 7 t     real fall 1.8% a year to 1960,
+                                                              then 1.40 by 2026
+steam wagon          price =  300 x payload^0.464
+battery-electric     price = diesel price x 2.10 for a bus or a lorry from 7.5 t
+                             x 1.50 for a coach
+                             x 1.25 for a van
+```
+
+The bus fit rests on 18 complete vehicles 1909-80 (mean absolute error 23 per cent) and the
+lorry fit on 34 complete lorries and vans 1920-60 (15 per cent). The lorry exponent of 0.30
+below the knee carries the fixed element the old `payload^0.60` ladder lacked: a 1.5-ton van
+measures £160-210, not £58. Above 7 tons the measured 1960s and 1970s heavies require the
+steeper 0.75 leg. The real trend is fitted on 1920-60 and held flat outside that range; the
+post-1990 rise is carried by the modern level, measured from 59 tender awards and price lists.
+
+Chassis-only and body-only measured rows are excluded from the match for road vehicles, and so
+are option prices: a magneto at £12 and a diesel premium of £135 are additions to a chassis,
+not the chassis. `[CODE ai/temp/evidence_data.py; research passes 29-30]`
+
+### The road maintenance split (2026-11-23)
+
+Maintenance is charged from a measured per-kilometre total, split 75 per cent to `runningcost`
+and 25 per cent to `fixed_cost`. The per-kilometre anchors, in 1900 pence per km:
+
+```
+bus, 50 seats     1925 1.16   1955 0.37 (size^0.25)
+lorry, 5 tons     1935 0.38   1955 0.21   1970 0.22   2016 0.20 (size^0.45)
+```
+
+The standing quarter is an **estimate**, not a measurement: no source found separates the
+annual test, inspection, cleaning and body care from the mileage-driven repairs. The band is
+15-35 per cent, and the reference annual distance at which the total becomes the two charges
+is 50,000 km (bus), 40,000 km (lorry) and 25,000 km (van). Each row prints the split, the
+reference distance and the implied share of capital, so the assumption is visible wherever the
+figure is used. `[CODE ai/temp/evidence_data.py; research pass 31]`
+
+### Comment-derived adjustments (2026-11-23)
+
+The pakset's `.dat` comments carry the authors' historical notes, and a scan of all 25,113
+comment lines produced 1,022 with a qualitative judgement, of which 80 made a comparative claim
+worth an adjustment. The audit is `ai/temp/dat-comment-audit.md`; the accepted rows are tagged
+`dat comment audit 2026-11-23` in `vehicle-adjustments.csv`.
+
+Two rules came out of it.
+
+1. **An adjustment must land in the field the claim is about.** Five of the proposed rows were
+   dropped because the claim was about *fuel economy* — "30 lbs of coal per mile against 40 for
+   the saturated equivalent", "especially economical", "expensive on fuel". The engine charges
+   fuel separately from `config/fuel.tab` and the vehicle's `fuel_per_km`, so putting a coal
+   saving into `runningcost` or `fixed_cost` would place it in the wrong account and double
+   count. Those comments are evidence for a future `fuel_per_km` calibration, not for the cost
+   fields.
+2. **A specific row must carry the maker multiplier it displaces.** The adjustment engine
+   applies only the longest matching row and never stacks. A new `guy-arab` row therefore has
+   to carry the existing `guy` capital multiplier of 0.97 as well as its own maintenance
+   credit, or the maker effect is silently lost.
+3. **A comment that states a price is not an adjustment.** "These were very cheap: £155 in
+   1923" is an individual price and belongs in the register, not in a 10 per cent multiplier.
+4. **Where a measured capital price exists, the capital multiplier does not apply to it.** The
+   percentage stays on the class ladder, which is the fallback for variants with no price, and
+   only the maintenance multiplier continues to apply to the measured object. The Leyland
+   National is the worked case: the audit gave the family capital 1.000 and maintenance 1.100,
+   and the measured £9,500 of 1971 is bound as the capital figure through an explicit manual
+   entry, because the matcher cannot link a long measured name to the short object names.
+
+Comment evidence ranks below literature: 20 of the claims cite a source and are tagged
+SOURCED, 60 are the authors' own assertions and are tagged AUTHOR, and the band is capped at
+15 per cent. `[CODE ai/temp/dat-comment-audit.md; New/ai/cost-balancing/vehicle-adjustments.csv]`
+
+### Feature premiums in the workbooks (2026-11-22)
+
+The class ladders are fitted to samples of mixed specification. A vehicle that records a priced
+option is adjusted by the measured premium for that option against the same vehicle without it,
+so the ladder level stays the anchor and the premium carries the specification. The factors
+applied are from research pass 8, which rests on same-vehicle option prices and same-model pairs:
+
+| Feature | Factor | Applied to | Evidence |
+|---|---|---|---|
+| Automatic transmission | ×1.15 (semi-automatic ×1.08 is not separately recorded) | road vehicles with `transmission=automatic` | Bristol RELL 1966; ERF 1965 |
+| Air suspension | ×1.06 | road vehicles with `suspension=air` | Bristol RELL, £206 on £3,335 |
+| Saloon heating | ×1.04 | buses with `heating=yes` | Bristol RELL exhaust heater |
+| Air conditioning | ×1.08 road, ×1.10 rail | rows with `aircon=yes` | ITDP norm; Pullman enquiry |
+| Low floor | ×1.03 | road vehicles with `low_floor=yes` | Scania 1995; ITDP; TRL |
+| Corridor | ×1.02 | carriages with `corridor=yes` | NER 1906 and 1910/11 pairs |
+| Sleeping car | ×2.2 | carriages with `sleeping=yes`, or a `sleep` name | Jenkinson averages |
+| Tram articulation | ×1.30 | trams with `articulated=yes` | structure and capacity, inferred |
+
+The already-applied premiums are the diesel, trolleybus and steam road factors; carriage
+dining/kitchen ×1.45, buffet ×1.15, bogie ×1.20 and steel panelling ×1.25; and the steam
+locomotive superheat, compound, cylinder and Caprotti factors. `[LITERATURE: research pass 8,
+"Recommended multiplier table"; Bristol RELL list, 4 November 1966; NER carriage records 1905-34]`
+
+Two rules keep the premiums from double-counting. A blank feature cell is the baseline: the
+factor applies only where the feature is explicitly recorded, so an unrecorded feature receives
+no premium and the result is a lower bound. A factor is not applied where the ladder already
+prices the feature through its size measure: bus deck type, for example, is left out because the
+capacity term already prices the extra seats. The factors are small-sample estimates; the
+ranges in research pass 8 are the uncertainty band, not a confidence interval.
 
 ## Building the index from 1900
 

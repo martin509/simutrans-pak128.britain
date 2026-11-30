@@ -5,6 +5,11 @@ smoke=Steam
 speed=125
 # Extrapolated
 power=409
+# Fuel: 12770 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS Stanier Mogul; coal range at full bunker about 399 km.
+fuel_per_km=12770
+calibration_speed=125
+range=399
 tractive_effort=117
 copyright=Kieron/JamesPetts
 intro_year=1933
@@ -17,9 +22,15 @@ payload=0
 
 weight=70
 axle_load=20
-cost=4610000
-runningcost=234
-fixed_cost=27842
+cost=9544020
+upgrade_cost=3340407
+runningcost=26
+fixed_cost=8383
+initial_overhaul_cost=335494
+max_overhaul_cost=1006684
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 length=7
 increase_maintenance_after_years=18
@@ -29,6 +40,9 @@ can_lead_from_rear=0
 bidirectional=0
 
 Constraint[Next][0]=LMS-Stanier-Mogul-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early
@@ -70,8 +84,14 @@ length=4
 weight=43
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=18
 years_before_maintenance_max_reached=10

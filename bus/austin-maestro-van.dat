@@ -6,19 +6,28 @@ freight=Bucher
 payload=6
 engine_type=petrol
 power=37
+# Fuel: 85 mL per km at 105 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=85
+calibration_speed=105
 tractive_effort=5
 gear=50
 speed=105
 weight=1
 axles=2
-cost=97500
-runningcost=19
-fixed_cost=8051
+cost=220029
+upgrade_cost=110015
+runningcost=3
+fixed_cost=115
+initial_overhaul_cost=18975
+max_overhaul_cost=56925
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1984
 intro_month=2
 retire_year=1990
 retire_month=9
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
@@ -27,6 +36,8 @@ min_loading_time=30
 max_loading_time=240
 available_only_as_upgrade=0
 fixed_maintenance=0
+
+driver[5]=1
 
 EmptyImage[E]=./images/austin-maestro-van-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/austin-maestro-van-piece_SE.0.0,-13,0
@@ -46,20 +57,29 @@ freight=meat
 payload=6
 engine_type=petrol
 power=37
+# Fuel: 85 mL per km at 105 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=85
+calibration_speed=105
 tractive_effort=5
 gear=50
 speed=105
 weight=1
 axles=2
-cost=97500
-runningcost=19
-fixed_cost=8051
+cost=438040
+upgrade_cost=219020
+runningcost=10
+fixed_cost=588
+initial_overhaul_cost=43804
+max_overhaul_cost=131412
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1984
 intro_month=1
 retire_year=1990
 retire_month=9
 
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
@@ -68,6 +88,8 @@ min_loading_time=30
 max_loading_time=240
 available_only_as_upgrade=0
 fixed_maintenance=0
+
+driver[5]=1
 
 EmptyImage[E]=./images/austin-maestro-van-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/austin-maestro-van-cool_SE.0.0,-13,0
@@ -86,19 +108,28 @@ freight=Post
 payload=220
 engine_type=petrol
 power=37
+# Fuel: 85 mL per km at 105 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=85
+calibration_speed=105
 tractive_effort=5
 gear=50
 speed=105
 weight=1
 axles=2
-cost=97500
-runningcost=19
-fixed_cost=8051
+cost=324997
+upgrade_cost=162499
+runningcost=6
+fixed_cost=352
+initial_overhaul_cost=32500
+max_overhaul_cost=97499
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1984
 intro_month=1
 retire_year=1990
 retire_month=9
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
@@ -107,6 +138,8 @@ min_loading_time=30
 max_loading_time=240
 available_only_as_upgrade=0
 fixed_maintenance=0
+
+driver[5]=1
 
 EmptyImage[E]=./images/austin-maestro-van-post_E.0.0,-33,14
 EmptyImage[SE]=./images/austin-maestro-van-post_SE.0.0,-13,0

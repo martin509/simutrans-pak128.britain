@@ -24,9 +24,15 @@ rolling_resistance=20
 # See Lacy & Dow, p. 9
 weight=2.5
 axles=2
-cost=100000
-runningcost=0
-fixed_cost=83
+cost=472356
+upgrade_cost=165325
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=0
@@ -83,9 +89,15 @@ rolling_resistance=20
 # See Lacy & Dow, p. 9
 weight=2.5
 axles=2
-cost=110000
-runningcost=0
-fixed_cost=4892
+cost=472356
+upgrade_cost=165325
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=0
@@ -103,6 +115,8 @@ Constraint[Next][2]=l&s-composite-carriage
 Constraint[Next][3]=l&s-composite-carriage-brake-rear
 Constraint[Next][4]=l&s-open-carriage
 Constraint[Next][5]=none
+
+staff[2]=1
 
 EmptyImage[E]=./carriages/l&s-enclosed-carriage-brake-front_E.0.0
 EmptyImage[SE]=./carriages/l&s-enclosed-carriage-brake-front_SE.0.0
@@ -137,9 +151,15 @@ rolling_resistance=20
 # See Lacy & Dow, p. 9
 weight=2.5
 axles=2
-cost=110000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=4892
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=10
 
 comfort[0]=0
 comfort[1]=0
@@ -156,6 +176,8 @@ Constraint[Prev][1]=l&s-enclosed-carriage-brake-front
 Constraint[Prev][2]=l&s-composite-carriage
 Constraint[Prev][3]=l&s-composite-carriage-brake-front
 Constraint[Prev][4]=l&s-open-carriage
+
+staff[2]=1
 
 EmptyImage[E]=./carriages/l&s-enclosed-carriage-brake-rear_E.0.0
 EmptyImage[SE]=./carriages/l&s-enclosed-carriage-brake-rear_SE.0.0

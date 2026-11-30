@@ -11,6 +11,9 @@ speed=895
 # Thrust-ratio from the 707-420 precedent (closest kin); see open questions.
 power=43724
 # 4x 13,500 lbf JT3C-6
+# Fuel: 5962 mL per km at 895 km/h (M: JT3C/JT4A turbojet). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=5962
+calibration_speed=895
 tractive_effort=240
 freight=Passagiere
 payload[0]=0
@@ -23,10 +26,16 @@ payload[4]=24
 weight=54.3
 #length=8
 # Per-seat scaled from 1958-59 Comet/Caravelle precedents; see open questions.
-cost=36000000
-runningcost=350
+cost=847554572
+upgrade_cost=423777286
+runningcost=0
 # Top of precedent band for size; see open questions.
-fixed_cost=62000
+fixed_cost=6306344
+initial_overhaul_cost=21188814
+max_overhaul_cost=42377830
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1959
 intro_month=9
 retire_year=1965
@@ -52,6 +61,9 @@ range=6960
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
+staff[11]=3
 
 liverytype[0]=Private-operator
 

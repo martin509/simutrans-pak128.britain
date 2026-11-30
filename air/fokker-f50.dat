@@ -7,6 +7,9 @@ waytype=air
 engine_type=turbine
 speed=454
 power=3728
+# Fuel: 1383 mL per km at 454 km/h (M: Fokker 50, 2x PW125B). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1383
+calibration_speed=454
 tractive_effort=26
 freight=Passagiere
 payload[0]=0
@@ -14,9 +17,15 @@ payload[1]=0
 payload[2]=50
 weight=12.5
 #length=8
-cost=10400000
-runningcost=15
-fixed_cost=57222
+cost=163891489
+upgrade_cost=81945745
+runningcost=0
+fixed_cost=1219462
+initial_overhaul_cost=4097388
+max_overhaul_cost=8194574
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1987
 intro_month=10
 retire_year=1997
@@ -41,6 +50,9 @@ range=2055
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+staff[11]=1
+
 EmptyImage[E]=./images/fokker-f50_E.0.0
 EmptyImage[SE]=./images/fokker-f50_SE.0.0
 EmptyImage[S]=./images/fokker-f50_S.0.0
@@ -60,15 +72,24 @@ waytype=air
 engine_type=turbine
 speed=454
 power=3728
+# Fuel: 1383 mL per km at 454 km/h (M: Fokker 50, 2x PW125B). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1383
+calibration_speed=454
 tractive_effort=26
 freight=Passagiere
 payload[0]=0
 payload[1]=58
 weight=12.5
 #length=8
-cost=10400000
-runningcost=15
-fixed_cost=57222
+cost=186399065
+upgrade_cost=93199533
+runningcost=0
+fixed_cost=1386926
+initial_overhaul_cost=4659977
+max_overhaul_cost=9319953
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1987
 intro_month=10
 retire_year=1997
@@ -91,6 +112,9 @@ range=2055
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=2
 
 EmptyImage[E]=./images/fokker-f50_E.0.0
 EmptyImage[SE]=./images/fokker-f50_SE.0.0

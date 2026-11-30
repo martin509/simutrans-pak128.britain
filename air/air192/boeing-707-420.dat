@@ -8,6 +8,9 @@ engine_type=turbine
 # using speed of the 707-320B for the time being.
 speed=885
 power=54900
+# Fuel: 5986 mL per km at 885 km/h (M: Conway bypass turbojet). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=5986
+calibration_speed=885
 tractive_effort=305
 #gear=1
 freight=Passagiere
@@ -18,10 +21,16 @@ payload[3]=0
 payload[4]=18
 weight=101
 #length=8
-cost=20000000
-upgrade_price=5000
-runningcost=330
-fixed_cost=63889
+cost=933073268
+upgrade_cost=466536634
+upgrade_price=466536634
+runningcost=0
+fixed_cost=6942655
+initial_overhaul_cost=23326933
+max_overhaul_cost=46653663
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1960
 intro_month=3
 retire_year=1978
@@ -48,6 +57,9 @@ upgrade[0]=boeing-707-420-high-density
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
+staff[11]=3
 
 liverytype[0]=BOAC-speedbird
 liverytype[1]=BA-Union-flag
@@ -82,6 +94,9 @@ engine_type=turbine
 # using speed of the 707-320B for the time being.
 speed=885
 power=54900
+# Fuel: 5986 mL per km at 885 km/h (M: Conway bypass turbojet). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=5986
+calibration_speed=885
 tractive_effort=305
 #gear=1
 freight=Passagiere
@@ -91,10 +106,16 @@ payload[2]=189
 
 weight=101
 #length=8
-cost=20000000
-upgrade_price=5000
-runningcost=330
-fixed_cost=63889
+cost=1202915892
+upgrade_cost=601457946
+upgrade_price=601457946
+runningcost=0
+fixed_cost=8950445
+initial_overhaul_cost=30072948
+max_overhaul_cost=60145896
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1960
 intro_month=3
 retire_year=1978
@@ -120,6 +141,9 @@ upgrade[0]=boeing-707-420
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
+staff[11]=4
 
 liverytype[0]=BOAC-speedbird
 liverytype[1]=BA-Union-flag

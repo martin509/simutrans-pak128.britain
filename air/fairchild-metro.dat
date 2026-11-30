@@ -10,6 +10,9 @@ waytype=air
 engine_type=turbine
 speed=515
 power=1491
+# Fuel: 673 mL per km at 515 km/h (M: Fairchild Metro, 2x TPE331). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=673
+calibration_speed=515
 tractive_effort=11
 freight=Passagiere
 payload[0]=0
@@ -17,9 +20,15 @@ payload[1]=0
 payload[2]=19
 weight=3.9
 #length=8
-cost=3000000
-runningcost=9
-fixed_cost=52083
+cost=60023567
+upgrade_cost=30011784
+runningcost=0
+fixed_cost=446611
+initial_overhaul_cost=1500640
+max_overhaul_cost=3001279
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1972
 retire_year=2001
 retire_month=12
@@ -43,6 +52,8 @@ sound=bigpickle51-turboprop.wav
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+
 EmptyImage[E]=./images/fairchild-metroliner_E.0.0
 EmptyImage[SE]=./images/fairchild-metroliner_SE.0.0
 EmptyImage[S]=./images/fairchild-metroliner_S.0.0
@@ -63,15 +74,24 @@ waytype=air
 engine_type=turbine
 speed=515
 power=1491
+# Fuel: 673 mL per km at 515 km/h (M: Fairchild Metro, 2x TPE331). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=673
+calibration_speed=515
 tractive_effort=11
 freight=Post
 payload[0]=0
 payload[1]=2268
 weight=3.9
 #length=8
-cost=3000000
-runningcost=9
-fixed_cost=22083
+cost=69981403
+upgrade_cost=34990702
+runningcost=0
+fixed_cost=520706
+initial_overhaul_cost=1749535
+max_overhaul_cost=3499070
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1972
 retire_year=2001
 retire_month=12
@@ -86,6 +106,8 @@ air_resistance=50
 minimum_runway_length=870
 
 range=1100
+
+staff[10]=2
 
 sound=bigpickle51-turboprop.wav
 
@@ -108,15 +130,24 @@ waytype=air
 engine_type=turbine
 speed=515
 power=1491
+# Fuel: 673 mL per km at 515 km/h (M: Fairchild Metro, 2x TPE331). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=673
+calibration_speed=515
 tractive_effort=11
 freight=Bucher
 # 2,268kg payload
 payload=3
 weight=3.9
 #length=8
-cost=3000000
-runningcost=9
-fixed_cost=12083
+cost=12113719
+upgrade_cost=6056859
+runningcost=0
+fixed_cost=90141
+initial_overhaul_cost=302793
+max_overhaul_cost=605787
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1972
 retire_year=2001
 retire_month=12
@@ -131,6 +162,8 @@ air_resistance=50
 minimum_runway_length=870
 
 range=1100
+
+staff[10]=2
 
 sound=bigpickle51-turboprop.wav
 
@@ -153,15 +186,24 @@ waytype=air
 engine_type=turbine
 speed=515
 power=1491
+# Fuel: 673 mL per km at 515 km/h (M: Fairchild Metro, 2x TPE331). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=673
+calibration_speed=515
 tractive_effort=11
 freight=meat
 # 2,268kg payload
 payload=5
 weight=3.9
 #length=8
-cost=3000000
-runningcost=9
-fixed_cost=12083
+cost=18863973
+upgrade_cost=9431986
+runningcost=0
+fixed_cost=140370
+initial_overhaul_cost=471549
+max_overhaul_cost=943098
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1972
 retire_year=2001
 retire_month=12
@@ -176,6 +218,8 @@ air_resistance=50
 minimum_runway_length=870
 
 range=1100
+
+staff[10]=2
 
 sound=bigpickle51-turboprop.wav
 

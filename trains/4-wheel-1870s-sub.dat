@@ -32,9 +32,15 @@ rolling_resistance=18
 
 weight=9
 axles=2
-cost=300000
-runningcost=0
-fixed_cost=357
+cost=1441292
+upgrade_cost=504452
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 upgrade[0]=4-wheel-sub-1870s-fitted
 
@@ -198,9 +204,15 @@ rolling_resistance=18
 
 weight=9
 axles=2
-cost=312000
-runningcost=0
-fixed_cost=371
+cost=1441292
+upgrade_cost=504452
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 upgrade[0]=4-wheel-sub-1870s-fitted-composite
 
@@ -363,9 +375,15 @@ rolling_resistance=18
 
 weight=9
 axles=2
-cost=300000
-runningcost=0
-fixed_cost=5157
+cost=1441292
+upgrade_cost=504452
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 upgrade[0]=4-wheel-sub-1870s-brake-front-fitted
 
@@ -382,6 +400,8 @@ increase_maintenance_after_years=45
 
 Constraint[Prev][0]=any
 Constraint[Next][0]=any
+
+staff[2]=1
 
 liverytype[0]=LNWR-Early
 liverytype[1]=MR-Early
@@ -528,9 +548,15 @@ rolling_resistance=18
 
 weight=9
 axles=2
-cost=300000
-runningcost=0
-fixed_cost=5157
+cost=1441292
+upgrade_cost=504452
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 upgrade[0]=4-wheel-sub-1870s-brake-rear-fitted
 
@@ -544,6 +570,8 @@ max_loading_time=30
 can_lead_from_rear=0
 bidirectional=1
 increase_maintenance_after_years=45
+
+staff[2]=1
 
 liverytype[0]=LNWR-Early
 liverytype[1]=MR-Early
@@ -693,10 +721,16 @@ rolling_resistance=18
 
 weight=10
 axles=2
-cost=355000
-upgrade_price=65000
-runningcost=0
-fixed_cost=423
+cost=1715824
+upgrade_cost=111024
+upgrade_price=111024
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=52
@@ -1088,10 +1122,16 @@ rolling_resistance=18
 
 weight=9
 axles=2
-cost=367000
-upgrade_price=65000
-runningcost=0
-fixed_cost=437
+cost=1715824
+upgrade_cost=111024
+upgrade_price=111024
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=52
@@ -1482,10 +1522,16 @@ rolling_resistance=18
 
 weight=10
 axles=2
-cost=355000
-upgrade_price=65000
-runningcost=0
-fixed_cost=5223
+cost=1715824
+upgrade_cost=111024
+upgrade_price=111024
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=52
@@ -1614,6 +1660,8 @@ Constraint[Next][112]=gnr-suburban-4wheel-second
 Constraint[Next][113]=gnr-suburban-4wheel-first
 Constraint[Next][114]=gnr-suburban-4wheel-brake-third-rear
 Constraint[Next][115]=none
+
+staff[2]=1
 
 liverytype[0]=LNWR-Early
 liverytype[1]=MR-Early
@@ -1759,10 +1807,16 @@ rolling_resistance=18
 
 weight=10
 axles=2
-cost=355000
-upgrade_price=65000
-runningcost=0
-fixed_cost=5223
+cost=1715824
+upgrade_cost=111024
+upgrade_price=111024
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=52
@@ -1890,6 +1944,8 @@ Constraint[Prev][111]=gnr-suburban-4wheel-third
 Constraint[Prev][112]=gnr-suburban-4wheel-second
 Constraint[Prev][113]=gnr-suburban-4wheel-first
 Constraint[Prev][114]=gnr-suburban-4wheel-brake-third-front
+
+staff[2]=1
 
 liverytype[0]=LNWR-Early
 liverytype[1]=MR-Early

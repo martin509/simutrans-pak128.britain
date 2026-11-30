@@ -11,6 +11,9 @@ waytype=air
 engine_type=turbine
 speed=741
 power=16000
+# Fuel: 3440 mL per km at 741 km/h (M: Avon RA.29 turbojet). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3440
+calibration_speed=741
 tractive_effort=101
 freight=Passagiere
 payload[0]=0
@@ -20,11 +23,17 @@ payload[3]=0
 payload[4]=12
 weight=22.2
 #length=8
-cost=18500000
-upgrade_price=5000
+cost=433865579
+upgrade_cost=8186702
+upgrade_price=8186702
 # 5,000 lb/hour at 400kt (741km/h)
-runningcost=128
-fixed_cost=62847
+runningcost=0
+fixed_cost=2030453
+initial_overhaul_cost=6822319
+max_overhaul_cost=13644436
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1959
 intro_month=4
 retire_year=1968
@@ -51,6 +60,9 @@ upgrade[0]=caravelle-high-density
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=3
+staff[11]=2
+
 EmptyImage[E]=./images/caravelle_E.0.0
 EmptyImage[SE]=./images/caravelle_SE.0.0
 EmptyImage[S]=./images/caravelle_S.0.0
@@ -68,6 +80,9 @@ waytype=air
 engine_type=turbine
 speed=741
 power=16000
+# Fuel: 3440 mL per km at 741 km/h (M: Avon RA.29 turbojet). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3440
+calibration_speed=741
 tractive_effort=101
 freight=Passagiere
 payload[0]=0
@@ -77,11 +92,17 @@ payload[3]=0
 payload[4]=0
 weight=22.2
 #length=8
-cost=18500000
-upgrade_price=5000
+cost=298989430
+upgrade_cost=8969723
+upgrade_price=8969723
 # 5,000 lb/hour at 400kt (741km/h)
-runningcost=128
-fixed_cost=62847
+runningcost=0
+fixed_cost=2224668
+initial_overhaul_cost=7474736
+max_overhaul_cost=14949472
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1959
 intro_month=4
 retire_year=1968
@@ -107,6 +128,9 @@ upgrade[0]=caravelle
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
+staff[11]=2
 
 EmptyImage[E]=./images/caravelle_E.0.0
 EmptyImage[SE]=./images/caravelle_SE.0.0

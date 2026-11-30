@@ -9,9 +9,15 @@ freight=vegetables
 payload=15
 weight=10
 length=8
-cost=20000
+cost=754963
+upgrade_cost=84782
 runningcost=0
-fixed_cost=14
+fixed_cost=410
+initial_overhaul_cost=15140
+max_overhaul_cost=37344
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1835
 intro_month=1
 retire_year=1869
@@ -30,6 +36,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 Constraint[Prev][0]=BoatHorsesFly
 
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=3
 
 EmptyImage[E]=./images/unpowered-narrowboat-flyboat-covered.1.4
 EmptyImage[SE]=./images/unpowered-narrowboat-flyboat-covered.1.5
@@ -52,9 +61,15 @@ freight=fish
 payload=15
 weight=10
 length=8
-cost=20000
+cost=754963
+upgrade_cost=50465
 runningcost=0
-fixed_cost=14
+fixed_cost=409
+initial_overhaul_cost=15140
+max_overhaul_cost=37748
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1835
 intro_month=1
 retire_year=1869
@@ -73,6 +88,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 Constraint[Prev][0]=BoatHorsesFly
 
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=3
 
 
 EmptyImage[E]=./images/unpowered-narrowboat-flyboat-covered-cool.1.4
@@ -96,9 +114,15 @@ freight=Post
 payload=150
 weight=10
 length=8
-cost=20000
+cost=754963
+upgrade_cost=20186
 runningcost=0
-fixed_cost=14
+fixed_cost=409
+initial_overhaul_cost=15140
+max_overhaul_cost=37748
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1835
 intro_month=1
 retire_year=1869
@@ -117,6 +141,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 Constraint[Prev][0]=BoatHorsesFly
 
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=3
 
 EmptyImage[E]=./images/unpowered-narrowboat-flyboat-covered.1.4
 EmptyImage[SE]=./images/unpowered-narrowboat-flyboat-covered.1.5
@@ -138,9 +165,15 @@ freight=Passagiere
 payload=12
 weight=10
 length=8
-cost=20000
+cost=754963
+upgrade_cost=121117
 runningcost=0
-fixed_cost=14
+fixed_cost=409
+initial_overhaul_cost=15140
+max_overhaul_cost=37748
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1835
 intro_month=1
 retire_year=1869
@@ -161,6 +194,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 Constraint[Prev][0]=BoatHorsesFly
 
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=3
 
 EmptyImage[E]=./images/unpowered-narrowboat-flyboat-passengers-empty.1.4
 EmptyImage[SE]=./images/unpowered-narrowboat-flyboat-passengers-empty.1.5

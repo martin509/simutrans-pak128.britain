@@ -8,9 +8,15 @@ power=500
 #gear=1200
 weight=80
 length=6
-cost=7500000
-runningcost=1
-fixed_cost=85208
+cost=27624769
+upgrade_cost=2080185
+runningcost=0
+fixed_cost=2302
+initial_overhaul_cost=1243670
+max_overhaul_cost=3728789
+overhauls_before_max_cost=3
+max_distance_between_overhauls=175000
+overhaul_month_tenths=8
 intro_year=1820
 intro_month=1
 retire_year=1925
@@ -29,6 +35,10 @@ Constraint[Next][5]=SchoonerAddLong
 Constraint[Next][6]=SchoonerAddLivestock
 
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=4
+staff[9]=1
 
 EmptyImage[E]=./images/schooner_E.0.0
 EmptyImage[SE]=./images/schooner_SE.0.0

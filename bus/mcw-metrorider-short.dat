@@ -18,18 +18,27 @@ overcrowded_capacity=5
 # Cummins B Series engine
 # Lower in power than the Optare version
 power=85
+# Fuel: 290 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=290
+calibration_speed=64
 tractive_effort=15
 gear=50
-length=5
+length=4
 # Await more suitable sound effect
 sound=video47-optare-tempo.wav
 
 # Guessed
 weight=5.1
 axles=2
-cost=2750000
-runningcost=26
-fixed_cost=9432
+cost=1869239
+upgrade_cost=934620
+runningcost=12
+fixed_cost=851
+initial_overhaul_cost=165930
+max_overhaul_cost=265650
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 
 comfort=35
 # Single entrance pay driver (with narrow doorway): 4.4 seconds per passenger
@@ -38,6 +47,8 @@ max_loading_time=110
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=LT-revised
 liverytype[1]=Metroline-blue-skirt

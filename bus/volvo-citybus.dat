@@ -12,13 +12,22 @@ payload=74
 overcrowded_capacity=13
 speed=70
 power=200
+# Fuel: 380 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=70
 tractive_effort=38
 gear=50
 weight=15.2
 length=6
-cost=3875000
-runningcost=60
-fixed_cost=10018
+cost=3649659
+upgrade_cost=1824829
+runningcost=15
+fixed_cost=1119
+initial_overhaul_cost=218212
+max_overhaul_cost=349221
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 # https://en.wikipedia.org/wiki/Volvo_B10M#B10MD
 intro_year=1982
 intro_month=3
@@ -34,6 +43,8 @@ sound=hkmtrhah-volvo-bm10.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=London-United-grey-white
 liverytype[1]=Metroline-blue-skirt
@@ -79,13 +90,22 @@ payload=80
 overcrowded_capacity=10
 speed=70
 power=200
+# Fuel: 380 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=70
 tractive_effort=38
 gear=50
 weight=15.2
 length=6
-cost=3800000
-runningcost=60
-fixed_cost=9958
+cost=3845465
+upgrade_cost=1922732
+runningcost=16
+fixed_cost=1141
+initial_overhaul_cost=222452
+max_overhaul_cost=355882
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1982
 intro_month=3
 retire_year=2003
@@ -100,6 +120,8 @@ sound=hkmtrhah-volvo-bm10.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=London-United-grey-white
 liverytype[1]=Metroline-blue-skirt

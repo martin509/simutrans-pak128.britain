@@ -12,7 +12,7 @@
 # family was the largest class-4 parc of the 1990s (about 60,000 licensed in
 # 1994, all generations), with the P38 a growing share.
 #
-# Speed 190 km/h; comfort 140/390 (line). Classes 2,3,4.
+# Speed 190 km/h; comfort 140/540 (line). Classes 3,4.
 # Dates: 1994-2001 with a road tail to about 2012.
 #
 # Metres master: citycars/4.5/range-rover-p38.blend. References:
@@ -28,9 +28,10 @@ intro_month=9
 retire_year=2012
 retire_month=6
 speed=190
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=140
-maximum_tolerable_journey_minutes=390
+maximum_tolerable_journey_minutes=540
 
 Image[E]=./images/range-rover-p38-green_E.0.0,-33,14
 Image[SE]=./images/range-rover-p38-green_SE.0.0,-13,0
@@ -51,9 +52,10 @@ intro_month=9
 retire_year=2011
 retire_month=6
 speed=190
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=140
-maximum_tolerable_journey_minutes=390
+maximum_tolerable_journey_minutes=540
 
 Image[E]=./images/range-rover-p38-black_E.0.0,-33,14
 Image[SE]=./images/range-rover-p38-black_SE.0.0,-13,0
@@ -74,9 +76,10 @@ intro_month=3
 retire_year=2010
 retire_month=6
 speed=190
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=140
-maximum_tolerable_journey_minutes=390
+maximum_tolerable_journey_minutes=540
 
 Image[E]=./images/range-rover-p38-silver_E.0.0,-33,14
 Image[SE]=./images/range-rover-p38-silver_SE.0.0,-13,0
@@ -97,9 +100,10 @@ intro_month=3
 retire_year=2009
 retire_month=6
 speed=190
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=140
-maximum_tolerable_journey_minutes=390
+maximum_tolerable_journey_minutes=540
 
 Image[E]=./images/range-rover-p38-blue_E.0.0,-33,14
 Image[SE]=./images/range-rover-p38-blue_SE.0.0,-13,0

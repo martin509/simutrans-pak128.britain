@@ -5,6 +5,10 @@ smoke=Steam
 speed=140
 # Extrapolated
 power=208
+# Fuel: 7950 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GNR Q Class.
+fuel_per_km=7950
+calibration_speed=140
 tractive_effort=53
 copyright=Kieron/JamesPetts
 intro_year=1886
@@ -20,12 +24,21 @@ length=4
 # http://orion.math.iastate.edu/jdhsmith/term/slgbgnr.htm
 axle_load=17
 weight=40
-cost=14750000
-runningcost=141
-fixed_cost=36292
+cost=5155547
+upgrade_cost=1804441
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=GNR-Stirling8Foot-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/gnr-q_E.0.0
 EmptyImage[SE]=./locomotives/gnr-q_SE.0.0

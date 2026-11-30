@@ -7,6 +7,10 @@ speed=135
 power=207
 # Calculated from data from Ahrons, p. 214
 # Loss factor set at 0.8
+# Fuel: 8490 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for MR 1327 Class.
+fuel_per_km=8490
+calibration_speed=135
 tractive_effort=50
 copyright=Kieron/JamesPetts
 intro_year=1877
@@ -23,9 +27,15 @@ length=6
 # Weight confirmed from Ahrons, p. 214
 weight=42
 axle_load=14
-cost=14070000
-runningcost=209
-fixed_cost=35725
+cost=5375576
+upgrade_cost=1881351
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1480857
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 brake_force=0
 increase_maintenance_after_years=40
@@ -41,6 +51,9 @@ upgrade[0]=MR-483
 Constraint[Next][0]=MR-Kirtley156Tender
 
 # Too similar to 1738 class to deserve separate graphics.
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=MR-Early
 liverytype[1]=MR-Standard

@@ -4,6 +4,9 @@ engine_type=electric
 speed=72
 gear=80
 power=200
+# Fuel: 2083 Wh per km at 72 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2083
+calibration_speed=72
 tractive_effort=45
 length=8
 copyright=James
@@ -18,9 +21,15 @@ overcrowded_capacity=72
 
 weight=29
 axles=4
-cost=1150000
-runningcost=80
-fixed_cost=6958
+cost=1776383
+upgrade_cost=621734
+runningcost=8
+fixed_cost=4282
+initial_overhaul_cost=239004
+max_overhaul_cost=341348
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 upgrade[0]=BR-Class485Front
 
@@ -40,6 +49,9 @@ Constraint[Prev][0]=1923TubeStockRear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=1923TubeStockMiddle1
+
+driver[0]=1
+multiple_working_type=20
 
 liverytype[0]=UERL
 liverytype[1]=LT
@@ -80,9 +92,15 @@ overcrowded_capacity=126
 
 weight=19
 axles=4
-cost=450000
-runningcost=0
-fixed_cost=536
+cost=2484917
+upgrade_cost=869620
+runningcost=8
+fixed_cost=4282
+initial_overhaul_cost=239004
+max_overhaul_cost=341348
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 
 upgrade[0]=BR-Class485Middle1
 
@@ -103,6 +121,7 @@ Constraint[Prev][0]=1923TubeStockFront
 
 Constraint[Next][0]=1923TubeStockMiddle2
 Constraint[Next][1]=1923TubeStockRear
+
 
 liverytype[0]=UERL
 liverytype[1]=LT
@@ -143,9 +162,15 @@ overcrowded_capacity=114
 
 weight=17
 axles=4
-cost=450000
-runningcost=0
-fixed_cost=536
+cost=2484917
+upgrade_cost=869620
+runningcost=8
+fixed_cost=4282
+initial_overhaul_cost=239004
+max_overhaul_cost=341348
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 
 upgrade[0]=BR-Class485Middle2
 
@@ -165,6 +190,7 @@ comfort[1]=57
 Constraint[Prev][0]=1923TubeStockMiddle1
 
 Constraint[Next][0]=1923TubeStockRear
+
 
 liverytype[0]=UERL
 liverytype[1]=LT
@@ -194,6 +220,9 @@ engine_type=electric
 speed=72
 gear=80
 power=150
+# Fuel: 1562 Wh per km at 72 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1562
+calibration_speed=72
 tractive_effort=45
 length=8
 copyright=James
@@ -209,9 +238,15 @@ overcrowded_capacity=72
 
 weight=29
 axles=4
-cost=1050000
-runningcost=60
-fixed_cost=6875
+cost=1332287
+upgrade_cost=466300
+runningcost=8
+fixed_cost=4282
+initial_overhaul_cost=239004
+max_overhaul_cost=341348
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 upgrade[0]=BR-Class485Rear
 
@@ -233,6 +268,10 @@ Constraint[Prev][1]=1923TubeStockMiddle2
 
 Constraint[Next][0]=1923TubeStockFront
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=20
 
 liverytype[0]=UERL
 liverytype[1]=LT

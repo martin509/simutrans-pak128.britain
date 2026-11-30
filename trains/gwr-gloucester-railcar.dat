@@ -5,6 +5,9 @@ smoke=Diesel
 speed=130
 gear=50
 power=195
+# Fuel: 359 mL per km at 130 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=359
+calibration_speed=130
 tractive_effort=30
 copyright=Kieron
 intro_year=1935
@@ -20,9 +23,15 @@ length=12
 
 weight=30
 axles=4
-cost=2772000
-runningcost=196
-fixed_cost=12888
+cost=4122015
+upgrade_cost=1236605
+runningcost=13
+fixed_cost=5841
+initial_overhaul_cost=326007
+max_overhaul_cost=465695
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=laurie-gwr-railcar.wav
 increase_maintenance_after_years=22
 
@@ -36,8 +45,13 @@ comfort[0]=0
 comfort[1]=83
 air_resistance=108
 
-Constraint[Prev][0]=none
-Constraint[Next][0]=none
+Constraint[Prev][0]=GWR-Gloucester-Railcar
+Constraint[Prev][1]=none
+Constraint[Next][0]=GWR-Gloucester-Railcar
+Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
 
 liverytype[0]=GWR-shirtbutton
 liverytype[1]=GWR-hawksworth

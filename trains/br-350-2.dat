@@ -3,6 +3,9 @@ name=BR-350-2(front)
 engine_type=electric
 speed=160
 power=750
+# Fuel: 3701 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3701
+calibration_speed=160
 tractive_effort=100
 gear=80
 copyright=Kieron/jamespetts/James
@@ -23,9 +26,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1057500
-runningcost=113
-fixed_cost=6881
+cost=20329489
+upgrade_cost=7115220
+runningcost=33
+fixed_cost=23524
+initial_overhaul_cost=1312908
+max_overhaul_cost=1875497
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=video47-class-350.wav
 
 min_loading_time=17
@@ -43,6 +52,9 @@ Constraint[Prev][0]=BR-350-2(rear)
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-350-2(centre1)
+
+driver[0]=1
+multiple_working_type=49
 
 liverytype[0]=LM-Standard
 liverytype[1]=Firstgroup-Neon
@@ -111,9 +123,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=33
+fixed_cost=23524
+initial_overhaul_cost=1312908
+max_overhaul_cost=1875497
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=55
@@ -129,6 +147,7 @@ way_constraint_permissive[2]=2
 Constraint[Prev][0]=BR-350-2(front)
 
 Constraint[Next][0]=BR-350-2(centre2)
+
 
 liverytype[0]=LM-Standard
 liverytype[1]=Firstgroup-Neon
@@ -197,9 +216,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=33
+fixed_cost=23524
+initial_overhaul_cost=1312908
+max_overhaul_cost=1875497
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=55
@@ -215,6 +240,7 @@ way_constraint_permissive[2]=2
 Constraint[Prev][0]=BR-350-2(centre1)
 
 Constraint[Next][0]=BR-350-2(rear)
+
 
 liverytype[0]=LM-Standard
 liverytype[1]=Firstgroup-Neon
@@ -264,6 +290,9 @@ name=BR-350-2(rear)
 engine_type=electric
 speed=160
 power=750
+# Fuel: 3701 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3701
+calibration_speed=160
 tractive_effort=100
 gear=80
 copyright=Kieron/jamespetts/James
@@ -284,9 +313,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1057500
-runningcost=113
-fixed_cost=6881
+cost=20329489
+upgrade_cost=7115220
+runningcost=33
+fixed_cost=23524
+initial_overhaul_cost=1312908
+max_overhaul_cost=1875497
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=video47-class-350.wav
 
 min_loading_time=17
@@ -304,6 +339,9 @@ Constraint[Prev][0]=BR-350-2(centre2)
 
 Constraint[Next][0]=BR-350-2(front)
 Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=49
 
 liverytype[0]=LM-Standard
 liverytype[1]=Firstgroup-Neon

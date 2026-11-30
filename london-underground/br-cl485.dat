@@ -4,6 +4,9 @@ engine_type=electric
 speed=72
 gear=80
 power=200
+# Fuel: 1961 Wh per km at 72 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1961
+calibration_speed=72
 tractive_effort=60
 length=8
 copyright=James
@@ -19,10 +22,16 @@ overcrowded_capacity=72
 
 weight=27
 axles=4
-upgrade_price=115000
-runningcost=30
-fixed_cost=7042
-cost=1250000
+upgrade_price=2040418
+runningcost=24
+fixed_cost=12687
+initial_overhaul_cost=707929
+max_overhaul_cost=1011327
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
+cost=6277898
+upgrade_cost=2040418
 sound=lul-1938-stock-ff3170.wav
 
 available_only_as_upgrade=1
@@ -44,6 +53,9 @@ Constraint[Prev][0]=BR-Class485Rear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-Class485Middle1
+
+driver[0]=1
+multiple_working_type=20
 
 liverytype[0]=BR-Blue
 liverytype[1]=BR-Large-Logo
@@ -94,10 +106,16 @@ overcrowded_capacity=126
 
 weight=17
 axles=4
-upgrade_price=45000
-runningcost=0
-fixed_cost=893
-cost=750000
+upgrade_price=1549490
+runningcost=24
+fixed_cost=12687
+initial_overhaul_cost=707929
+max_overhaul_cost=1011327
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
+cost=4767973
+upgrade_cost=1549490
 
 available_only_as_upgrade=1
 
@@ -118,6 +136,7 @@ Constraint[Prev][0]=BR-Class485Front
 
 Constraint[Next][0]=BR-Class485Middle2
 Constraint[Next][1]=BR-Class485Rear
+
 
 liverytype[0]=BR-Blue
 liverytype[1]=BR-Large-Logo
@@ -170,10 +189,16 @@ overcrowded_capacity=114
 
 weight=17
 axles=4
-upgrade_price=45000
-runningcost=0
-fixed_cost=893
-cost=750000
+upgrade_price=1549490
+runningcost=24
+fixed_cost=12687
+initial_overhaul_cost=707929
+max_overhaul_cost=1011327
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
+cost=4767973
+upgrade_cost=1549490
 
 available_only_as_upgrade=1
 
@@ -193,6 +218,7 @@ comfort[1]=57
 Constraint[Prev][0]=BR-Class485Middle1
 
 Constraint[Next][0]=BR-Class485Rear
+
 
 liverytype[0]=BR-Blue
 liverytype[1]=BR-Large-Logo
@@ -232,6 +258,9 @@ engine_type=electric
 speed=72
 gear=80
 power=200
+# Fuel: 1961 Wh per km at 72 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1961
+calibration_speed=72
 tractive_effort=60
 length=8
 copyright=James
@@ -247,10 +276,16 @@ overcrowded_capacity=72
 
 weight=27
 axles=4
-upgrade_price=115000
-runningcost=30
-fixed_cost=7042
-cost=1250000
+upgrade_price=2040418
+runningcost=24
+fixed_cost=12687
+initial_overhaul_cost=707929
+max_overhaul_cost=1011327
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
+cost=6277898
+upgrade_cost=2040418
 sound=lul-1938-stock-ff3170.wav
 
 available_only_as_upgrade=1
@@ -273,6 +308,10 @@ Constraint[Prev][1]=BR-Class485Middle2
 
 Constraint[Next][0]=BR-Class485Front
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=20
 
 liverytype[0]=BR-Blue
 liverytype[1]=BR-Large-Logo

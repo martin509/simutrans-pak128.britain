@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=851
 power=33480
+# Fuel: 5503 mL per km at 851 km/h (M: JT8D-9, cruise SFC 0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=5503
+calibration_speed=851
 tractive_effort=186
 freight=Post
 #payload=14.7t
@@ -12,9 +15,15 @@ payload[0]=0
 payload[1]=14700
 weight=53
 #length=8
-cost=45000000
-runningcost=202
-fixed_cost=51250
+cost=810644166
+upgrade_cost=405322083
+runningcost=0
+fixed_cost=6031707
+initial_overhaul_cost=20266104
+max_overhaul_cost=40532208
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1964
 intro_month=2
 retire_year=1973
@@ -33,6 +42,8 @@ range=4300
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
 
 EmptyImage[E]=./images/Boeing_727_100_DHL_White.0.2
 EmptyImage[SE]=./images/Boeing_727_100_DHL_White.0.1

@@ -13,15 +13,24 @@ freight=Kohle
 mixed_load_prohibition=1
 payload=3
 power=15
+# Fuel: 3000 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3000
+calibration_speed=12
 tractive_effort=5
 speed=12
 weight=3.3
 axle_load=3
 way_wear_factor=962
-length=3
-cost=82400
-runningcost=8
-fixed_cost=8043
+length=2
+cost=1007290
+upgrade_cost=503645
+runningcost=9
+fixed_cost=535
+initial_overhaul_cost=50264
+max_overhaul_cost=150993
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1900
 intro_month=7
 retire_year=1910
@@ -31,6 +40,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/thorneycroft-wagon-bulk-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thorneycroft-wagon-bulk-empty_SE.0.0,-13,0
@@ -101,15 +112,24 @@ waytype=road
 freight=Bretter
 payload=3
 power=15
+# Fuel: 3000 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3000
+calibration_speed=12
 tractive_effort=5
 speed=12
 weight=3.3
 axle_load=3
 way_wear_factor=962
-length=3
-cost=82400
-runningcost=8
-fixed_cost=8043
+length=2
+cost=1007290
+upgrade_cost=503645
+runningcost=9
+fixed_cost=535
+initial_overhaul_cost=50264
+max_overhaul_cost=150993
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1900
 intro_month=7
 retire_year=1910
@@ -119,6 +139,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/thorneycroft-wagon-long-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thorneycroft-wagon-long-empty_SE.0.0,-13,0
@@ -159,15 +181,24 @@ waytype=road
 freight=Bucher
 payload=4
 power=15
+# Fuel: 3000 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3000
+calibration_speed=12
 tractive_effort=5
 speed=12
 weight=3.3
 axle_load=3
 way_wear_factor=962
-length=3
-cost=82400
-runningcost=8
-fixed_cost=8043
+length=2
+cost=438040
+upgrade_cost=219020
+runningcost=4
+fixed_cost=135
+initial_overhaul_cost=20590
+max_overhaul_cost=61972
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1900
 intro_month=7
 retire_year=1910
@@ -177,6 +208,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/thorneycroft-wagon-piece-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thorneycroft-wagon-piece-empty_SE.0.0,-13,0
@@ -197,15 +230,24 @@ waytype=road
 freight=meat
 payload=7
 power=15
+# Fuel: 3000 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3000
+calibration_speed=12
 tractive_effort=5
 speed=12
 weight=3.3
 axle_load=3
 way_wear_factor=962
-length=3
-cost=82400
-runningcost=8
-fixed_cost=8043
+length=2
+cost=1493776
+upgrade_cost=746888
+runningcost=13
+fixed_cost=774
+initial_overhaul_cost=74285
+max_overhaul_cost=222855
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1900
 intro_month=7
 retire_year=1910
@@ -215,6 +257,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/thorneycroft-wagon-piece-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thorneycroft-wagon-piece-empty_SE.0.0,-13,0
@@ -234,15 +278,24 @@ waytype=road
 freight=livestock
 payload=5
 power=15
+# Fuel: 3000 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3000
+calibration_speed=12
 tractive_effort=5
 speed=12
 weight=3.3
 axle_load=4
 way_wear_factor=2500
-length=3
-cost=82400
-runningcost=8
-fixed_cost=8043
+length=2
+cost=1277784
+upgrade_cost=638892
+runningcost=11
+fixed_cost=664
+initial_overhaul_cost=63788
+max_overhaul_cost=191365
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1900
 intro_month=7
 retire_year=1910
@@ -252,6 +305,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/thorneycroft-wagon-piece-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thorneycroft-wagon-piece-empty_SE.0.0,-13,0

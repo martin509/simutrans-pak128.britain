@@ -4,6 +4,9 @@ engine_type=electric
 speed=60
 gear=80
 power=120
+# Fuel: 1500 Wh per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1500
+calibration_speed=60
 tractive_effort=27
 length=8
 copyright=James
@@ -19,9 +22,15 @@ overcrowded_capacity=80
 
 weight=27
 axles=4
-cost=950000
-runningcost=72
-fixed_cost=6792
+cost=1065830
+upgrade_cost=373040
+runningcost=5
+fixed_cost=2756
+initial_overhaul_cost=153819
+max_overhaul_cost=219625
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 
 can_lead_from_rear=1
@@ -43,6 +52,9 @@ Constraint[Prev][0]=1906TubeStockRear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=1906TubeStockTrailer
+
+driver[0]=1
+multiple_working_type=20
 
 liverytype[0]=UERL
 liverytype[1]=LT
@@ -83,9 +95,15 @@ overcrowded_capacity=106
 
 weight=23
 axles=4
-cost=350000
-runningcost=0
-fixed_cost=417
+cost=2892678
+upgrade_cost=1012336
+runningcost=5
+fixed_cost=2756
+initial_overhaul_cost=153819
+max_overhaul_cost=219625
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -108,6 +126,10 @@ Constraint[Next][0]=1906TubeStockTrailer
 Constraint[Next][1]=1906TubeStockRear
 Constraint[Next][2]=1914TubeStockRear
 Constraint[Next][3]=none
+
+
+driver[0]=1
+multiple_working_type=20
 
 liverytype[0]=UERL
 liverytype[1]=LT
@@ -136,6 +158,9 @@ engine_type=electric
 speed=60
 gear=80
 power=120
+# Fuel: 1500 Wh per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1500
+calibration_speed=60
 tractive_effort=27
 length=8
 copyright=James
@@ -151,9 +176,15 @@ overcrowded_capacity=80
 
 weight=27
 axles=4
-cost=950000
-runningcost=72
-fixed_cost=6792
+cost=1065830
+upgrade_cost=373040
+runningcost=5
+fixed_cost=2756
+initial_overhaul_cost=153819
+max_overhaul_cost=219625
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 
 way_constraint_prohibitive[1]=1
@@ -174,6 +205,10 @@ Constraint[Prev][0]=1906TubeStockTrailer
 
 Constraint[Next][0]=1906TubeStockFront
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=20
 
 liverytype[0]=UERL
 liverytype[1]=LT

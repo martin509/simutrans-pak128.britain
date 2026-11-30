@@ -14,15 +14,24 @@ overcrowded_capacity=3
 speed=55
 # 125BHP - Phillips p. 86
 power=93
+# Fuel: 260 mL per km at 55 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=260
+calibration_speed=55
 tractive_effort=12
 gear=50
 # See Phillips p. 98
 weight=8.1
 axles=2
 length=5
-cost=1005000
-runningcost=90
-fixed_cost=7500
+cost=2575755
+upgrade_cost=1287877
+runningcost=18
+fixed_cost=1330
+initial_overhaul_cost=122530
+max_overhaul_cost=245060
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1950
 intro_month=7
 retire_year=1955
@@ -37,6 +46,9 @@ max_loading_time=101
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Ribble-standard

@@ -4,6 +4,9 @@ engine_type=electric
 speed=120
 gear=80
 power=1100
+# Fuel: 6470 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=6470
+calibration_speed=120
 tractive_effort=178
 copyright=Kieron/JamesPetts
 intro_year=1941
@@ -16,9 +19,15 @@ payload=0
 
 weight=101
 axles=6
-cost=3459100
-runningcost=220
-fixed_cost=12402
+cost=15543349
+upgrade_cost=5440172
+runningcost=16
+fixed_cost=4094
+initial_overhaul_cost=791298
+max_overhaul_cost=791298
+overhauls_before_max_cost=0
+max_distance_between_overhauls=280000
+overhaul_month_tenths=8
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=18
 
@@ -28,6 +37,8 @@ way_constraint_permissive[0]=0
 
 # No multiple working
 Constraint[Prev][0]=none
+
+driver[0]=1
 
 liverytype[0]=SR-Malachite-Green
 liverytype[1]=BR-Early

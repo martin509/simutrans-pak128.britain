@@ -9,6 +9,10 @@ power=173
 # (Mansion House tank), with wheels adjusted to
 # 5'6 as the later engines.
 # Loss factor set at 0.85
+# Fuel: 9240 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR Problem.
+fuel_per_km=9240
+calibration_speed=95
 tractive_effort=48
 copyright=James/jamespetts
 intro_year=1890
@@ -23,13 +27,22 @@ length=5
 # http://www.steamlocomotive.com/locobase.php?country=Great_Britain&wheel=2-4-2&railroad=lnw
 weight=51.3
 axle_load=15
-cost=8500000
-runningcost=100
-fixed_cost=23083
+cost=6384885
+upgrade_cost=2234609
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=246877
+max_overhaul_cost=740429
+overhauls_before_max_cost=2
+max_distance_between_overhauls=130000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard

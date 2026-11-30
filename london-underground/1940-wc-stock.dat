@@ -5,6 +5,9 @@ engine_type=electric
 speed=60
 gear=80
 power=283
+# Fuel: 3329 Wh per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3329
+calibration_speed=60
 tractive_effort=50
 length=7
 copyright=James
@@ -20,9 +23,15 @@ overcrowded_capacity=60
 
 weight=24
 axles=4
-cost=700000
-runningcost=57
-fixed_cost=6583
+cost=3998880
+upgrade_cost=1399507
+runningcost=13
+fixed_cost=6649
+initial_overhaul_cost=371022
+max_overhaul_cost=530089
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 
 can_lead_from_rear=1
@@ -42,6 +51,9 @@ Constraint[Prev][0]=1940TubeStockRear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=1940TubeStockMiddle
+
+driver[0]=1
+multiple_working_type=20
 
 liverytype[0]=SR-Malachite-Green
 liverytype[1]=BR-Blue
@@ -92,9 +104,15 @@ overcrowded_capacity=80
 
 weight=16
 axles=4
-cost=300000
-runningcost=0
-fixed_cost=357
+cost=2918920
+upgrade_cost=1021622
+runningcost=13
+fixed_cost=6649
+initial_overhaul_cost=371022
+max_overhaul_cost=530089
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -114,6 +132,7 @@ Constraint[Prev][1]=1940TubeStockMiddle
 
 Constraint[Next][0]=1940TubeStockMiddle
 Constraint[Next][1]=1940TubeStockRear
+
 
 liverytype[0]=SR-Malachite-Green
 liverytype[1]=BR-Blue
@@ -152,6 +171,9 @@ engine_type=electric
 speed=60
 gear=80
 power=283
+# Fuel: 3329 Wh per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3329
+calibration_speed=60
 tractive_effort=50
 length=7
 copyright=James
@@ -167,9 +189,15 @@ overcrowded_capacity=60
 
 weight=24
 axles=4
-cost=700000
-runningcost=57
-fixed_cost=6583
+cost=3998880
+upgrade_cost=1399507
+runningcost=13
+fixed_cost=6649
+initial_overhaul_cost=371022
+max_overhaul_cost=530089
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 
 can_lead_from_rear=1
@@ -189,6 +217,10 @@ Constraint[Prev][0]=1940TubeStockMiddle
 
 Constraint[Next][0]=1940TubeStockFront
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=20
 
 liverytype[0]=SR-Malachite-Green
 liverytype[1]=BR-Blue

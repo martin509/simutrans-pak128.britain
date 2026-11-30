@@ -8,6 +8,9 @@ smoke=Diesel
 speed=60
 power=134
 # Guessed value
+# Fuel: 535 mL per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=535
+calibration_speed=60
 tractive_effort=45
 copyright=James
 # See Ffestiniog illustrated stock list p. 28
@@ -24,13 +27,21 @@ rolling_resistance=18
 # No information - guessed
 weight=19
 axles=2
-cost=8993590
-runningcost=136
-fixed_cost=19368
+cost=4396547
+upgrade_cost=1538792
+runningcost=27
+fixed_cost=11608
+initial_overhaul_cost=2391657
+max_overhaul_cost=2391657
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 sound=video47-ng-diesel.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
 
 EmptyImage[W]=./images/hibberd-planet_E.0.0
 EmptyImage[NW]=./images/hibberd-planet_SE.0.0

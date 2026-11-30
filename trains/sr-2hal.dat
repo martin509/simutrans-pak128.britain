@@ -4,6 +4,9 @@ engine_type=electric
 speed=120
 gear=80
 power=410
+# Fuel: 2412 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2412
+calibration_speed=120
 tractive_effort=31
 copyright=Kieron/JamesPetts
 intro_year=1938
@@ -19,9 +22,15 @@ length=11
 
 weight=43
 axles=4
-cost=1400000
-runningcost=164
-fixed_cost=10972
+cost=5793430
+upgrade_cost=2027700
+runningcost=14
+fixed_cost=6313
+initial_overhaul_cost=352249
+max_overhaul_cost=503241
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -51,6 +60,9 @@ Constraint[Prev][14]=SR-5-BEL-driving-motor-rear
 Constraint[Prev][15]=none
 
 Constraint[Next][0]=sr-2hal-rear
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=SR-Malachite-Green
 liverytype[1]=BR-Early
@@ -116,9 +128,15 @@ length=11
 
 weight=31
 axles=4
-cost=1400000
-runningcost=0
-fixed_cost=1667
+cost=0
+upgrade_cost=0
+runningcost=14
+fixed_cost=6313
+initial_overhaul_cost=352249
+max_overhaul_cost=503241
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -149,6 +167,12 @@ Constraint[Next][12]=lswr-48ft-augmentation-trailer-front
 Constraint[Next][13]=lswr-56ft-augmentation-trailer-front
 Constraint[Next][14]=SR-5-BEL-driving-motor-front
 Constraint[Next][15]=none
+
+
+staff[2]=1
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=SR-Malachite-Green
 liverytype[1]=BR-Early

@@ -17,10 +17,16 @@ length=11
 
 weight=34
 axles=4
-cost=724000
-upgrade_price=14480
-runningcost=0
-fixed_cost=862
+cost=6768422
+upgrade_cost=2368847
+upgrade_price=2368847
+runningcost=5
+fixed_cost=4471
+initial_overhaul_cost=57127
+max_overhaul_cost=81754
+overhauls_before_max_cost=3
+max_distance_between_overhauls=176000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -101,6 +107,8 @@ Constraint[Prev][27]=BR-Mk1-PFK
 Constraint[Prev][28]=BR-Mk1-PSP
 Constraint[Prev][29]=BR-Mk1-PFP
 Constraint[Prev][30]=pullman-1951-kitchen-first
+
+staff[3]=1
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised

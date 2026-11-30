@@ -25,9 +25,15 @@ rolling_resistance=13
 
 weight=29.8
 axles=4
-cost=1921000
-runningcost=0
-fixed_cost=4002
+cost=8879895
+upgrade_cost=3107862
+runningcost=34
+fixed_cost=17702
+initial_overhaul_cost=987911
+max_overhaul_cost=1411215
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-319.wav
 
 can_lead_from_rear=1
@@ -45,6 +51,10 @@ Constraint[Prev][0]=BR-321(rear)
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-321(pantograph)
+
+
+driver[0]=1
+multiple_working_type=34
 
 liverytype[0]=NSE-Standard
 # For contemporary First Great Eastern
@@ -112,9 +122,15 @@ rolling_resistance=13
 
 weight=29.8
 axles=4
-cost=1921000
-runningcost=0
-fixed_cost=4002
+cost=8879895
+upgrade_cost=3107862
+runningcost=34
+fixed_cost=17702
+initial_overhaul_cost=987911
+max_overhaul_cost=1411215
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-319.wav
 
 can_lead_from_rear=1
@@ -132,6 +148,10 @@ Constraint[Prev][0]=BR-321(rear)
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-321(pantograph)
+
+
+driver[0]=1
+multiple_working_type=34
 
 liverytype[0]=NSE-Standard
 # For contemporary First Great Eastern
@@ -182,6 +202,9 @@ name=BR-321(pantograph)
 engine_type=electric
 speed=160
 power=1072
+# Fuel: 5154 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=5154
+calibration_speed=160
 tractive_effort=97
 gear=80
 copyright=Kieron/Rollmaterial
@@ -202,9 +225,15 @@ rolling_resistance=13
 
 weight=51.6
 axles=4
-cost=1921000
-runningcost=0
-fixed_cost=4002
+cost=27929581
+upgrade_cost=9775353
+runningcost=34
+fixed_cost=17702
+initial_overhaul_cost=987911
+max_overhaul_cost=1411215
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -221,6 +250,7 @@ Constraint[Prev][0]=BR-321(front)
 Constraint[Prev][1]=BR-321(front-composite)
 
 Constraint[Next][0]=BR-321(trailer)
+
 
 liverytype[0]=NSE-Standard
 # For contemporary First Great Eastern
@@ -289,9 +319,15 @@ rolling_resistance=13
 
 weight=29.2
 axles=4
-cost=2021000
-runningcost=107
-fixed_cost=11053
+cost=8879895
+upgrade_cost=3107862
+runningcost=34
+fixed_cost=17702
+initial_overhaul_cost=987911
+max_overhaul_cost=1411215
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -307,6 +343,7 @@ comfort[3]=145
 Constraint[Prev][0]=BR-321(pantograph)
 
 Constraint[Next][0]=BR-321(rear)
+
 
 liverytype[0]=NSE-Standard
 # For contemporary First Great Eastern
@@ -375,9 +412,15 @@ rolling_resistance=13
 
 weight=29.8
 axles=4
-cost=1921000
-runningcost=0
-fixed_cost=4002
+cost=8879895
+upgrade_cost=3107862
+runningcost=34
+fixed_cost=17702
+initial_overhaul_cost=987911
+max_overhaul_cost=1411215
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-319.wav
 
 can_lead_from_rear=1
@@ -396,6 +439,10 @@ Constraint[Prev][0]=BR-321(trailer)
 Constraint[Next][0]=BR-321(front)
 Constraint[Next][1]=BR-321(front-composite)
 Constraint[Next][2]=none
+
+
+driver[0]=1
+multiple_working_type=34
 
 liverytype[0]=NSE-Standard
 # For contemporary First Great Eastern

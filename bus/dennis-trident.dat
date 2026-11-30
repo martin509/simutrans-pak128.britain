@@ -14,15 +14,24 @@ overcrowded_capacity=17
 speed=80
 # 250hp: https://en.wikipedia.org/wiki/Dennis_Trident_2
 power=187
+# Fuel: 350 mL per km at 80 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=350
+calibration_speed=80
 tractive_effort=33
 gear=50
 # Guessed
 weight=15.2
 axles=2
-length=7
-cost=5000000
-runningcost=48
-fixed_cost=8271
+length=6
+cost=3899967
+upgrade_cost=1949984
+runningcost=15
+fixed_cost=1098
+initial_overhaul_cost=214175
+max_overhaul_cost=342761
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1997
 intro_month=4
 retire_year=2005
@@ -37,6 +46,8 @@ max_loading_time=193
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=London-Buses
 liverytype[1]=Metroline-blue-skirt

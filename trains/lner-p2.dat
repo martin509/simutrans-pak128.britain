@@ -9,6 +9,11 @@ speed=135
 # Recorded at 57mph on an upward gradient of 1/178 with a load of 651 tons (presumably
 # 815 tons gross). 540kW for this speed with this load as if on the level, +113kW
 power=653
+# Fuel: 20370 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNER P2 Class; coal range at full bunker about 398 km.
+fuel_per_km=20370
+calibration_speed=135
+range=398
 tractive_effort=200
 copyright=James
 intro_year=1934
@@ -25,15 +30,24 @@ way_wear_factor=147125
 weight=107
 # http://en.wikipedia.org/wiki/LNER_Class_P2
 axle_load=20
-cost=15206000
+cost=15410120
+upgrade_cost=5393542
 # These were noted as unreliable: http://www.lner.info/locos/P/p2.shtml
-runningcost=376
-fixed_cost=71679
+runningcost=26
+fixed_cost=8517
+initial_overhaul_cost=337916
+max_overhaul_cost=1013749
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 increase_maintenance_after_years=13
 years_before_maintenance_max_reached=10
 
 Constraint[Next][0]=LNER-P2-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNER-Standard
 liverytype[1]=WW2-Austerity
@@ -85,8 +99,14 @@ length=4
 weight=57
 axles=4
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=13
 years_before_maintenance_max_reached=10

@@ -8,6 +8,11 @@ power=445
 # http://en.wikipedia.org/wiki/GWR_2900_Class
 # The higher figure is presumed to be the 
 # tractive effort of the class as superheated.
+# Fuel: 11070 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 2900 'Saint' (s'heated); coal range at full bunker about 642 km.
+fuel_per_km=11070
+calibration_speed=150
+range=642
 tractive_effort=108
 copyright=Kieron/JamesPetts
 intro_year=1910
@@ -22,9 +27,15 @@ length=6
 weight=69
 # Ahrons p. 334
 axle_load=18
-cost=9793020
-runningcost=155
-fixed_cost=48961
+cost=9546038
+upgrade_cost=3102412
+runningcost=17
+fixed_cost=5677
+initial_overhaul_cost=427745
+max_overhaul_cost=1283840
+overhauls_before_max_cost=2
+max_distance_between_overhauls=210000
+overhaul_month_tenths=15
 sound=keithpeter-gwr-hall.wav
 increase_maintenance_after_years=27
 years_before_maintenance_max_reached=10
@@ -32,6 +43,9 @@ years_before_maintenance_max_reached=10
 Constraint[Next][0]=GWR-Saint-Tender
 
 upgrade[0]=GWR-Hall
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

@@ -6,14 +6,23 @@ engine_type=diesel
 smoke=Diesel
 speed=45
 power=300
+# Fuel: 1310 mL per km at 45 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=1310
+calibration_speed=45
 freight=Passagiere
 payload[0]=0
 payload[1]=51
 weight=20
 length=10
-cost=40000000
-runningcost=19
-fixed_cost=216667
+cost=2741766
+upgrade_cost=988113
+runningcost=0
+fixed_cost=1485
+initial_overhaul_cost=54906
+max_overhaul_cost=137266
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1988
 intro_month=4
 retire_year=1997
@@ -31,6 +40,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=1
+staff[8]=1
+staff[9]=1
 
 EmptyImage[E]=./images/thamesline-riverbus.1.0
 EmptyImage[SE]=./images/thamesline-riverbus.1.1

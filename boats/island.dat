@@ -5,14 +5,23 @@ waytype=water
 engine_type=diesel
 speed=16
 power=100
+# Fuel: 1004 mL per km at 16 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=1004
+calibration_speed=16
 freight=Passagiere
 payload[0]=0
 payload[1]=50
 weight=69
 length=13
-cost=62000000
-runningcost=14
-fixed_cost=225833
+cost=7931990
+upgrade_cost=11955257
+runningcost=0
+fixed_cost=12952
+initial_overhaul_cost=478210
+max_overhaul_cost=1195425
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1973
 intro_month=5
 retire_year=1986
@@ -40,6 +49,9 @@ Constraint[Next][5]=CarferryAddLivestock0
 Constraint[Next][6]=CarferryAddCar0
 Constraint[Next][7]=ferry-mail
 Constraint[Next][8]=none
+
+staff[7]=3
+staff[8]=1
 
 EmptyImage[E]=./images/island.0.0,-16,-8
 EmptyImage[SE]=./images/island.0.1

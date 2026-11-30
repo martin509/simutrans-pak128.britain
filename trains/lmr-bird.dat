@@ -7,6 +7,10 @@ speed=85
 power=48
 # Calculated from data from Ahrons, p. 50
 # Loss factor set at 0.5. Assuming boiler pressure of 60psi.
+# Fuel: 6350 g of coke per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMR Bird.
+fuel_per_km=6350
+calibration_speed=85
 tractive_effort=6
 copyright=James/jamespetts
 intro_year=1842
@@ -24,14 +28,23 @@ way_wear_factor=28133
 # Weight taken from Ahrons, p. 50
 weight=16
 axles=3
-cost=7557600
-runningcost=88
-fixed_cost=26497
+cost=2343614
+upgrade_cost=820164
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493956
+max_overhaul_cost=1480655
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 years_before_maintenance_max_reached=70
 increase_maintenance_after_years=25
 
 Constraint[Next][0]=LMR-Patentee-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./carriages/lmr-bird_E.0.0
 EmptyImage[SE]=./carriages/lmr-bird_SE.0.0

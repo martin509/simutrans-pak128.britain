@@ -4,6 +4,9 @@ engine_type=electric
 speed=140
 gear=80
 power=5040
+# Fuel: 28421 Wh per km at 140 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=28421
+calibration_speed=140
 tractive_effort=360
 copyright=Kieron
 intro_year=1994
@@ -19,9 +22,15 @@ rolling_resistance=13
 
 weight=126
 axles=6
-cost=8800000
-runningcost=505
-fixed_cost=14583
+cost=110579822
+upgrade_cost=38702938
+runningcost=27
+fixed_cost=26721
+initial_overhaul_cost=4783314
+max_overhaul_cost=4783314
+overhauls_before_max_cost=0
+max_distance_between_overhauls=1050000
+overhaul_month_tenths=8
 sound=video47-class-92.wav
 
 can_lead_from_rear=0
@@ -30,6 +39,9 @@ bidirectional=1
 # Within type only
 Constraint[Prev][0]=BR-Class92
 Constraint[Prev][1]=none
+
+driver[0]=1
+multiple_working_type=69
 
 EmptyImage[E]=./locomotives/br-cl92-rf_E.0.0
 EmptyImage[SE]=./locomotives/br-cl92-rf_SE.0.0

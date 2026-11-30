@@ -4,6 +4,9 @@ engine_type=electric
 speed=60
 gear=80
 power=150
+# Fuel: 1875 Wh per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1875
+calibration_speed=60
 tractive_effort=28
 length=8
 copyright=James
@@ -19,9 +22,15 @@ overcrowded_capacity=80
 
 weight=27
 axles=4
-cost=1050000
-runningcost=90
-fixed_cost=6875
+cost=1332287
+upgrade_cost=466300
+runningcost=6
+fixed_cost=3389
+initial_overhaul_cost=189144
+max_overhaul_cost=270091
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 
 can_lead_from_rear=1
@@ -41,6 +50,9 @@ Constraint[Prev][0]=1914TubeStockRear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=1906TubeStockTrailer
+
+driver[0]=1
+multiple_working_type=20
 
 liverytype[0]=UERL
 liverytype[1]=LT
@@ -69,6 +81,9 @@ engine_type=electric
 speed=60
 gear=80
 power=150
+# Fuel: 1875 Wh per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1875
+calibration_speed=60
 tractive_effort=28
 length=8
 copyright=James
@@ -84,9 +99,15 @@ overcrowded_capacity=80
 
 weight=27
 axles=4
-cost=1050000
-runningcost=90
-fixed_cost=6875
+cost=1332287
+upgrade_cost=466300
+runningcost=6
+fixed_cost=3389
+initial_overhaul_cost=189144
+max_overhaul_cost=270091
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 
 can_lead_from_rear=1
@@ -106,6 +127,10 @@ Constraint[Prev][0]=1906TubeStockTrailer
 
 Constraint[Next][0]=1914TubeStockFront
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=20
 
 liverytype[0]=UERL
 liverytype[1]=LT

@@ -5,6 +5,9 @@ smoke=Steam
 speed=8
 power=100
 #gear=1200
+# Fuel: 8611 g per km at 8 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=8611
+calibration_speed=8
 copyright=Jamespetts
 intro_year=1850
 intro_month=2
@@ -15,9 +18,15 @@ waytype=water
 length=8
 
 weight=10
-cost=480000
-runningcost=107
-fixed_cost=16200
+cost=2519234
+upgrade_cost=4037233
+runningcost=0
+fixed_cost=1364
+initial_overhaul_cost=50465
+max_overhaul_cost=125962
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 
 
 way_constraint_permissive[4]=4  # Waterway
@@ -38,6 +47,9 @@ Constraint[Next][9]=WoodenHullDumbBargeCool
 Constraint[Next][10]=WoodenHullDumbBargeOil
 Constraint[Next][11]=WoodenHullDumbBargeLivestock
 Constraint[Prev][0]=none
+
+staff[7]=3
+staff[8]=2
 
 EmptyImage[E]=./images/steam-barge-tug.1.4
 EmptyImage[SE]=./images/steam-barge-tug.1.5

@@ -21,9 +21,15 @@ rolling_resistance=17
 
 weight=33
 axles=6
-cost=902000
-runningcost=0
-fixed_cost=19074
+cost=4325896
+upgrade_cost=1513963
+runningcost=2
+fixed_cost=859
+initial_overhaul_cost=71055
+max_overhaul_cost=101335
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=145
@@ -162,6 +168,8 @@ Constraint[Prev][60]=LMS-cor-composite
 Constraint[Prev][61]=MR-54ft-clerestory-cor-composite-d593
 Constraint[Prev][62]=MR-54ft-clerestory-cor-first-d600
 Constraint[Prev][63]=MR-54ft-eliptical-cor-brake-composite-front-d1046
+
+staff[3]=3
 
 liverytype[0]=MR-Standard
 

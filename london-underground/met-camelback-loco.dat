@@ -6,6 +6,9 @@ engine_type=electric
 speed=80
 gear=80
 power=640
+# Fuel: 6000 Wh per km at 80 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=6000
+calibration_speed=80
 tractive_effort=65
 copyright=James
 intro_year=1906
@@ -19,9 +22,15 @@ length=5
 
 weight=50
 axles=4
-cost=884000
-runningcost=384
-fixed_cost=10921
+cost=6536281
+upgrade_cost=2287698
+runningcost=8
+fixed_cost=2207
+initial_overhaul_cost=618100
+max_overhaul_cost=618100
+overhauls_before_max_cost=0
+max_distance_between_overhauls=280000
+overhaul_month_tenths=8
 sound=x24tohayes-epb.wav
 
 bidirectional=1
@@ -29,6 +38,8 @@ way_constraint_permissive[3]=3
 is_tall=0
 
 Constraint[Prev][0]=MetCamelbackLoco
+
+driver[0]=1
 
 EmptyImage[E]=./images/met-camelback-loco.1.4
 EmptyImage[SE]=./images/met-camelback-loco.1.5

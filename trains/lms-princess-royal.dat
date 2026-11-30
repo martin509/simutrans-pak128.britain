@@ -5,6 +5,11 @@ smoke=Steam
 speed=155
 # Extrapolated
 power=606
+# Fuel: 12760 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS 'Princess Royal'; coal range at full bunker about 717 km.
+fuel_per_km=12760
+calibration_speed=155
+range=717
 tractive_effort=179
 copyright=James
 intro_year=1933
@@ -20,9 +25,15 @@ weight=106.2
 axle_load=21
 # Four cylinder
 way_wear_factor=139388
-cost=9849600
-runningcost=389
-fixed_cost=60520
+cost=15749247
+upgrade_cost=5512237
+runningcost=26
+fixed_cost=8383
+initial_overhaul_cost=655041
+max_overhaul_cost=1964921
+overhauls_before_max_cost=2
+max_distance_between_overhauls=273278
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 increase_maintenance_after_years=6
 years_before_maintenance_max_reached=10
@@ -30,6 +41,9 @@ years_before_maintenance_max_reached=10
 Constraint[Next][0]=LMS-Princess-Royal-Tender
 
 # TODO: Add BR passenger express blue livery.
+driver[0]=1
+staff[1]=1
+
 liverytype[0]=LMS-Standard
 liverytype[1]=WW2-Austerity
 liverytype[2]=BR-Early

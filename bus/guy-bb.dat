@@ -10,15 +10,24 @@ overcrowded_capacity=0
 speed=55
 # Guessed
 power=43
+# Fuel: 425 mL per km at 55 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=425
+calibration_speed=55
 tractive_effort=4
 gear=50
 # Guessed
 weight=5.8
 axles=2
-length=5
-cost=385000
-runningcost=43
-fixed_cost=9200
+length=4
+cost=1624986
+upgrade_cost=812493
+runningcost=37
+fixed_cost=2691
+initial_overhaul_cost=108602
+max_overhaul_cost=108602
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1927
 intro_month=4
 retire_year=1930
@@ -32,6 +41,9 @@ max_loading_time=233
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Private

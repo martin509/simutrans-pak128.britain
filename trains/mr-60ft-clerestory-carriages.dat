@@ -19,9 +19,15 @@ rolling_resistance=17
 
 weight=31.5
 axles=6
-cost=650000
-runningcost=0
-fixed_cost=774
+cost=3070316
+upgrade_cost=1074712
+runningcost=2
+fixed_cost=797
+initial_overhaul_cost=65807
+max_overhaul_cost=94068
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -219,9 +225,15 @@ rolling_resistance=17
 
 weight=31.5
 axles=6
-cost=662300
-runningcost=0
-fixed_cost=775
+cost=3070316
+upgrade_cost=1074712
+runningcost=2
+fixed_cost=797
+initial_overhaul_cost=65807
+max_overhaul_cost=94068
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -419,9 +431,15 @@ rolling_resistance=17
 
 weight=31.5
 axles=6
-cost=650000
-runningcost=0
-fixed_cost=5574
+cost=3070316
+upgrade_cost=1074712
+runningcost=2
+fixed_cost=797
+initial_overhaul_cost=65807
+max_overhaul_cost=94068
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -510,6 +528,8 @@ Constraint[Next][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Next][74]=pullman-vestibule-kitchen
 Constraint[Next][75]=none
 
+staff[2]=1
+
 liverytype[0]=MR-Standard
 
 EmptyImage[E][0]=./carriages/mr-60ft-clerestory-brake-3rd-d496-front_E.0.0
@@ -544,9 +564,15 @@ rolling_resistance=17
 
 weight=32
 axles=6
-cost=650000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5574
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=240000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -634,6 +660,8 @@ Constraint[Prev][72]=pullman-vestibule-12-wheel-kitchen
 Constraint[Prev][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Prev][74]=pullman-vestibule-kitchen
 
+staff[2]=1
+
 liverytype[0]=MR-Standard
 
 EmptyImage[E][0]=./carriages/mr-60ft-clerestory-brake-3rd-d496-rear_E.0.0
@@ -674,9 +702,15 @@ rolling_resistance=17
 
 weight=42
 axles=6
-cost=873000
-runningcost=0
-fixed_cost=19039
+cost=4380398
+upgrade_cost=1533139
+runningcost=2
+fixed_cost=797
+initial_overhaul_cost=65807
+max_overhaul_cost=94068
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=95
@@ -767,6 +801,8 @@ Constraint[Prev][74]=pullman-vestibule-kitchen
 
 Constraint[Next][0]=MR-31ft-clerestory-kitchen-car-d532
 
+staff[3]=3
+
 liverytype[0]=MR-Standard
 
 EmptyImage[E][0]=./carriages/mr-60ft-clerestory-dining-d448_E.0.0
@@ -800,9 +836,15 @@ rolling_resistance=17
 
 weight=32.4
 axles=6
-cost=895000
-runningcost=0
-fixed_cost=19065
+cost=4594372
+upgrade_cost=1608030
+runningcost=2
+fixed_cost=797
+initial_overhaul_cost=65807
+max_overhaul_cost=94068
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 comfort[0]=0
 comfort[1]=142
@@ -963,6 +1005,8 @@ Constraint[Prev][71]=pullman-open-platform-kitchen
 Constraint[Prev][72]=pullman-vestibule-12-wheel-kitchen
 Constraint[Prev][73]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Prev][74]=pullman-vestibule-kitchen
+
+staff[3]=3
 
 liverytype[0]=MR-Standard
 

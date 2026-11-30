@@ -6,6 +6,9 @@ gear=80
 # http://www.britishtramsonline.co.uk/blackpoolfleet.doc
 # 57 electric horse power is 42.5KW, unlike the source states.
 power=85
+# Fuel: 1429 Wh per km at 70 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1429
+calibration_speed=70
 tractive_effort=40
 copyright=James
 intro_year=1958
@@ -22,10 +25,16 @@ length=6
 
 weight=13
 axles=4
-cost=352000
-upgrade_price=12500
-runningcost=17
-fixed_cost=6293
+cost=7547608
+upgrade_cost=2083212
+upgrade_price=2083212
+runningcost=22
+fixed_cost=4542
+initial_overhaul_cost=163508
+max_overhaul_cost=348211
+overhauls_before_max_cost=2
+max_distance_between_overhauls=144000
+overhaul_month_tenths=5
 sound=tom-tait-tram.wav
 
 can_lead_from_rear=1
@@ -42,6 +51,9 @@ Constraint[Prev][0]=none
 
 Constraint[Next][0]=Blackpool-ProgressTwin-Trailer
 Constraint[Next][1]=none
+
+driver[5]=1
+staff[6]=1
 
 EmptyImage[E]=./images/blackpool-progress-twin-power_E.0.0
 EmptyImage[SE]=./images/blackpool-progress-twin-power_SE.0.0

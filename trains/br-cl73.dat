@@ -4,6 +4,9 @@ engine_type=electric
 speed=145
 gear=80
 power=1059
+# Fuel: 5155 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=5155
+calibration_speed=145
 tractive_effort=178
 copyright=Kieron
 intro_year=1962
@@ -18,9 +21,15 @@ rolling_resistance=13
 
 weight=77
 axles=4
-cost=5040000
-runningcost=159
-fixed_cost=13500
+cost=27626788
+upgrade_cost=9669376
+runningcost=12
+fixed_cost=8657
+initial_overhaul_cost=2341394
+max_overhaul_cost=2341394
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=8
 sound=antman09ful1-class-71.wav
 increase_maintenance_after_years=22
 
@@ -31,9 +40,14 @@ way_constraint_permissive[0]=0
 # SR EMU
 Constraint[Prev][0]=BR-Class33
 Constraint[Prev][1]=BR-Class73
-Constraint[Prev][2]=none
+Constraint[Prev][2]=BR-491[TC]Front
+Constraint[Prev][3]=BR-491[TC]Rear
+Constraint[Prev][4]=none
 # Also Mark I electric units.
 # Blue star in diesel mode.
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

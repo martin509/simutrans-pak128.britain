@@ -7,6 +7,10 @@ speed=85
 power=149
 # Calculated from data in http://www.steamindex.com/locotype/lbscrloc.htm  
 # with loss factor of 0.75
+# Fuel: 10780 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR Crystal Palace tank.
+fuel_per_km=10780
+calibration_speed=85
 tractive_effort=37
 copyright=James/jamespetts
 intro_year=1863
@@ -24,13 +28,22 @@ way_wear_factor=61425
 # Axle load must be 14, as anything higher would not work on contemporary track.
 axle_load=14
 weight=39
-cost=7310000
-runningcost=150
-fixed_cost=30092
+cost=5296850
+upgrade_cost=1853898
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Craven
 liverytype[1]=LBSCR-Stroudley

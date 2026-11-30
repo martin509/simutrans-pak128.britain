@@ -7,6 +7,10 @@ speed=10
 # https://ia600309.us.archive.org/17/items/evolutionofsteam00nokerich/evolutionofsteam00nokerich.pdf
 power=8
 # http://www.steamlocomotive.com/locobase.php?country=Great_Britain&wheel=0-4-0&railroad=wylam
+# Fuel: 17540 g of coke per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for Puffing Billy.
+fuel_per_km=17540
+calibration_speed=10
 tractive_effort=1
 copyright=James
 intro_year=1813
@@ -25,14 +29,23 @@ way_wear_factor=21044
 # http://www.steamlocomotive.com/locobase.php?country=Great_Britain&wheel=0-4-0&railroad=wylam
 weight=9.1
 axles=2
-cost=924000
-runningcost=40
-fixed_cost=17283
+cost=1443311
+upgrade_cost=505058
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=118897
+max_overhaul_cost=355882
+overhauls_before_max_cost=2
+max_distance_between_overhauls=62500
+overhaul_month_tenths=15
 
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=42
 
 Constraint[Next][0]=PuffingBilly-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/puffing-billy_E.0.0
 EmptyImage[SE]=./locomotives/puffing-billy_SE.0.0

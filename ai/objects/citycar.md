@@ -7,8 +7,8 @@ verified: none
 **Covers**: `Obj=citycar` objects in `New/citycars/` — the private cars that appear on
 Simutrans-Extended city roads. Parent: [object-types](../object-types.md). Pipeline:
 [photo-to-pak-pipeline](../graphics/photo-to-pak-pipeline.md). Child docs: the wealth-class
-calibration ([citycar-wealth-classes](citycar-wealth-classes.md)), the missing-asset work
-register and build order ([citycar-asset-gaps](citycar-asset-gaps.md)), the parc-anchor research
+calibration ([citycar-wealth-classes](citycar-wealth-classes.md)), the current coverage audit
+and remaining gaps ([citycar-asset-gaps](citycar-asset-gaps.md)), the parc-anchor research
 ([citycar-parc-anchors](citycar-parc-anchors.md)), and the batch production method for adding
 them ([car-batch-production](../graphics/car-batch-production.md)).
 
@@ -88,8 +88,9 @@ Method:
 | `copyright` | Holder of the images (`JamesPetts` for this pakset) | — |
 | `DistributionWeight` | Spawn frequency relative to other citycars | **unverified; do not omit** |
 | `intro_year` / `intro_month` | Year/month the colour is first seen on roads | — |
-| `retire_year` / `retire_month` | Year/month it is last seen regularly (early retires mean rare sights from that date) | — |
+| `retire_year` / `retire_month` | Year/month it is last seen regularly (early retires mean rare sights from that date). Models still in production in 2026 with no announced end have the fields commented out, not deleted | omitted → open-ended |
 | `speed` | Top speed in **km/h** (the engine reads it with `kmh_to_speed`; the tree's values are a game-balance figure, not always the model's real top speed) | — |
+| `length` | Vehicle length in carunits (16 to a tile), e.g. `2` for a family car; set from the model's real length at 1.875 m per carunit ([road-vehicle-lengths](road-vehicle-lengths.md)) | omitted → 4 (a quarter tile) |
 | `maximum_comfortable_journey_minutes` | Maximum comfortable journey time for private-car travel, in whole minutes (the `_tenths` form gives tenths of a minute) | omitted/0 → engine default 180 minutes |
 | `maximum_tolerable_journey_minutes` | Maximum tolerable journey time, same units (`_tenths` form available) | omitted/0 → three times the comfortable time |
 | `class` | Comma-separated passenger wealth class indices the car is available to (0 = Very low … 4 = Very high in this pakset), e.g. `class=1,2` | omitted → available to **all** classes; an empty `class=` is a fatal makeobj error |
@@ -100,6 +101,29 @@ stored in tenths of minutes. `class` indices must exist in the pakset (five pass
 classes); the engine keeps per-class car pools and validates indices at load.
 `[CODE simutrans-extended ex-15 @ 8517e6c9f]`
 
+### Retirement policy (2026-11-20)
+
+1. **A model still in production in 2026 with no announced end of production has no retire
+   date.** Comment out `retire_year` and `retire_month`; do not delete them. The engine treats
+   the model as open-ended. Revisit when an end is announced.
+2. **A model that is out of production has a road-presence retirement date**, not its production
+   end. The date is an estimate of when that colour stops being a regular sight, normally
+   15–22 years after the colour's introduction, and is staggered across colourways. A future
+   date is normal for a recently withdrawn model. Two documented exceptions: the Mondeo Mk4
+   dates follow the Mk5 stand-in to 2022 (2030–34), and the Range Rover dates follow the
+   classic's 1996 production end rather than the 1970 introduction (1998–2005).
+3. **A model with an announced end of production** is treated as out of production from that
+   date and gets the same road-tail treatment.
+4. The policy note is written at the top of each affected `.dat` file as
+   `# Retire policy 2026-11-20: ...`, and the body header's date sentence is kept in step.
+
+The 2026-11-20 pass applied this to 47 models: 36 current-production models had their retire
+fields commented out, and 11 out-of-production or open-ended models had road-tail dates set or
+corrected, including the Ford Ka, Ford Focus, New Mini, Qashqai J10, Mondeo Mk4, Galaxy Mk3 and
+Range Rover. The other citycar files changed on the same date only for the comfort
+recalibration. The Hyundai i10 Mk3 is treated as current in 2026: its header originally read
+2020–2026 and was changed to 2020–present. Confirm that when Hyundai announces the model's end.
+
 Other conventions shared by all `citycar` objects:
 
 - Source folder: `New/citycars/`; images under `New/citycars/images/`; compile target
@@ -108,6 +132,11 @@ Other conventions shared by all `citycar` objects:
 - All views are supplied as separate files (8 views), compiled into one `.pak` per folder.
 - The per-view image offset table used by every citycar in this pakset is
   `E: -33,14; SE: -13,0; S: 0,0; SW: -8,10; W: 4,5; NW: 12,10; N: 0,33; NE: 0,24`.
+- `length` is set on every object (2026-11-23 pass). Most cars are `3`, small cars and the
+  Mini class `2`, large saloons and estates `3`–`4`, and the horse-drawn carriages `4`–`5`
+  because their sprites include the horse. The value is measured from the `E`-view sprite's
+  extent along the 2:1 axis, not from the real vehicle length. Method, calibration and the
+  road-vehicle counterpart: [road-vehicle-lengths](road-vehicle-lengths.md).
 
 ## DistributionWeight method
 
@@ -214,7 +243,7 @@ as the Austin and Morris 1100/1300), whose shell did not change enough across Mk
 read at pak scale. Period BMC paint names and codes from the 1966 and 1970 Austin-Morris
 colour charts; the pre-1994 colour shares are era-adjusted from the 1994–96 measured base,
 with the adjustment stated in the `.dat` header (the same method as the VauxhallNova's
-1980s adjustment). Comfort 70/285 reflects the Hydrolastic suspension. The slim chrome
+1980s adjustment). Comfort 70/435 reflects the Hydrolastic suspension. The slim chrome
 bumper was applied as a post-build edit in the 4.5 session (bumper bars scaled down and the
 material set to chrome) without changing `car_builder.py`'s builder code.
 
@@ -223,7 +252,7 @@ material set to chrome) without changing `car_builder.py`'s builder code.
 `New/citycars/bsa-m21-combo.dat` (2026-11-15): the first non-car citycar, a BSA M21 600 cc
 motorcycle with a Watsonian Maxstoke sidecar. Three colourways — Black 140, Maroon 60, BSA
 Light Green 40 — total 240 against the Morris Minor anchor's 500, classes 0–1, 72 km/h,
-comfort 25/190, road presence 1946–66 staggered by colour. Sources and reasoning are in the
+comfort 25/338, road presence 1946-66 staggered by colour. Sources and reasoning are in the
 `.dat` header.
 
 Conventions it establishes:
@@ -249,11 +278,12 @@ at a 9 x 6 px sprite only the outline is judged.
 
 ## Comfort calibration
 
-The method is canonical in [comfort-calibration](../comfort-calibration.md): the Mini (40/240)
-and Sierra (120/360) anchors, the line `tolerable ≈ 180 + 1.5 × comfortable`, and the rule that
-the Mini is a low-end anchor rather than a floor. The private-car method and the outfit penalty
-are in [private cars](../comfort/private-cars.md); the per-model values and their notes are in
-the [register](../comfort/comfort-table.md#private-cars). Every colourway of a model shares the
+The method is canonical in [comfort-calibration](../comfort-calibration.md): the Mini (40/390)
+and Sierra (120/510) anchors, the line `tolerable ≈ 330 + 1.5 × comfortable` capped at 600, and
+the rule that the Mini is a low-end anchor rather than a floor. The private-car method, the
+outfit penalty and the separate horse-drawn line are in
+[private cars](../comfort/private-cars.md); the per-model values and their notes are in the
+[register](../comfort/comfort-table.md#private-cars). Every colourway of a model shares the
 model's values.
 
 ## The Fiesta family example (in tree)
@@ -263,6 +293,28 @@ A second family run (2026-11-15): `FordFiestaMk1`–`Mk7` in `New/citycars/ford-
 dimensions, paint names, share years and sources are recorded in the `.dat` header comments.
 Colourway weights total 500 per generation (the anchor convention), provisional pending the
 central rebase. Built with `car_builder.py` and the Stage B car scripts.
+
+## Bulk gap-fill lessons (2026-11-23)
+
+The 36-model gap-fill programme produced four rules worth carrying into the next batch.
+
+1. **The photograph governs body style, not the brief.** Three cars had a plausible generic
+   description that the surviving car contradicted: the Rover 6 is open and windscreen-free, the
+   Napier 8 (AP 3575) is a double phaeton rather than a two-seater, and the Jaguar 1½ Litre is
+   the later body without the exposed wing-mounted spare. In each case the builder stopped at the
+   reference check and the model followed the photographs, with the other body recorded as not
+   represented. Builders must keep stopping for this.
+2. **A claimed "true side elevation" must be verified by the builder.** Three packs classified as
+   true side (E-type S2, E-type S3, XJS) were oblique when the builder opened them. The comparison
+   camera is matched to the actual angle and the limitation goes into the `.dat`.
+3. **Stage B attachment needs the right hull or the connectivity mode.** The Type 01 roof and
+   camera attached to the cabin rather than the hull; grouping the painted cabin and roof into
+   `Hull` fixed it. Surface details that sit proud of the body (Mark V plates, overriders,
+   hubcaps, spat latches) and chassis-based brass cars pass with `-` connectivity, not the
+   hull-only check.
+4. **Derivatives may correct a weak parent, but must not alter it.** The 240 and 340 were built
+   from corrected derivative shells because the existing Mark 2 master was too squared; the Mark 2
+   asset itself stayed byte-identical and is flagged for a later graphics replacement.
 
 ## Open questions
 

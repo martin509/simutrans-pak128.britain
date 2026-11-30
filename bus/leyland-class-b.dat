@@ -10,15 +10,24 @@ freight=Kohle
 mixed_load_prohibition=1
 payload=4
 power=18
+# Fuel: 3500 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3500
+calibration_speed=12
 tractive_effort=2
 speed=12
 weight=4.2
 axle_load=4
 way_wear_factor=2758
-length=3
-cost=85500
+length=2
+cost=1152630
+upgrade_cost=576315
 runningcost=10
-fixed_cost=8045
+fixed_cost=602
+initial_overhaul_cost=57732
+max_overhaul_cost=172995
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1901
 intro_month=4
 retire_year=1906
@@ -29,6 +38,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-class-b-tipper-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-class-b-tipper-empty_SE.0.0,-13,0
@@ -99,15 +110,24 @@ waytype=road
 freight=Bretter
 payload=4
 power=18
+# Fuel: 3500 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3500
+calibration_speed=12
 tractive_effort=2
 speed=12
 weight=4.2
 axle_load=4
 way_wear_factor=2758
-length=3
-cost=85500
+length=2
+cost=1152630
+upgrade_cost=576315
 runningcost=10
-fixed_cost=8045
+fixed_cost=602
+initial_overhaul_cost=57732
+max_overhaul_cost=172995
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1901
 intro_month=4
 retire_year=1906
@@ -118,6 +138,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-class-b-flat-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-class-b-flat-empty_SE.0.0,-13,0
@@ -158,15 +180,24 @@ waytype=road
 freight=Bucher
 payload=5
 power=18
+# Fuel: 3500 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3500
+calibration_speed=12
 tractive_effort=2
 speed=12
 weight=4.2
 axle_load=4
 way_wear_factor=2758
-length=3
-cost=85500
-runningcost=10
-fixed_cost=8045
+length=2
+cost=438040
+upgrade_cost=219020
+runningcost=4
+fixed_cost=151
+initial_overhaul_cost=21801
+max_overhaul_cost=65605
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1901
 intro_month=4
 retire_year=1906
@@ -177,6 +208,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-class-b-flat-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-class-b-flat-empty_SE.0.0,-13,0
@@ -207,15 +240,24 @@ waytype=road
 freight=meat
 payload=10
 power=18
+# Fuel: 3500 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3500
+calibration_speed=12
 tractive_effort=2
 speed=12
 weight=4.2
 axle_load=4
 way_wear_factor=2758
-length=3
-cost=85500
-runningcost=10
-fixed_cost=8045
+length=2
+cost=1762252
+upgrade_cost=881126
+runningcost=16
+fixed_cost=908
+initial_overhaul_cost=87204
+max_overhaul_cost=261613
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1901
 intro_month=4
 retire_year=1906
@@ -226,6 +268,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-class-b-flat-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-class-b-flat-empty_SE.0.0,-13,0
@@ -255,15 +299,24 @@ waytype=road
 freight=livestock
 payload=7
 power=18
+# Fuel: 3500 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3500
+calibration_speed=12
 tractive_effort=2
 speed=12
 weight=4.2
 axle_load=4
 way_wear_factor=2758
-length=3
-cost=85500
-runningcost=10
-fixed_cost=8045
+length=2
+cost=1493776
+upgrade_cost=746888
+runningcost=13
+fixed_cost=774
+initial_overhaul_cost=74285
+max_overhaul_cost=222855
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1901
 intro_month=4
 retire_year=1906
@@ -274,6 +327,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-class-b-livestock-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-class-b-livestock-empty_SE.0.0,-13,0
@@ -305,15 +360,24 @@ freight=Oel
 mixed_load_prohibition=1
 payload=4
 power=18
+# Fuel: 3500 g per km at 12 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3500
+calibration_speed=12
 tractive_effort=2
 speed=12
 weight=4.2
 axle_load=4
 way_wear_factor=2758
-length=3
-cost=85500
+length=2
+cost=1152630
+upgrade_cost=576315
 runningcost=10
-fixed_cost=8045
+fixed_cost=602
+initial_overhaul_cost=57732
+max_overhaul_cost=172995
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1901
 intro_month=4
 retire_year=1906
@@ -323,6 +387,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-class-b-tanker_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-class-b-tanker_SE.0.0,-13,0

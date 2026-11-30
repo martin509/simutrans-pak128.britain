@@ -1,7 +1,7 @@
 obj=pier
 name=wooddeck
-cost=100000
-maintenance=667
+cost=2301223
+maintenance=0
 max_weight=15
 max_altitude=4
 

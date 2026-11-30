@@ -8,6 +8,10 @@ speed=90
 # Extrapolated
 power=174
 # Data from: http://en.wikipedia.org/wiki/GWR_517_Class
+# Fuel: 9330 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 517 Class (rebuilt).
+fuel_per_km=9330
+calibration_speed=90
 tractive_effort=66
 copyright=James/JamesPetts
 intro_year=1883
@@ -23,10 +27,16 @@ length=5
 # https://en.wikipedia.org/wiki/GWR_517_Class
 weight=35.8
 axle_load=13
-cost=6900000
-upgrade_price=1650000
-runningcost=154
-fixed_cost=29500
+cost=4685209
+upgrade_cost=1522643
+upgrade_price=1522643
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493956
+max_overhaul_cost=1480655
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=konakaboom-gwr-pannier.wav
 increase_maintenance_after_years=38
 years_before_maintenance_max_reached=20
@@ -36,6 +46,9 @@ bidirectional=1
 
 upgrade[0]=gwr-517-rebuilt-auto-fitted
 upgrade[1]=gwr-3571
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown
@@ -109,6 +122,10 @@ speed=90
 # Extrapolated
 power=174
 # Data from: http://en.wikipedia.org/wiki/GWR_517_Class
+# Fuel: 9330 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 517 Class (rebuilt).
+fuel_per_km=9330
+calibration_speed=90
 tractive_effort=66
 copyright=James/JamesPetts
 intro_year=1905
@@ -124,16 +141,25 @@ length=5
 weight=35.8
 axle_load=13
 weight=36
-cost=6600000
-upgrade_price=94000
-runningcost=154
-fixed_cost=17833
+cost=4243132
+upgrade_cost=1378917
+upgrade_price=1378917
+runningcost=16
+fixed_cost=5175
+initial_overhaul_cost=511517
+max_overhaul_cost=1534149
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=konakaboom-gwr-pannier.wav
 increase_maintenance_after_years=38
 years_before_maintenance_max_reached=20
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

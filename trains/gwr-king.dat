@@ -6,6 +6,11 @@ speed=155
 # Approximately calculated from data from: https://books.google.co.uk/books?id=GVgiRfFBiTgC&pg=PA437&lpg=PA437&dq=locomotive+coal+%22per+mile%22&source=bl&ots=1R8R332rHP&sig=AeHL9rdFv901TWvON1sPXfXkznE&hl=en&sa=X&ved=0ahUKEwjDjtTbqcfJAhXFzRQKHebyBRY4ChDoAQgeMAA#v=onepage&q=locomotive%20coal%20%22per%20mile%22&f=false
 power=622
 # http://en.wikipedia.org/wiki/GWR_6000_Class
+# Fuel: 15110 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 6000 King Class; coal range at full bunker about 404 km.
+fuel_per_km=15110
+calibration_speed=155
+range=404
 tractive_effort=177
 copyright=James
 intro_year=1927
@@ -22,14 +27,23 @@ length=7
 weight=90.4
 axle_load=22
 way_wear_factor=118650
-cost=11404800
-runningcost=358
-fixed_cost=63760
+cost=13764947
+upgrade_cost=4817631
+runningcost=23
+fixed_cost=7609
+initial_overhaul_cost=292094
+max_overhaul_cost=876080
+overhauls_before_max_cost=2
+max_distance_between_overhauls=127116
+overhaul_month_tenths=15
 sound=keithpeter-gwr-hall.wav
 increase_maintenance_after_years=20
 years_before_maintenance_max_reached=7
 
 Constraint[Next][0]=GWR-King-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-chocolate-cream-plain
 liverytype[1]=GWR-shirtbutton
@@ -113,8 +127,14 @@ length=4
 weight=47
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=127116
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=25
 years_before_maintenance_max_reached=7

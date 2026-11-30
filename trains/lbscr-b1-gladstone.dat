@@ -7,6 +7,10 @@ speed=130
 power=275
 # http://www.semgonline.com/steam/gladstone_dat.html
 # See also Ahrons p. 273
+# Fuel: 10260 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR B1 'Gladstone'.
+fuel_per_km=10260
+calibration_speed=130
 tractive_effort=63
 copyright=James
 intro_year=1882
@@ -26,14 +30,23 @@ weight=39.3
 axle_load=14
 # These should be expensive to construct and run by comparison to equivalents:
 # see: http://www.semgonline.com/steam/gladstone.html
-cost=11592000
-runningcost=173
-fixed_cost=33660
+cost=5837839
+upgrade_cost=2043244
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=239408
+max_overhaul_cost=718829
+overhauls_before_max_cost=2
+max_distance_between_overhauls=126165
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=42
 years_before_maintenance_max_reached=30
 
 Constraint[Next][0]=LBSCR-B1-Gladstone-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Stroudley
 liverytype[1]=LBSCR-Marsh

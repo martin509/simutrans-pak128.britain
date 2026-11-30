@@ -5,6 +5,9 @@ speed=30
 gear=80
 # No data - guessed
 power=22
+# Fuel: 917 Wh per km at 30 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=917
+calibration_speed=30
 tractive_effort=24
 copyright=James
 intro_year=1885
@@ -21,9 +24,15 @@ is_tall=1
 
 weight=7
 axles=2
-cost=220000
-runningcost=13
-fixed_cost=6183
+cost=1352473
+upgrade_cost=297544
+runningcost=6
+fixed_cost=1307
+initial_overhaul_cost=59347
+max_overhaul_cost=127173
+overhauls_before_max_cost=3
+max_distance_between_overhauls=96000
+overhaul_month_tenths=4
 sound=tom-tait-tram.wav
 
 can_lead_from_rear=1
@@ -38,6 +47,9 @@ max_loading_time=50
 Constraint[Prev][0]=none
 
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 EmptyImage[E]=./images/blackpool-original_E.0.0
 EmptyImage[SE]=./images/blackpool-original_SE.0.0

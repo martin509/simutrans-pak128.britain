@@ -3,6 +3,9 @@ name=BR-M-Class9000
 engine_type=hydrogene
 speed=180
 power=800
+# Fuel: 6275 Wh per km at 180 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=6275
+calibration_speed=180
 gear=90
 copyright=AEO
 intro_year=2015
@@ -12,9 +15,14 @@ payload=0
 length=8
 weight=15
 axles=1
-cost=30000000
-runningcost=53
+cost=67738720
+runningcost=52
 fixed_cost=25625
+initial_overhaul_cost=1894068
+max_overhaul_cost=2705956
+overhauls_before_max_cost=3
+max_distance_between_overhauls=2400000
+overhaul_month_tenths=4
 
 
 can_lead_from_rear=0
@@ -25,6 +33,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=RMUflat(cooled)
 Constraint[Next][1]=RMUflat(piece)
 Constraint[Next][2]=none
+
+driver[0]=1
 
 EmptyImage[E]=images/RMU9000.0.0,16,5
 EmptyImage[SE]=images/RMU9000.0.1,0,11

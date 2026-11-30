@@ -5,6 +5,10 @@ engine_type=steam
 smoke=Steam
 speed=12
 power=7
+# Fuel: 6300 g of coke per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for Stephenson's Improved.
+fuel_per_km=6300
+calibration_speed=12
 tractive_effort=1
 copyright=Kieron/JamesPetts
 intro_year=1816
@@ -23,14 +27,23 @@ way_wear_factor=15300
 # Guessed
 weight=7.2
 axle_load=3
-cost=1420000
+cost=1178872
+upgrade_cost=412605
 # 50lb coke/mile:
 # https://www.libraryindex.com/encyclopedia/pages/cpxkvqow0x/railways-rails-tons-rail.html
-runningcost=28
-fixed_cost=17972
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=118695
+max_overhaul_cost=356084
+overhauls_before_max_cost=2
+max_distance_between_overhauls=62500
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=stephenson-improved-tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/stephenson-improved_E.0.0
 EmptyImage[SE]=./locomotives/stephenson-improved_SE.0.0
@@ -62,8 +75,14 @@ rolling_resistance=19
 weight=1
 axles=2
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 Constraint[Prev][0]=stephenson-improved
 

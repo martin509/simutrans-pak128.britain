@@ -5,6 +5,9 @@ name=BR-345Front
 engine_type=electric
 speed=145
 power=440
+# Fuel: 2396 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2396
+calibration_speed=145
 tractive_effort=80
 gear=80
 copyright=James
@@ -22,9 +25,15 @@ air_resistance=120
 
 weight=37
 axles=4
-cost=1008000
-runningcost=120
-fixed_cost=6840
+cost=12654708
+upgrade_cost=4429047
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=15
@@ -40,6 +49,9 @@ Constraint[Prev][0]=BR-345Rear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-345Panto
+
+driver[0]=1
+multiple_working_type=40
 
 liverytype[0]=Elizabeth-line
 
@@ -59,6 +71,9 @@ name=BR-345Panto
 engine_type=electric
 speed=145
 power=440
+# Fuel: 2396 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2396
+calibration_speed=145
 tractive_effort=80
 gear=80
 copyright=James, Rollmaterial
@@ -75,9 +90,15 @@ rolling_resistance=13
 
 weight=31.5
 axles=4
-cost=1512000
-runningcost=100
-fixed_cost=1260
+cost=12654708
+upgrade_cost=4429047
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=15
 max_loading_time=55
@@ -92,6 +113,7 @@ Constraint[Prev][0]=BR-345Front
 
 Constraint[Next][0]=BR-345Rear
 Constraint[Next][1]=BR-345Middle
+
 
 liverytype[0]=Elizabeth-line
 
@@ -111,6 +133,9 @@ name=BR-345Middle
 engine_type=electric
 speed=145
 power=880
+# Fuel: 4791 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4791
+calibration_speed=145
 tractive_effort=80
 gear=80
 copyright=James, Rollmaterial
@@ -127,9 +152,15 @@ rolling_resistance=13
 
 weight=30
 axles=4
-cost=1512000
-runningcost=100
-fixed_cost=1260
+cost=23434121
+upgrade_cost=8201841
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=15
 max_loading_time=55
@@ -145,6 +176,7 @@ Constraint[Prev][1]=BR-345Middle
 
 Constraint[Next][0]=BR-345TSW
 Constraint[Next][1]=BR-345MS3Front
+
 
 liverytype[0]=Elizabeth-line
 
@@ -164,6 +196,9 @@ name=BR-345MS3Front
 engine_type=electric
 speed=145
 power=440
+# Fuel: 2396 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2396
+calibration_speed=145
 tractive_effort=80
 gear=80
 copyright=James, Rollmaterial
@@ -180,9 +215,15 @@ rolling_resistance=13
 
 weight=37
 axles=4
-cost=1512000
-runningcost=100
-fixed_cost=1260
+cost=12654708
+upgrade_cost=4429047
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=15
 max_loading_time=55
@@ -196,6 +237,7 @@ way_constraint_permissive[2]=2
 Constraint[Prev][0]=BR-345Middle
 
 Constraint[Next][0]=BR-345TSW
+
 
 liverytype[0]=Elizabeth-line
 
@@ -228,9 +270,15 @@ rolling_resistance=13
 
 weight=36.5
 axles=4
-cost=1512000
-runningcost=100
-fixed_cost=1260
+cost=8879895
+upgrade_cost=3107862
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=15
 max_loading_time=55
@@ -246,6 +294,7 @@ Constraint[Prev][1]=BR-345MS3Front
 
 Constraint[Next][0]=BR-345MiddleRear
 Constraint[Next][1]=BR-345MS3Rear
+
 
 liverytype[0]=Elizabeth-line
 
@@ -265,6 +314,9 @@ name=BR-345MS3Rear
 engine_type=electric
 speed=145
 power=440
+# Fuel: 2396 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2396
+calibration_speed=145
 tractive_effort=80
 gear=80
 copyright=James, Rollmaterial
@@ -281,9 +333,15 @@ rolling_resistance=13
 
 weight=37
 axles=4
-cost=1512000
-runningcost=100
-fixed_cost=1260
+cost=12654708
+upgrade_cost=4429047
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=15
 max_loading_time=55
@@ -297,6 +355,7 @@ way_constraint_permissive[2]=2
 Constraint[Prev][0]=BR-345TSW
 
 Constraint[Next][0]=BR-345MiddleRear
+
 
 liverytype[0]=Elizabeth-line
 
@@ -316,6 +375,9 @@ name=BR-345MiddleRear
 engine_type=electric
 speed=145
 power=880
+# Fuel: 4791 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4791
+calibration_speed=145
 tractive_effort=80
 gear=80
 copyright=James, Rollmaterial
@@ -332,9 +394,15 @@ rolling_resistance=13
 
 weight=39
 axles=4
-cost=1512000
-runningcost=100
-fixed_cost=1260
+cost=23434121
+upgrade_cost=8201841
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=15
 max_loading_time=55
@@ -349,6 +417,7 @@ Constraint[Prev][0]=BR-345TSW
 Constraint[Prev][1]=BR-345MS3Rear
 
 Constraint[Next][0]=BR-345PantoRear
+
 
 liverytype[0]=Elizabeth-line
 
@@ -368,6 +437,9 @@ name=BR-345PantoRear
 engine_type=electric
 speed=145
 power=440
+# Fuel: 2396 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2396
+calibration_speed=145
 tractive_effort=80
 gear=80
 copyright=James, Rollmaterial
@@ -384,9 +456,15 @@ rolling_resistance=13
 
 weight=31.5
 axles=4
-cost=1512000
-runningcost=100
-fixed_cost=1260
+cost=12654708
+upgrade_cost=4429047
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=15
 max_loading_time=55
@@ -400,6 +478,7 @@ way_constraint_permissive[2]=2
 Constraint[Prev][0]=BR-345MiddleRear
 
 Constraint[Next][0]=BR-345Rear
+
 
 liverytype[0]=Elizabeth-line
 
@@ -419,6 +498,9 @@ name=BR-345Rear
 engine_type=electric
 speed=145
 power=440
+# Fuel: 2396 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2396
+calibration_speed=145
 tractive_effort=40
 gear=80
 copyright=James, Rollmaterial
@@ -436,9 +518,15 @@ air_resistance=120
 
 weight=37
 axles=4
-cost=1008000
-runningcost=50
-fixed_cost=6840
+cost=12654708
+upgrade_cost=4429047
+runningcost=38
+fixed_cost=26724
+initial_overhaul_cost=1491354
+max_overhaul_cost=2130448
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=15
@@ -456,6 +544,9 @@ Constraint[Prev][2]=BR-345Panto
 
 Constraint[Next][0]=BR-345Front
 Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=40
 
 liverytype[0]=Elizabeth-line
 

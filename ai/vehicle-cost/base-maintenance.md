@@ -1,6 +1,6 @@
 ---
 status: draft
-verified: New ex-15 @ 8d0603d81
+verified: New ex-15 @ e01f6b504 (cost-pass-2026-11-29), 2026-11-29
 ---
 # Base maintenance costs
 
@@ -9,8 +9,9 @@ terms so that the values can be entered in a `.dat` file and scaled by the index
 
 Evidence: [published-maintenance](../vehicle-cost/published-maintenance.md). Method:
 [vehicle-cost-method](../vehicle-cost-method.md). Engine mechanics:
-[vehicle-cost-model](../vehicle-cost-model.md). Parent:
-[vehicle-cost-evidence](../vehicle-cost-evidence.md).
+[vehicle-cost-model](../vehicle-cost-model.md). Decomposition into `fixed_cost`, `runningcost`,
+overhaul and upgrade components: [maintenance-decomposition](maintenance-decomposition.md).
+Parent: [vehicle-cost-evidence](../vehicle-cost-evidence.md).
 
 No `.dat` value has been changed. This doc supplies the level; the synthesis across all domains
 decides when it is used. `[USER-DIRECTION:2026-11-16]`
@@ -29,11 +30,13 @@ Two conversions, both already established:
   *d* pence per kilometre in 1900 becomes `runningcost = d × 80.4`.
   `[CODE New ex-15 @ 8d0603d81]`
 - **Monthly charges are on the capital timescale**, which is the revenue rate multiplied by the
-  workbook's time compression of 76.09. The per-vehicle-year figures below are converted on the
-  revenue rate, so if `fixed_cost` belongs on the capital rate they should be 76 times larger.
-  Which timescale a monthly charge belongs on depends on kilometres travelled per game month,
-  which is not yet known; see [balance-synthesis](../balance-synthesis.md) §8. Treat the
-  `fixed_cost` column below as a lower bound until that is settled.
+  time compression of 76.0917. The rate follows from the engine path, not from a distance: a
+  monthly charge is booked through `finance_t::get_maintenance_with_bits`, which applies
+  `calc_adjusted_monthly_figure` and the capital rate
+  ([conversion-chains](../conversion-chains.md)). The per-vehicle-year figures below are
+  therefore converted at the capital rate and divided by 12; `fixed_cost` is
+  `annual figure ÷ 12 ÷ 0.396311 ÷ the monthly factor for the object type`
+  ([vehicle-cost-model](../vehicle-cost-model.md)).
 - **Nominal figures are brought to 1900 by dividing by the `general` index** for the year of the
   figure, then converted as above. Pence per mile becomes pence per kilometre by multiplying by
   0.6214.
@@ -148,6 +151,61 @@ per-vehicle-km figure can be constructed but is not published as one. See
 
 ## Maintenance as a share of purchase price
 
+### Road vehicles, measured share (2026-11-23)
+
+For motor road vehicles the annual maintenance bill is **12 to 21 per cent of purchase price**,
+and four of the ratios have both sides measured in the same accounts or the same article:
+
+| Year | Vehicle | Share a year | Basis |
+|---|---|---|---|
+| 1932 | Glasgow 51-seat double-decker | 21% | both sides in the same accounts |
+| 1934 | Glasgow 51-seat double-decker | 15% | capital includes premises and plant, so the vehicle share is higher |
+| 1961 | 31-seat bus | 14% | both sides in the same article |
+| 1934 | 1-ton lorry | 12% | both sides in the same article |
+| 1933 | 2-ton van | 21% | both sides in the same article |
+| 1933 | 12-13 ton steam wagon | 8% | owner's accounts |
+
+The share does **not** taper with vehicle size: the apparent taper in a 1-ton/2-ton lorry pair
+is the price ratio doing the work, not the maintenance ratio. The share is therefore useful as
+a cross-check, but it is not how the workbooks now charge road maintenance: the per-kilometre
+evidence is direct and the share is not (see the field note below).
+`[LITERATURE: research pass 31; Commercial Motor accounts quoted there]`
+
+**Field note and the split (2026-11-23).** The section above puts road vehicles in
+`runningcost`, because Commercial Motor records maintenance per mile. Maintenance is not
+wholly mileage-driven, however: the annual test, periodic safety inspections, washing,
+cleaning and body care accrue whether or not the vehicle runs, and so does workshop overhead.
+No source measures the split. The workbooks therefore take the measured per-kilometre total
+and divide it **75 per cent distance-driven to 25 per cent standing**, the standing part being
+an estimate within a defensible band of 15-35 per cent. The per-kilometre charge goes to
+`runningcost` and the standing part to `fixed_cost`; the reference annual distance at which
+the total is turned into the two charges is 50,000 km for a bus, 40,000 km for a lorry and
+25,000 km for a van. Every row records the split, the reference distance and the implied share
+of capital, so a later reader can see what was measured and what was assumed.
+`[CODE ai/temp/evidence_data.py; research pass 31]`
+
+**The two routes disagree, and the per-kilometre one is used.** The capital-share route and
+the per-kilometre route do not reconcile for every vehicle. A 1961 31-seat bus at £2,900 with
+a £407 a year maintenance bill is 14 per cent of capital; a 1955 municipal bus at 2.82d a mile
+over 48,000 km is about £75 a year, which is 7-9 per cent of a £850-1,200 bus. The spread of
+the measured evidence is therefore **7-21 per cent**, not the 12-21 per cent of the ratio table
+above, and the ratio is sensitive to the annual mileage assumption. The per-kilometre figures
+are direct measurements of the quantity being charged, so they carry the workbooks, and the
+implied share is printed on every row as the cross-check.
+`[LITERATURE: research pass 31; Commercial Motor 1961 cost tables]`
+
+**Towed trailers carry a distance charge too.** A semi-trailer has no engine but it wears on
+tyres, brakes, suspension, body and coupling, and the only measured split found — the FTA 2016
+table — puts the trailer at 5.72p a mile against the tractor's 10.41p, so a trailer carries
+about 35 per cent of the combination's maintenance and about 30 per cent of its capital. The
+workbooks price motor-era trailers that way and keep the same 75/25 distance-to-standing split.
+Horse-drawn carts and horse-drawn trailers stay on the cart ladder, because they have no
+mileage evidence of their own; the horse itself is a separate object and its keep is entirely
+time-based, which is correct.
+`[LITERATURE: FTA Managers' Guide to Distribution Costs, October 2016]`
+
+### The dimensionless result
+
 The dimensionless result, which is independent of the currency conversion and of mileage:
 
 | Vehicle | Annual maintenance as a share of purchase price | Basis |
@@ -215,7 +273,10 @@ A comparison against the files as they stand, offered as a diagnostic and not as
 
 ### Later anchors, added 2026-11-17
 
-Road vehicles, converted from the Commercial Motor tables and later sources:
+Road vehicles, converted from the Commercial Motor tables and later sources. The 1983 and 2016
+sources are printed in decimal pence; the 1900 basis is old pence, so every post-1971
+pence-per-mile figure carries an additional factor of 2.4 (one decimal penny is 2.4 old pence).
+The rows below include it.
 
 | Year | Vehicle | As stated | `runningcost` |
 |---|---|---|---|
@@ -224,13 +285,16 @@ Road vehicles, converted from the Commercial Motor tables and later sources:
 | 1966 | 10-ton articulated | 3.13d per mile | 24 |
 | 1968 | 16-ton rigid eight-wheeler | 5.06d per mile | 36 |
 | 1970 | 16-ton four-wheeler | 4.66d per mile | 29 |
-| 1983 | Merseyside buses, repairs and maintenance | 53.7p per mile | 74 |
-| 2016 | 32-ton rigid tipper | 21.37p per mile | 9 |
-| 2016 | 44-ton artic tractor unit | 10.41p per mile | 5 |
+| 1983 | Merseyside buses, repairs and maintenance | 53.7p per mile (decimal) | 177 |
+| 2016 | 32-ton rigid tipper | 21.37p per mile (decimal) | 23 |
+| 2016 | 44-ton artic tractor unit | 10.41p per mile (decimal) | 11 |
 
 The 2016 values are per unit, not per combination: the trailer adds 5.72p per mile, so the
-articulated combination is about 16p per mile, or `runningcost` 7. The fall from 36 in 1968 to 7
-in 2016 is a real-terms fall in maintenance per mile, not a units error.
+articulated combination is about 16.1p per mile, or `runningcost` 17. Maintenance per mile is
+therefore roughly flat in real terms between 1968 (36) and 2016 (17-23), not a fivefold fall;
+the earlier figures in this table that omitted the 2.4 factor made the post-1971 rows look like
+a real-terms collapse. [LITERATURE: *Commercial Motor*, 21 Jan 1984; FTA *Managers' Guide to
+Distribution Costs*, Oct 2016; unit conversion in research pass 15]
 
 Modern rail traction, total maintenance per vehicle-mile at 2013 prices: £0.80 for diesel multiple
 units, giving `runningcost` 89, and £0.44 for electric, giving 49. London Underground's per-car-year
@@ -256,15 +320,17 @@ What the evidence supports, and what it does not.
 
 | Class | Coverage | Best figures | Gap |
 |---|---|---|---|
-| Steam locomotives | Strong | 19-company per-mile range 1892; GWR and SER per-engine-year | No pre-1890 figure |
-| Diesel and electric locomotives | Good | TRB classes 37, 47, 55, 87; Class 66 and 47 rebuild costs and intervals | No per-hour British operator figure |
+| Steam locomotives | Strong | 19-company per-mile range 1892; GWR and SER per-engine-year; pre-1890 now measured (Price Williams 1870, 12 companies; McDonnell 1877, 6 companies) | No per-mile figure for 1900-1950 |
+| Diesel and electric locomotives | Good | TRB classes 37, 47, 55, 87; Class 66 and 47 rebuild costs and intervals; Beeching 1961 and Serpell per-train-mile and per-passenger-mile chains | No money per overhaul (Kew: COAL 101/164, AN 88/108, AN 112 charge schedules) |
 | Multiple units | Good | RDG £0.80 diesel and £0.44 electric per vehicle-mile; London Underground per car-year; Civity per train-km | No scheduled/unscheduled money split |
-| Carriages | Strong | Per vehicle-year, eight companies, 1892 | No post-1906 figure except whole-company totals |
-| Wagons | Weak | Metropolitan Railway whole-account totals 1893-1906 | No per-wagon figure: Hill's wagon column is unreadable in the digitised text |
-| Buses | Good | 1928 Keighley; six undertakings 1955; Merseyside 1983 | Gap 1959-1982 |
-| Coaches | Fair | 1948 and 1964 costings | No undertaking data |
-| Lorries | Good | 1950-1970 and 2016, with tyres and lubricants itemised | Gap 1975-2015 |
+| Carriages | Strong | Per vehicle-year, 19 companies, 1892 (£18 6s.-£52 14s., average £33 6s.; Hill 1895 Table II, company attribution recovered 2026-11-24) | No post-1906 figure except whole-company totals |
+| Wagons | Strong (1892), fair after | Hill 1895 Table III: 19 companies, average £4 4s. per wagon-year repairs + renewals; 1929 private-owner repair contract £5; Metropolitan whole-account totals 1893-1906 | Solved for 1887-92 (2026-11-24); no 20th-century figure (post-1911 MoT returns, library route) and no overhaul price in any era |
+| Buses | Strong | 1914 LGOC, 1925 Edinburgh, 1931-34 Glasgow, 1955 six undertakings; annual bill 12-21 per cent of purchase price | No measured pre-1914 figure; no municipal omnibus returns exist |
+| Coaches | Fair | 1948, 1964, 1969 and 1970 costings | No undertaking data |
+| Lorries | Strong | 1934-1970 size pairs and the 2016 FTA tables, with tyres and lubricants itemised | Gap 1975-2015; the trade tables are page images |
+| Vans | Fair | 1934 1-ton and 1933 2-ton, both with the purchase price | No pre-1930 figure |
 | Trolleybuses | Weak | 1928 Keighley only | No other undertaking |
+| Horse stage coaches | Fair | 1760s Hanforth accounts: GBP 70 a coach-year and about 70 per cent of capital | No 1800-1840 repair account; the 1820 private-carriage bill is the nearest |
 | Trams, old | Good | Ministry of Transport returns 1913-14 and 1922-23 to 1930-31, per car-mile on a combined repairs and maintenance head | No car-only figure; no pre-1913 figure |
 | Trams, light rail | Fair | Sheffield Supertram budgets 2024/25 and 2025/26; DfT vehicle mileage by system; DLR CoMET unit costs | No operator-stated cost per vehicle-km |
 | Ships | Good | 50 figures 1849-2026, dry-docking and survey costs; no per-voyage figure exists in any source found | No British liner-company repair figure: the accounts print working expenses as one line |
@@ -289,8 +355,10 @@ Candidate sources, none yet tried:
 - **Horses**: feed, farriery, veterinary and stabling are separable heads in coaching and omnibus
   accounts. The London General Omnibus Company and the coaching inn records are the likely route;
   agricultural cost surveys also price horse keep.
-- **Wagons**: Railway Returns "repairs to wagons" divided by wagon stock gives a per-wagon-year
-  figure, by company.
+- **Wagons**: solved — Hill 1895 Appendix II Table III gives the per-wagon-year figure for 1887-92
+  (19 companies, average £4 4s., repairs + renewals). The 20th century needs the post-1911
+  Ministry of Transport returns (library route); overhaul prices survive only in undigitised
+  repair invoices.
 - **Diesel and electric multiple units**: BR depot cost data of the kind the TRB report used, or
   the modern train-operating companies' published cost per vehicle-mile.
 - **Inland boats**: canal carrier accounts; the narrowboat operating literature is thin and mostly
@@ -303,6 +371,13 @@ Candidate sources, none yet tried:
 ## Open questions
 
 - What standing allowance should a locomotive carry, given that no source measures one?
+- How is the Hill per-vehicle-year maintenance figure (repairs **and renewals** combined) to be
+  split into `fixed_cost` and `runningcost`? The 2026-11-24 regression across Hill's 19 companies
+  does not identify it (r² 0.04 in cost space; see
+  [research-pricing-report-39](../cost-balancing/research-pricing-report-39.md) §1). Routes: the
+  GER half-yearly series within-company; an engineering fixed/distance decomposition; modern
+  contract structures. The renewals share must also be netted out (renewals are capital in-game),
+  against the post-1911 MoT returns' renewals columns.
 - Does the engine's wear ramp already represent the distance-based overhaul, so that
   `runningcost` should be the mid-life average rather than the new-vehicle figure?
 - Should wagons, which the accounts also record per vehicle-year, use `fixed_cost` like carriages,

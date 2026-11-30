@@ -8,15 +8,25 @@ payload=20
 overcrowded_capacity=0
 speed=48
 power=37
+# Fuel: 1050 Wh per km at 48 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=1050
+calibration_speed=48
 tractive_effort=8
 gear=80
 # Guessed
 weight=4.6
 axles=2
+length=5
 # £1,445 in reality
-cost=60200
-runningcost=22
-fixed_cost=2000
+cost=2558685
+upgrade_cost=711562
+runningcost=33
+fixed_cost=2413
+initial_overhaul_cost=97297
+max_overhaul_cost=97297
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1927
 intro_month=10
 retire_year=1936
@@ -31,6 +41,9 @@ max_loading_time=80
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Bradford-standard
 liverytype[1]=Teesside-standard

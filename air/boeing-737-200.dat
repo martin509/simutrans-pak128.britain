@@ -10,6 +10,9 @@ engine_type=turbine
 # LRC (TAS)
 speed=778
 power=25560
+# Fuel: 3769 mL per km at 778 km/h (E: 737-200, 3.35 kg/km at 939 km, x0.90, /0.80; anchored on ). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3769
+calibration_speed=778
 tractive_effort=142
 #gear=1
 freight=Passagiere
@@ -20,9 +23,15 @@ payload[3]=0
 payload[4]=24
 weight=27.4
 #length=8
-cost=40000000
-runningcost=154
-fixed_cost=77778
+cost=545997753
+upgrade_cost=12982531
+runningcost=0
+fixed_cost=3219922
+initial_overhaul_cost=10818776
+max_overhaul_cost=21637552
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1968
 intro_month=2
 retire_year=1988
@@ -50,6 +59,9 @@ upgrade[0]=boeing-737-200-high-density
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+staff[11]=2
+
 EmptyImage[E]=./images/boeing-737-200_E.0.0
 EmptyImage[SE]=./images/boeing-737-200_SE.0.0
 EmptyImage[S]=./images/boeing-737-200_S.0.0
@@ -69,6 +81,9 @@ engine_type=turbine
 # LRC (TAS)
 speed=778
 power=25560
+# Fuel: 3769 mL per km at 778 km/h (E: 737-200, 3.35 kg/km at 939 km, x0.90, /0.80; anchored on ). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3769
+calibration_speed=778
 tractive_effort=142
 #gear=1
 freight=Passagiere
@@ -77,9 +92,15 @@ payload[1]=0
 payload[2]=115
 weight=27.4
 #length=8
-cost=40000000
-runningcost=154
-fixed_cost=77778
+cost=545997753
+upgrade_cost=15046971
+runningcost=0
+fixed_cost=3731976
+initial_overhaul_cost=12539243
+max_overhaul_cost=25078486
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1968
 intro_month=2
 retire_year=1988
@@ -104,6 +125,9 @@ upgrade[0]=boeing-737-200
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=3
 
 EmptyImage[E]=./images/boeing-737-200_E.0.0
 EmptyImage[SE]=./images/boeing-737-200_SE.0.0

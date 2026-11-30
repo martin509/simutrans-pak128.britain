@@ -15,15 +15,24 @@ payload=29
 overcrowded_capacity=26
 # Cummins ISBe 4 cylinder engine
 power=103
+# Fuel: 300 mL per km at 76 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=76
 tractive_effort=21
 gear=50
-length=5
+length=6
 
 weight=13.1
 axles=2
-cost=4400000
-runningcost=21
-fixed_cost=10292
+cost=2824045
+upgrade_cost=1412022
+runningcost=12
+fixed_cost=883
+initial_overhaul_cost=172188
+max_overhaul_cost=275541
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 sound=the-bloke33-dennis-dart-modern.wav
 
 comfort=43
@@ -35,6 +44,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+
+driver[5]=1
 
 liverytype[0]=Metroline-blue-skirt
 liverytype[1]=Metroline-plain-red

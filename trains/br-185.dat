@@ -5,6 +5,9 @@ smoke=Diesel
 speed=160
 gear=50
 power=560
+# Fuel: 712 mL per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=712
+calibration_speed=160
 tractive_effort=75
 copyright=Kieron/jamespetts/James/James
 intro_year=2006
@@ -24,9 +27,15 @@ rolling_resistance=13
 
 weight=56
 axle_load=18
-cost=1930000
-runningcost=112
-fixed_cost=7005
+cost=15680614
+upgrade_cost=5488215
+runningcost=32
+fixed_cost=22868
+initial_overhaul_cost=1276169
+max_overhaul_cost=1823013
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=video47-class-175.wav
 
 min_loading_time=17
@@ -44,6 +53,9 @@ Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-185Rear
 Constraint[Next][1]=BR-185Middle
+
+driver[0]=1
+multiple_working_type=65
 
 liverytype[0]=Firstgroup-Mauve
 liverytype[1]=Firstgroup-Neon
@@ -75,6 +87,9 @@ smoke=Diesel
 speed=160
 gear=50
 power=560
+# Fuel: 712 mL per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=712
+calibration_speed=160
 tractive_effort=75
 copyright=Kieron/jamespetts/James
 intro_year=2006
@@ -94,9 +109,15 @@ rolling_resistance=13
 
 weight=56
 axle_load=18
-cost=1930000
-runningcost=112
-fixed_cost=7005
+cost=15680614
+upgrade_cost=5488215
+runningcost=32
+fixed_cost=22868
+initial_overhaul_cost=1276169
+max_overhaul_cost=1823013
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=video47-class-175.wav
 
 min_loading_time=17
@@ -114,6 +135,10 @@ Constraint[Prev][1]=BR-185Front
 
 Constraint[Next][0]=BR-185Front
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=65
 
 liverytype[0]=Firstgroup-Mauve
 liverytype[1]=Firstgroup-Neon
@@ -145,6 +170,9 @@ smoke=Diesel
 speed=160
 gear=50
 power=560
+# Fuel: 712 mL per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=712
+calibration_speed=160
 tractive_effort=75
 copyright=Kieron/jamespetts/James
 intro_year=2006
@@ -164,9 +192,15 @@ rolling_resistance=13
 
 weight=56
 axle_load=18
-cost=1930000
-runningcost=112
-fixed_cost=1005
+cost=15680614
+upgrade_cost=5488215
+runningcost=32
+fixed_cost=22868
+initial_overhaul_cost=1276169
+max_overhaul_cost=1823013
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -183,6 +217,7 @@ Constraint[Prev][1]=BR-185Middle
 
 Constraint[Next][0]=BR-185Rear
 Constraint[Next][1]=BR-185Middle
+
 
 liverytype[0]=Firstgroup-Mauve
 liverytype[1]=Firstgroup-Neon

@@ -11,16 +11,25 @@ speed=85
 # "Big four" engine 6.786l. Power not given, so guessed.
 power=78
 # Geared lower for coach work
+# Fuel: 160 mL per km at 85 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=160
+calibration_speed=85
 tractive_effort=5
 gear=50
 # Guessed
 weight=6.5
 axles=2
 length=5
-cost=478500
+cost=1606819
+upgrade_cost=803409
 # 17MPG - see Baldwin p. 76
-runningcost=75
-fixed_cost=8500
+runningcost=30
+fixed_cost=2161
+initial_overhaul_cost=199036
+max_overhaul_cost=398273
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1935
 intro_month=5
 retire_year=1939
@@ -34,6 +43,10 @@ max_loading_time=225
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+
+staff[6]=1
 
 liverytype[0]=Green-Line-Coaches
 liverytype[1]=Green-Line-two-tone

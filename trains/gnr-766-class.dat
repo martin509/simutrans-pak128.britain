@@ -8,6 +8,11 @@ smoke=Steam
 speed=93
 # Extrapolated
 power=197
+# Fuel: 11440 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GNR 766 Class (G1); coal range at full bunker about 267 km.
+fuel_per_km=11440
+calibration_speed=93
+range=267
 tractive_effort=66
 copyright=JamesPetts
 intro_year=1889
@@ -23,13 +28,22 @@ length=6
 weight=54.3
 # https://www.gnrsociety.com/locomotive-class/766-class/
 axle_load=18
-cost=3600000
-runningcost=106
-fixed_cost=26853
+cost=6703826
+upgrade_cost=2346238
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1480857
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GNR-Standard
 liverytype[1]=LNER-Standard

@@ -11,6 +11,9 @@ waytype=air
 engine_type=turbine
 speed=663
 power=16540
+# Fuel: 5257 mL per km at 663 km/h (M: Vanguard, 4x Tyne; very high aspect ratio). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=5257
+calibration_speed=663
 tractive_effort=32
 #gear=1
 freight=Passagiere
@@ -23,11 +26,17 @@ payload[4]=18
 weight=56
 #length=8
 # Approx. £1m in 1960
-cost=10500000
+cost=450584083
+upgrade_cost=232417470
 # 710 gal/hour
-runningcost=47
+runningcost=0
 # 3 crew, 2 stewards: https://www.baesystems.com/en/heritage/vickers-vanguard
-fixed_cost=58333
+fixed_cost=3458670
+initial_overhaul_cost=11620974
+max_overhaul_cost=23241747
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1960
 intro_month=12
 retire_year=1963
@@ -59,6 +68,9 @@ range=2945
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=3
+staff[11]=3
+
 EmptyImage[E]=./images/vickers-vanguard-952-bea_E.0.0
 EmptyImage[SE]=./images/vickers-vanguard-952-bea_SE.0.0
 EmptyImage[S]=./images/vickers-vanguard-952-bea_S.0.0
@@ -79,6 +91,9 @@ waytype=air
 engine_type=turbine
 speed=663
 power=16540
+# Fuel: 5257 mL per km at 663 km/h (M: Vanguard, 4x Tyne; very high aspect ratio). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=5257
+calibration_speed=663
 tractive_effort=32
 #gear=1
 freight=Bucher
@@ -88,11 +103,17 @@ payload=17
 # Guessed as being lower than the weight of an empty passenger aircraft
 weight=55
 #length=8
-cost=10000000
-upgrade_price=50000
+cost=450584083
+upgrade_cost=4065090
+upgrade_price=4065090
 # 710 gal/hour
-runningcost=47
-fixed_cost=18333
+runningcost=0
+fixed_cost=604937
+initial_overhaul_cost=2032545
+max_overhaul_cost=4065090
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1960
 intro_month=12
 # Should be 1963, but allow upgrades
@@ -117,6 +138,8 @@ range=2945
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
 
 EmptyImage[E]=./images/vickers-vanguard-952-bea_E.0.0
 EmptyImage[SE]=./images/vickers-vanguard-952-bea_SE.0.0
@@ -136,6 +159,9 @@ waytype=air
 engine_type=turbine
 speed=663
 power=16540
+# Fuel: 5257 mL per km at 663 km/h (M: Vanguard, 4x Tyne; very high aspect ratio). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=5257
+calibration_speed=663
 tractive_effort=32
 #gear=1
 freight=fish
@@ -145,11 +171,17 @@ payload=34
 # Guessed as being lower than the weight of an empty passenger aircraft
 weight=55
 #length=8
-cost=10000000
-upgrade_price=50000
+cost=450584083
+upgrade_cost=7414177
+upgrade_price=7414177
 # 710 gal/hour
-runningcost=47
-fixed_cost=18333
+runningcost=0
+fixed_cost=1103321
+initial_overhaul_cost=3707190
+max_overhaul_cost=7414177
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1960
 intro_month=12
 # Should be 1963, but allow upgrades
@@ -174,6 +206,8 @@ range=2945
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
 
 EmptyImage[E]=./images/vickers-vanguard-952-bea_E.0.0
 EmptyImage[SE]=./images/vickers-vanguard-952-bea_SE.0.0

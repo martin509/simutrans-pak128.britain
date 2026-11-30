@@ -7,16 +7,25 @@ smoke=Steam
 sound=ship-horn_b.wav
 speed=20
 power=3550
+# Fuel: 73860 g per km at 20 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=73860
+calibration_speed=20
 weight=3000
 length=10
-cost=83865600
+cost=152607422
+upgrade_cost=76303711
 freight=Passagiere
 payload[0]=0
 payload[1]=350
 payload[2]=0
 payload[3]=100
-runningcost=763
-fixed_cost=634944
+runningcost=0
+fixed_cost=82662
+initial_overhaul_cost=3052148
+max_overhaul_cost=7630371
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1853
 intro_month=5
 retire_year=1880
@@ -45,6 +54,10 @@ Constraint[Next][5]=ChannelPaddleSteamerAddBulk
 Constraint[Next][6]=ChannelPaddleSteamerAddLong
 
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=19
+staff[9]=8
 
 EmptyImage[E]=./images/channel-paddle-steamer_E.0.0
 EmptyImage[SE]=./images/channel-paddle-steamer_SE.0.0

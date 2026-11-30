@@ -5,6 +5,11 @@ smoke=Steam
 speed=160
 # Extrapolated
 power=777
+# Fuel: 15870 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS Princess Coronation; coal range at full bunker about 643 km.
+fuel_per_km=15870
+calibration_speed=160
+range=643
 tractive_effort=180
 copyright=Kieron
 intro_year=1937
@@ -20,9 +25,15 @@ weight=109.8
 axle_load=22
 # Four cylinder
 way_wear_factor=144113
-cost=10458000
-runningcost=436
-fixed_cost=48715
+cost=16823152
+upgrade_cost=5888103
+runningcost=27
+fixed_cost=8928
+initial_overhaul_cost=290277
+max_overhaul_cost=871235
+overhauls_before_max_cost=2
+max_distance_between_overhauls=117784
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 air_resistance=108
 increase_maintenance_after_years=14
@@ -31,6 +42,9 @@ years_before_maintenance_max_reached=10
 upgrade[0]=LMS-Stanier-7P-non-streamlined
 
 Constraint[Next][0]=LMS-Stanier-7P-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LMS-Standard
 liverytype[1]=LMS-Blue
@@ -62,6 +76,11 @@ smoke=Steam
 speed=160
 # Extrapolated
 power=773
+# Fuel: 15870 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS Princess Coronation; coal range at full bunker about 643 km.
+fuel_per_km=15870
+calibration_speed=160
+range=643
 tractive_effort=180
 copyright=Kieron
 intro_year=1946
@@ -77,10 +96,16 @@ weight=106.9
 axle_load=22
 # Four cylinders
 way_wear_factor=140306
-cost=10020000
-upgrade_price=10000
-runningcost=604
-fixed_cost=60875
+cost=16427503
+upgrade_cost=5338837
+upgrade_price=5338837
+runningcost=31
+fixed_cost=10246
+initial_overhaul_cost=309454
+max_overhaul_cost=928362
+overhauls_before_max_cost=2
+max_distance_between_overhauls=117784
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=7
 years_before_maintenance_max_reached=10
@@ -88,6 +113,9 @@ years_before_maintenance_max_reached=10
 Constraint[Next][0]=LMS-Princess-Royal-Tender
 
 # TODO: Add BR passenger express blue livery.
+driver[0]=1
+staff[1]=1
+
 liverytype[0]=LMS-Standard
 liverytype[1]=WW2-Austerity
 liverytype[2]=BR-Early

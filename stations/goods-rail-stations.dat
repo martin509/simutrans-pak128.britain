@@ -1,3 +1,8 @@
+# Building staff, added 2026-11-29. staff[N] is the headcount for the whole
+# building, not per tile; wages come from config/staff.tab. Type 4 general
+# labourer; 12 workshop and maintenance; 13 signalling; 14 station and office.
+# Evidence and the per-type table: New/ai/staff-wages/building-staff.md.
+
 Obj=building
 Name=GoodsSiding
 # must be 1*1
@@ -14,8 +19,8 @@ intro_year=1750
 level=1
 allow_underground=0
 intro_month=1
-maintenance=250
-cost=40000
+maintenance=167
+cost=349221
 capacity=0
 pier_sub_1_mask=0x1F
 pier_sub_2_mask=0xFFFFFFFF
@@ -35,12 +40,14 @@ noconstruction=1
 #NoInfo=1
 Dims=1,1,2
 level=1
+employment_capacity=1
+staff[4]=1
 allow_underground=0
 enables_ware=1
 intro_year=1940
 intro_month=2
-maintenance=12500
-cost=650000
+maintenance=167
+cost=349221
 capacity=150
 
 BackImage[0][0][0][0][0][0]=goods-sidings-crane.0.0
@@ -63,14 +70,17 @@ noconstruction=1
 #NoInfo=1
 Dims=1,1,2
 level=3
+employment_capacity=4
+staff[4]=3
+staff[14]=1
 allow_underground=0
 enables_ware=1
 intro_year=1750
 intro_month=1
 retire_year=1940
 retire_month=4
-maintenance=12500
-cost=650000
+maintenance=167
+cost=349221
 capacity=150
 
 BackImage[0][0][0][0][0][0]=goods-shed-old.0.2
@@ -93,12 +103,15 @@ noconstruction=1
 #NoInfo=1
 Dims=1,1,2
 level=3
+employment_capacity=5
+staff[4]=3
+staff[14]=2
 allow_underground=0
 enables_ware=1
 intro_year=1940
 intro_month=3
-maintenance=11000
-cost=750000
+maintenance=167
+cost=349221
 capacity=150
 
 BackImage[0][0][0][0][0][0]=goods-shed-modern.0.2
@@ -121,13 +134,15 @@ noconstruction=1
 #NoInfo=1
 Dims=1,1,16
 level=2
+employment_capacity=2
+staff[4]=2
 allow_underground=0
 enables_ware=1
 intro_year=1750
 retire_year=1930
 retire_month=4
-maintenance=12500
-cost=650000
+maintenance=167
+cost=349221
 capacity=150
 
 BackImage[0][0][0][0][0][0]=bulk-loading-old.1.2
@@ -198,12 +213,15 @@ noconstruction=1
 #NoInfo=1
 Dims=1,1,16
 level=2
+employment_capacity=2
+staff[4]=1
+staff[14]=1
 allow_underground=0
 enables_ware=1
 intro_year=1930
 intro_month=3
-maintenance=11000
-cost=750000
+maintenance=167
+cost=349221
 capacity=150
 
 BackImage[0][0][0][0][0][0]=bulk-loading-modern.1.2

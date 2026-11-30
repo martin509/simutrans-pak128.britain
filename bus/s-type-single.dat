@@ -10,6 +10,9 @@ overcrowded_capacity=3
 speed=20
 # See "The Story of the London Bus", John Day, p. 36
 power=26
+# Fuel: 500 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=500
+calibration_speed=20
 tractive_effort=5
 gear=50
 # Guessed
@@ -17,9 +20,15 @@ weight=4.6
 axles=2
 way_wear_factor=790
 length=5
-cost=107500
-runningcost=26
-fixed_cost=8056
+cost=1600763
+upgrade_cost=800382
+runningcost=38
+fixed_cost=2771
+initial_overhaul_cost=111630
+max_overhaul_cost=111630
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1920
 intro_month=12
 retire_year=1925
@@ -33,6 +42,9 @@ max_loading_time=58
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 

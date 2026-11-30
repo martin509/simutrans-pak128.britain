@@ -1,6 +1,6 @@
 ---
 status: draft
-verified: New ex-15 @ 8d0603d81
+verified: New ex-15 @ 687347620 (working tree), 2026-11-24
 ---
 # Modern traction maintenance: locomotives and wagons
 
@@ -69,8 +69,37 @@ whole replacement wagons; after 1911 it does not.**
 | 2024 (as reported) | GB Railfreight, wagon maintenance contracting | Full-service maintenance contracts with a delay payment from the maintainer for "a locomotive or wagon fault" | **Full-service contract**: covers all wagon maintenance; price not published | n/a | Total, contracted | as above | Secondary |
 | 2026 (as reported) | Porterbrook / GB Railfreight, 56 MWA box wagons | New wagons financed by Porterbrook for an 11-year contract with 7 Steel UK; built by W H Davis | **Capital and contract structure, not a maintenance cost** | n/a | n/a | Rail Market, "Porterbrook orders 56 MWA wagons for GBRf's Cardiff steel contract", 2026. https://en.railmarket.com/news/rolling-stock/66009 | Secondary |
 
-No British per-wagon-per-year maintenance figure for the modern period was located. See the
-Assessment for the route to one.
+No British per-wagon-per-year maintenance figure for the modern period was located in this
+document's own evidence, but research pass 43 closed the gap from a different source: the
+Beeching Report's 1961 functional split of working expenses gives £46.1m for 848,591 wagons =
+**£54.3 a wagon-year** in 1961 money, £9.84 in 1900 money (general index 552), on the heading "provision,
+maintenance, stabling and servicing" (capital provision included; bounded at 78 per cent by the
+£122.2m maintenance account line). The same table gives £55.0m for 46,089 multiple units,
+carriages and parcels vans, £1,012 a coach-year, so the wagon:carriage ratio is 5.4 per cent in
+1961 against 12.6 per cent in 1892. Research pass 43 recommends a wagon ladder of 4.2 / 8.7 /
+14.3 / 24.8 / 23.8 GBP (1900 money) per 10-tonne wagon-year at 1900 / 1950 / 1970 / 1990 / 2020,
+scaled by (payload/10)^0.4; a modern 100-tonne hopper then carries about £59.7, close to the
+workbook's 8-per-cent rule. The ladder is applied to the workbooks and the generator in pass 45.
+The evidence, the method and the error bars are in
+[research-pricing-report-43](../cost-balancing/research-pricing-report-43.md).
+
+### 3. Hauled coaches
+
+The same Beeching table gives the coach level: £55.0m for 46,089 multiple-unit cars, carriages
+and parcels vans = £1,193 a carrying vehicle-year, and £1,012 a coach-year with the MU cars
+removed at 1.75 times a coach. In 1900 money that is £183, against Hill's £34.3 gross (£22.3 net
+of renewals) in 1892. Research pass 43 extends the series: £374-686 a coach-year in 1984 (derived
+from the HST £2.28 a train-mile rate), £308-615 in 2013 (RDG EMU rate ÷ 3 for a coach) and
+£296-433 in 2024-25 (ORR medians ÷ 3). The recommended ladder is 33 / 39 / 121 / 265 / 460 /
+440 GBP (1900 money) at 1900 / 1920 / 1950 / 1970 / 1990 / 2020; pass 45 applied the original
+series, pass 62 re-based 1920 and 1950 on report 51, and pass 47 splits it into
+a continuous head and works-overhaul events of 28 / 24 / 19 / 12 / 10 / 8 per cent of the annual
+total by era ([research-pricing-report-44](../cost-balancing/research-pricing-report-44.md)).
+The
+wagon:carriage ratio falls from 12.6 per cent in 1892 to 5.4 per cent in 1961 and is held at 5.4
+per cent after; scaling wagons by the carriage index alone overstates the 1961 wagon by 2.35
+times, so the ratio must be allowed to decline. Evidence, method and error bars:
+[research-pricing-report-43](../cost-balancing/research-pricing-report-43.md).
 
 ---
 
@@ -219,32 +248,36 @@ tranche from the level 1-3 rate per car-year and the unscheduled tranche from a 
 a repair cost. Neither input is published for British main-line vehicles. Anyone who quotes a
 percentage split for UK traction is quoting an assumption, not a measurement.
 
-### The best route to a per-wagon-year figure
+### The per-wagon-year figure: solved 2026-11-24
 
-In order of likelihood of success:
+**Hill 1895, Appendix II Table III** ("Cost of wagon maintenance per vehicle", pp. 242-243; note
+that Table I is locomotives and Table II is carriages) gives the figure for nineteen companies,
+five years ending June 1892, covering "maintenance, that is the cost of repairs and renewals":
+**average £4 4s. per wagon-year**, range £2 4s. (L&NWR, 55,126 mostly-mineral wagons) to £6 10s.
+(LCDR, 2,045 wagons). Low-utilisation large fleets (Caledonian, NBR, L&NWR) sit at £2-2 12s.;
+small intensively-worked fleets (LCDR, LSWR) at £6-6 10s. Read from the page images of Internet
+Archive `minutesproceedi43britgoog`, 2026-11-24; the full attributed table is in
+[published-maintenance](published-maintenance.md) §2. The GER half-yearly series (Table IV) gives
+wages and materials separately. The 20th-century substitute is a 1929 private-owner repair
+contract at £5 per wagon-year (Essex Archives D/F 27/2/108).
 
-1. **Railway Returns, "repairs and renewals of wagons" divided by wagons in stock.** Both numbers
-   are in the same annual return for each company, so the ratio needs no external denominator and
-   no assumption about mileage. The return is a Parliamentary Paper, company by company, annually
-   from the 1850s to 1912 and continued by the Ministry of Transport afterwards. Two cautions are
-   established above: before 1911 the line includes complete renewals, and the carriage/wagon split
-   was made half-yearly by the superintendent. The figure obtained is therefore "maintenance" in
-   Hill's sense (repairs plus renewals), not repairs alone.
-2. **Hill 1895, Appendix II Table I, wagon column.** The same data already compiled for nineteen
-   companies over five years ending June 1892, in the same table that yields the per-carriage and
-   per-engine figures already in the evidence base. The wagon column is present but unreadable in
-   the digitised text; a better scan or the printed volume would fill the largest single gap in the
-   whole series at one stroke, and would give a per-wagon-year figure for nineteen companies
-   simultaneously.
+The routes, as now settled:
+
+1. **Railway Returns, "repairs and renewals of wagons" divided by wagons in stock.** Settled
+   2026-11-24: the pre-1911 published returns carry no wagon-only money line at all — only a
+   combined "Repairs and Renewals of Carriages and Waggons" — so this is a structural absence,
+   not an OCR problem. The post-1911 Ministry of Transport returns do separate "Complete renewals
+   (wagons)" and "Repairs and partial renewals (wagons)", so a 1912+ series is realistic from
+   those volumes, but they are HathiTrust/print only.
+2. **Hill 1895, Appendix II Table III** — solved, see above.
 3. **The private-owner repair contract.** Gloucester Railway Carriage & Wagon sold private-owner
    wagons on seven-year deferred payment with a repair contract attached, and Wagon Repairs Ltd
    took over such contracts from 1918 (for example 482 ICI wagons transferred from Gloucester in
-   1934-36). A contract of that kind is a fixed annual sum per wagon and is exactly the quantity
-   wanted. The rates are in the builders' and repairers' records, not in print: the Gloucester
-   RCW archive, the Charles Roberts archive, and The National Archives' RAIL series. The Railway
-   Clearing House archives (Chasewater Railway Museum catalogue) include "Private Wagons Stopped
-   for Repairs" (1926) and "Re. Repairs to Wagons" (1943), which would show the volume of work even
-   if not the price.
+   1934-36). One measured rate exists (Colchester Gas Company 1929, £5 per wagon-year, Essex
+   Archives D/F 27/2/108). Further rates are in undigitised archives: Gloucester RCW, Charles
+   Roberts, TNA RAIL, Oxfordshire History Centre B8/A5, and the Railway Clearing House papers at
+   Chasewater ("Private Wagons Stopped for Repairs" 1926; "Re. Repairs to Wagons" 1943) — a
+   reading-room or archive-enquiry route. No measured wagon overhaul price exists in any era.
 4. **Board of Trade and Railway Clearing House returns.** The RCH administered the pooling of
    repair work and the commuted charges; its published schedules give prices per job rather than
    per year, so they are a means of building a per-year figure bottom-up from a repair frequency,
@@ -262,8 +295,9 @@ In order of likelihood of success:
   could not be re-fetched because the host refused connections throughout this session.
 - **No Class 67, 70, 90 or 92 maintenance figure.** Classes 90 and 92 are electric freight
   locomotives with no published cost data at all.
-- **No per-wagon-year figure for any period.** The method is established; the arithmetic has not
-  been done because the source volumes were not reachable in this session.
+- **The per-wagon-year figure is solved for 1887-92** (Hill Table III; see above). Remaining: no
+  20th-century figure (post-1911 MoT returns, library route) and no wagon overhaul price in any
+  era (archival repair invoices only).
 - **No money split between scheduled and unscheduled maintenance for any British vehicle.**
 - **No ROSCO maintenance-reserve figures**, although the Competition Commission's 2009 transparency
   order requires ROSCOs to disclose "maintenance reserve charges and estimated opening and closing

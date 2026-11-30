@@ -10,15 +10,24 @@ payload=30
 overcrowded_capacity=3
 speed=50
 power=89
+# Fuel: 235 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=235
+calibration_speed=50
 tractive_effort=11
 gear=50
 # Guessed
 weight=6.2
 axles=2
 length=5
-cost=452500
-runningcost=89
-fixed_cost=8236
+cost=1917686
+upgrade_cost=958843
+runningcost=18
+fixed_cost=1336
+initial_overhaul_cost=123136
+max_overhaul_cost=246069
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1948
 intro_month=4
 retire_year=1952
@@ -32,6 +41,9 @@ max_loading_time=75
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=LT-Green
 liverytype[1]=LT-Green-revised

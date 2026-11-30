@@ -11,6 +11,9 @@ engine_type=turbine
 speed=890
 # Power data not available - inferred from tractive force
 power=103564
+# Fuel: 8924 mL per km at 890 km/h (M: RB.211, L/D 14.5). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=8924
+calibration_speed=890
 tractive_effort=561
 freight=Passagiere
 # http://frequentlyflying.boardingarea.com/wp-content/uploads/2010/12/TWA-L-1011-100-522x1024.jpg
@@ -21,10 +24,16 @@ payload[3]=40
 payload[4]=18
 weight=110.0
 #length=8
-cost=60000000
-upgrade_price=5000
-runningcost=622
-fixed_cost=91667
+cost=1841834317
+upgrade_cost=920917158
+upgrade_price=920917158
+runningcost=0
+fixed_cost=13704399
+initial_overhaul_cost=46045858
+max_overhaul_cost=92091716
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1972
 intro_month=4
 retire_year=1979
@@ -51,6 +60,9 @@ upgrade[0]=tristar-1-high-density
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
+staff[11]=6
 
 liverytype[0]=BEA-speedjack
 liverytype[1]=BA-Union-flag
@@ -96,6 +108,9 @@ engine_type=turbine
 speed=890
 # Power data not available - inferred from tractive force
 power=103564
+# Fuel: 8924 mL per km at 890 km/h (M: RB.211, L/D 14.5). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=8924
+calibration_speed=890
 tractive_effort=561
 freight=Passagiere
 # http://frequentlyflying.boardingarea.com/wp-content/uploads/2010/12/TWA-L-1011-100-522x1024.jpg
@@ -104,10 +119,16 @@ payload[1]=0
 payload[2]=400
 weight=110.0
 #length=8
-cost=60000000
-upgrade_price=5000
-runningcost=622
-fixed_cost=91667
+cost=2573150884
+upgrade_cost=1286575442
+upgrade_price=1286575442
+runningcost=0
+fixed_cost=19145849
+initial_overhaul_cost=64328873
+max_overhaul_cost=128657544
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1972
 intro_month=4
 retire_year=1979
@@ -132,6 +153,9 @@ upgrade[0]=tristar-1
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
+staff[11]=8
 
 liverytype[0]=BEA-speedjack
 liverytype[1]=BA-Union-flag

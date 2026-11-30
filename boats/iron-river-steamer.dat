@@ -6,6 +6,9 @@ engine_type=steam
 smoke=Steam
 speed=20
 power=500
+# Fuel: 10148 g per km at 20 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=10148
+calibration_speed=20
 freight=Passagiere
 payload[0]=0
 payload[1]=250
@@ -13,9 +16,15 @@ payload[2]=0
 payload[3]=100
 weight=120
 length=12
-cost=36000000
-runningcost=22
-fixed_cost=215000
+cost=15613818
+upgrade_cost=5899407
+runningcost=0
+fixed_cost=8458
+initial_overhaul_cost=312280
+max_overhaul_cost=780599
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1866
 intro_month=8
 retire_year=1886
@@ -34,6 +43,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=4
+staff[8]=6
+staff[9]=2
 
 EmptyImage[E]=./images/iron-paddle-river-steamer.1.4
 EmptyImage[SE]=./images/iron-paddle-river-steamer.1.5

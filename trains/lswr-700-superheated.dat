@@ -5,6 +5,11 @@ smoke=Steam
 speed=85
 # Extrapolated
 power=257
+# Fuel: 12150 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LSWR 700 Class (s'heated); coal range at full bunker about 420 km.
+fuel_per_km=12150
+calibration_speed=85
+range=420
 tractive_effort=105
 copyright=James/JamesPetts
 intro_year=1919
@@ -18,10 +23,16 @@ length=5
 
 weight=47.5
 axles=3
-cost=4650000
-upgrade_price=930000
-runningcost=147
-fixed_cost=27875
+cost=6376810
+upgrade_cost=2231783
+upgrade_price=2231783
+runningcost=20
+fixed_cost=6654
+initial_overhaul_cost=304004
+max_overhaul_cost=911809
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 available_only_as_upgrade=1
@@ -30,6 +41,9 @@ can_lead_from_rear=0
 bidirectional=0
 
 Constraint[Next][0]=LSWR-700-class-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LSWR-royal-green
 liverytype[1]=SR-Olive-Green

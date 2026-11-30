@@ -5,6 +5,10 @@ smoke=Steam
 speed=145
 # Extrapolated
 power=349
+# Fuel: 12190 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for MR 2631 Class.
+fuel_per_km=12190
+calibration_speed=145
 tractive_effort=86
 copyright=James/JamesPetts
 intro_year=1901
@@ -21,15 +25,24 @@ way_wear_factor=83188
 weight=60.5
 # Ahrons p. 328
 axle_load=20
-cost=7600000
-runningcost=151
-fixed_cost=46333
+cost=7359876
+upgrade_cost=2575957
+runningcost=15
+fixed_cost=4794
+initial_overhaul_cost=497185
+max_overhaul_cost=1491556
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 upgrade[0]=MR-1000-superheated
 upgrade[1]=MR-1000
 
 Constraint[Next][0]=MR-1000-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=MR-Standard
 liverytype[1]=LMS-Standard

@@ -7,6 +7,10 @@ smoke=Steam
 speed=100
 # Extrapolated
 power=170
+# Fuel: 10480 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GNR A Class.
+fuel_per_km=10480
+calibration_speed=100
 tractive_effort=56
 copyright=James/jamespetts
 intro_year=1867
@@ -23,12 +27,21 @@ rolling_resistance=19
 # Weight taken from Ahrons, p. 172
 weight=32.8
 axle_load=13
-cost=12423000
-runningcost=206
-fixed_cost=34353
+cost=4346082
+upgrade_cost=1521028
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493956
+max_overhaul_cost=1480655
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=gnr-sturrock-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GNR-early
 liverytype[1]=GNR-Standard

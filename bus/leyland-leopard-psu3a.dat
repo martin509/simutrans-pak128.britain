@@ -11,15 +11,24 @@ payload=51
 speed=96
 # Leyland O.680 engine
 power=130
+# Fuel: 280 mL per km at 96 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=280
+calibration_speed=96
 tractive_effort=14
 gear=50
 # Guessed
 weight=12.1
 axles=2
 length=6
-cost=5875000
-runningcost=130
-fixed_cost=11060
+cost=2844231
+upgrade_cost=1422115
+runningcost=14
+fixed_cost=1019
+initial_overhaul_cost=198834
+max_overhaul_cost=318134
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1967
 intro_month=5
 retire_year=1983
@@ -33,6 +42,9 @@ sound=leyland-atlantean-an68-ff3170.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Ribble-coach
 liverytype[1]=Private

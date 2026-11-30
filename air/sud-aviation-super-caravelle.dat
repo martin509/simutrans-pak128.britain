@@ -11,6 +11,9 @@ waytype=air
 engine_type=turbine
 speed=800
 power=20400
+# Fuel: 3377 mL per km at 800 km/h (M: JT8D). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3377
+calibration_speed=800
 tractive_effort=129
 freight=Passagiere
 payload[0]=0
@@ -20,10 +23,16 @@ payload[3]=0
 payload[4]=16
 weight=30.0
 #length=8
-cost=19200000
+cost=396658180
+upgrade_cost=198329090
 # Turbofans
-runningcost=130
-fixed_cost=63333
+runningcost=0
+fixed_cost=2951377
+initial_overhaul_cost=9916455
+max_overhaul_cost=19832909
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1964
 intro_month=8
 retire_year=1972
@@ -48,6 +57,9 @@ range=2650
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=3
+staff[11]=3
+
 EmptyImage[E]=./images/super-caravelle_E.0.0
 EmptyImage[SE]=./images/super-caravelle_SE.0.0
 EmptyImage[S]=./images/super-caravelle_S.0.0
@@ -65,6 +77,9 @@ waytype=air
 engine_type=turbine
 speed=800
 power=20400
+# Fuel: 3377 mL per km at 800 km/h (M: JT8D). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3377
+calibration_speed=800
 tractive_effort=129
 freight=Passagiere
 payload[0]=0
@@ -74,10 +89,16 @@ payload[3]=0
 payload[4]=0
 weight=30.0
 #length=8
-cost=19200000
+cost=432785363
+upgrade_cost=216392682
 # Turbofans
-runningcost=130
-fixed_cost=63333
+runningcost=0
+fixed_cost=3220193
+initial_overhaul_cost=10819584
+max_overhaul_cost=21639369
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1964
 intro_month=8
 retire_year=1972
@@ -101,6 +122,9 @@ range=2650
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
+staff[11]=3
 
 EmptyImage[E]=./images/super-caravelle_E.0.0
 EmptyImage[SE]=./images/super-caravelle_SE.0.0

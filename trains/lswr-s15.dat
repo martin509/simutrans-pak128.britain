@@ -6,6 +6,11 @@ speed=90
 # Extrapolated
 power=438
 # https://en.wikipedia.org/wiki/LSWR_S15_class
+# Fuel: 20000 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LSWR S15; coal range at full bunker about 255 km.
+fuel_per_km=20000
+calibration_speed=90
+range=255
 tractive_effort=125
 copyright=James/JamesPetts
 intro_year=1920
@@ -19,12 +24,21 @@ length=6
 
 weight=79
 axle_load=19
-cost=11486000
-runningcost=241
-fixed_cost=49572
+cost=10700687
+upgrade_cost=3745140
+runningcost=21
+fixed_cost=6768
+initial_overhaul_cost=459437
+max_overhaul_cost=1377302
+overhauls_before_max_cost=2
+max_distance_between_overhauls=210000
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 
 Constraint[Next][0]=LSWR-S15-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LSWR-royal-green
 liverytype[1]=LSWR-sage
@@ -106,8 +120,14 @@ length=4
 weight=57
 axles=4
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=25
 years_before_maintenance_max_reached=14

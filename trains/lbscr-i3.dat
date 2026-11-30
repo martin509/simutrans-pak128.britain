@@ -5,6 +5,10 @@ smoke=Steam
 speed=130
 # Extrapolated
 power=291
+# Fuel: 8220 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR I3 Class (s'heated).
+fuel_per_km=8220
+calibration_speed=130
 tractive_effort=98
 copyright=James
 intro_year=1908
@@ -19,18 +23,27 @@ length=7
 
 weight=75
 axle_load=18
-cost=6041100
+cost=10103177
+upgrade_cost=3536213
 # This should be low: these were the first superheated locomotives and were efficient for their size.
 # See: http://www.semgonline.com/steam/i3class_01.html for information on the economies for this locomotive.
 # (30lbs of coal per mile compared to approx. 40lbs for the saturated equivalent)
-runningcost=120
-fixed_cost=29034
+runningcost=17
+fixed_cost=5472
+initial_overhaul_cost=421891
+max_overhaul_cost=1265673
+overhauls_before_max_cost=2
+max_distance_between_overhauls=210000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=24
 years_before_maintenance_max_reached=28
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Marsh
 liverytype[1]=SR-Olive-Green

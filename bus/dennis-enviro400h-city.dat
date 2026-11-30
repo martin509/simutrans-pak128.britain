@@ -11,14 +11,23 @@ payload=61
 overcrowded_capacity=32
 speed=64
 power=138
+# Fuel: 390 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=390
+calibration_speed=64
 tractive_effort=35
 gear=50
 weight=17.8
 axles=2
 length=6
-cost=6320000
-runningcost=42
-fixed_cost=12583
+cost=5042504
+upgrade_cost=2521252
+runningcost=15
+fixed_cost=1067
+initial_overhaul_cost=208119
+max_overhaul_cost=332870
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=2015
 intro_month=10
 is_tall=1
@@ -33,6 +42,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+
+driver[5]=1
 
 liverytype[0]=Metroline-plain-red
 
@@ -57,14 +68,23 @@ payload=70
 overcrowded_capacity=25
 speed=64
 power=138
+# Fuel: 390 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=390
+calibration_speed=64
 tractive_effort=35
 gear=50
 weight=17.8
 axles=2
 length=6
-cost=6490000
-runningcost=42
-fixed_cost=12760
+cost=5528991
+upgrade_cost=2764496
+runningcost=15
+fixed_cost=1104
+initial_overhaul_cost=215185
+max_overhaul_cost=344376
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=2015
 intro_month=10
 is_tall=1
@@ -79,6 +99,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+
+driver[5]=1
 
 liverytype[0]=Metroline-plain-red
 

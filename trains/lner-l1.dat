@@ -7,6 +7,11 @@ speed=105
 # Extrapolated
 power=359
 # https://www.lner.info/locos/L/l1thompson.php
+# Fuel: 16800 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNER L1; coal range at full bunker about 272 km.
+fuel_per_km=16800
+calibration_speed=105
+range=272
 tractive_effort=142
 copyright=Kieron/JamesPetts
 intro_year=1945
@@ -22,13 +27,22 @@ length=7
 weight=90.8
 # https://www.lner.info/locos/L/l1thompson.php
 axle_load=20
-cost=9534525
-runningcost=113
-fixed_cost=49752
+cost=12232817
+upgrade_cost=4281486
+runningcost=31
+fixed_cost=10093
+initial_overhaul_cost=282001
+max_overhaul_cost=846608
+overhauls_before_max_cost=2
+max_distance_between_overhauls=108168
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNER-Standard
 liverytype[1]=BR-Early

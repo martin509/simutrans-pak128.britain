@@ -25,10 +25,16 @@ air_resistance=105
 
 weight=46
 axles=4
-cost=2250000
-runningcost=0
-fixed_cost=10688
-upgrade_price=266
+cost=8879895
+upgrade_cost=2886016
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=2886016
 sound=panos-g-class-395.wav
 
 min_loading_time=28
@@ -50,6 +56,10 @@ Constraint[Prev][2]=BR-801Rear-trolley
 Constraint[Prev][3]=none
 
 Constraint[Next][0]=BR-801FrontMS
+
+
+driver[0]=1
+multiple_working_type=41
 
 liverytype[0]=LNER
 liverytype[1]=Virgin-MU
@@ -88,6 +98,9 @@ name=BR-801MiddlePower
 engine_type=electric
 speed=225
 power=904
+# Fuel: 3172 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3172
+calibration_speed=225
 tractive_effort=77
 gear=80
 copyright=Kieron/James
@@ -106,11 +119,17 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1875000
-runningcost=226
-fixed_cost=3906
+cost=24001352
+upgrade_cost=7800339
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 #upgrade price set at 0 for motor vehicles, in the assumption that selling the diesel powerpack is sufficient to cover the cost of its #removal and sale.
-upgrade_price=0
+upgrade_price=7800339
 
 min_loading_time=28
 max_loading_time=160
@@ -133,6 +152,7 @@ Constraint[Next][1]=BR-801MiddleTrailer
 Constraint[Next][2]=BR-801MiddleFirst
 Constraint[Next][3]=BR-801MiddleComposite
 Constraint[Next][4]=BR-801Composite18+58
+
 
 
 liverytype[0]=LNER
@@ -187,10 +207,16 @@ rolling_resistance=13
 
 weight=40.5
 axles=4
-cost=1125000
-runningcost=0
-fixed_cost=2344
-upgrade_price=0
+cost=8879895
+upgrade_cost=2886016
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=2886016
 
 min_loading_time=28
 max_loading_time=160
@@ -212,6 +238,7 @@ Constraint[Next][1]=BR-801MiddlePower
 Constraint[Next][2]=BR-801MiddleFirst
 Constraint[Next][3]=BR-801MiddleComposite
 Constraint[Next][4]=BR-801Composite18+58
+
 
 liverytype[0]=LNER
 liverytype[1]=Virgin-MU
@@ -250,6 +277,9 @@ name=BR-801MiddleComposite
 engine_type=electric
 speed=225
 power=904
+# Fuel: 3172 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3172
+calibration_speed=225
 tractive_effort=77
 gear=80
 copyright=Kieron/James
@@ -268,11 +298,17 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1919250
-runningcost=226
-fixed_cost=3998
+cost=24001352
+upgrade_cost=7800339
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 #upgrade price set at 0 for motor vehicles, in the assumption that selling the diesel powerpack is sufficient to cover the cost of its #removal and sale.
-upgrade_price=0
+upgrade_price=7800339
 
 min_loading_time=28
 max_loading_time=160
@@ -295,6 +331,7 @@ Constraint[Next][0]=BR-801Rear
 Constraint[Next][1]=BR-801Rear-compact
 Constraint[Next][2]=BR-801Rear-trolley
 Constraint[Next][3]=BR-801MiddleFirst
+
 
 liverytype[0]=LNER
 liverytype[1]=Virgin-MU
@@ -333,6 +370,9 @@ name=BR-801MiddleFirst
 engine_type=electric
 speed=225
 power=904
+# Fuel: 3172 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3172
+calibration_speed=225
 tractive_effort=77
 gear=80
 copyright=Kieron/James
@@ -351,11 +391,17 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1948125
-runningcost=226
-fixed_cost=4059
+cost=24001352
+upgrade_cost=7800339
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 #upgrade price set at 0 for motor vehicles, in the assumption that selling the diesel powerpack is sufficient to cover the cost of its #removal and sale.
-upgrade_price=0
+upgrade_price=7800339
 
 min_loading_time=28
 max_loading_time=160
@@ -379,6 +425,7 @@ Constraint[Prev][4]=BR-801FrontMS
 Constraint[Next][0]=BR-801Rear
 Constraint[Next][1]=BR-801Rear-compact
 Constraint[Next][2]=BR-801Rear-trolley
+
 
 
 liverytype[0]=LNER
@@ -435,10 +482,16 @@ air_resistance=105
 
 weight=46
 axles=4
-cost=2475000
-runningcost=0
-fixed_cost=23156
-upgrade_price=0
+cost=10212182
+upgrade_cost=3319010
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=3319010
 sound=panos-g-class-395.wav
 
 min_loading_time=28
@@ -462,6 +515,10 @@ Constraint[Prev][3]=BR-801MiddleFirst
 
 Constraint[Next][0]=BR-801Front
 Constraint[Next][1]=none
+
+
+driver[0]=1
+multiple_working_type=41
 
 liverytype[0]=LNER
 liverytype[1]=Virgin-MU
@@ -501,6 +558,9 @@ name=BR-801FrontMS
 engine_type=electric
 speed=225
 power=904
+# Fuel: 3172 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3172
+calibration_speed=225
 tractive_effort=77
 gear=80
 copyright=Kieron/James
@@ -519,11 +579,17 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1875000
-runningcost=226
-fixed_cost=3906
+cost=24001352
+upgrade_cost=7800339
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 #upgrade price set at 0 for motor vehicles, in the assumption that selling the diesel powerpack is sufficient to cover the cost of its #removal and sale.
-upgrade_price=0
+upgrade_price=7800339
 
 min_loading_time=28
 max_loading_time=160
@@ -545,6 +611,7 @@ Constraint[Next][1]=BR-801MiddleFirst
 Constraint[Next][2]=BR-801MiddleComposite
 Constraint[Next][3]=BR-801Composite18+58
 Constraint[Next][4]=BR-801RearMS
+
 
 liverytype[0]=LNER
 liverytype[1]=Virgin-MU
@@ -584,6 +651,9 @@ name=BR-801RearMS
 engine_type=electric
 speed=225
 power=904
+# Fuel: 3172 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3172
+calibration_speed=225
 tractive_effort=77
 gear=80
 copyright=Kieron/James
@@ -602,11 +672,17 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1875000
-runningcost=226
-fixed_cost=3906
+cost=24001352
+upgrade_cost=7800339
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 #upgrade price set at 0 for motor vehicles, in the assumption that selling the diesel powerpack is sufficient to cover the cost of its #removal and sale.
-upgrade_price=0
+upgrade_price=7800339
 
 min_loading_time=28
 max_loading_time=160
@@ -628,6 +704,7 @@ Constraint[Prev][2]=BR-801FrontMS
 Constraint[Next][0]=BR-801Rear
 Constraint[Next][1]=BR-801Rear-compact
 Constraint[Next][2]=BR-801Rear-trolley
+
 
 liverytype[0]=LNER
 liverytype[1]=Virgin-MU
@@ -683,10 +760,16 @@ air_resistance=105
 
 weight=46
 axles=4
-cost=2362500
-runningcost=0
-fixed_cost=16922
-upgrade_price=0
+cost=10212182
+upgrade_cost=3319010
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=3319010
 sound=panos-g-class-395.wav
 
 min_loading_time=28
@@ -710,6 +793,10 @@ Constraint[Prev][3]=BR-801MiddleFirst
 
 Constraint[Next][0]=BR-801Front
 Constraint[Next][1]=none
+
+
+driver[0]=1
+multiple_working_type=41
 
 liverytype[0]=LNER
 liverytype[1]=Virgin-MU
@@ -748,6 +835,9 @@ name=BR-801Composite18+58
 engine_type=electric
 speed=225
 power=904
+# Fuel: 3172 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3172
+calibration_speed=225
 tractive_effort=77
 gear=80
 copyright=Kieron/James
@@ -766,11 +856,17 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1919250
-runningcost=0
-fixed_cost=3998
+cost=24001352
+upgrade_cost=7800339
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 #upgrade price set at 0 for motor vehicles, in the assumption that selling the diesel powerpack is sufficient to cover the cost of its #removal and sale.
-upgrade_price=0
+upgrade_price=7800339
 
 min_loading_time=28
 max_loading_time=160
@@ -793,6 +889,7 @@ Constraint[Next][0]=BR-801Rear
 Constraint[Next][1]=BR-801Rear-compact
 Constraint[Next][2]=BR-801Rear-trolley
 Constraint[Next][3]=BR-801MiddleFirst
+
 
 liverytype[0]=LNER
 liverytype[1]=Virgin-MU
@@ -848,10 +945,16 @@ air_resistance=105
 
 weight=46
 axles=4
-cost=2250000
-runningcost=0
-fixed_cost=10688
-upgrade_price=0
+cost=8879895
+upgrade_cost=2886016
+runningcost=38
+fixed_cost=27103
+initial_overhaul_cost=1512549
+max_overhaul_cost=2160727
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=2886016
 sound=panos-g-class-395.wav
 
 min_loading_time=28
@@ -875,6 +978,10 @@ Constraint[Prev][3]=BR-801MiddleFirst
 
 Constraint[Next][0]=BR-801Front
 Constraint[Next][1]=none
+
+
+driver[0]=1
+multiple_working_type=41
 
 liverytype[0]=LNER
 liverytype[1]=Virgin-MU

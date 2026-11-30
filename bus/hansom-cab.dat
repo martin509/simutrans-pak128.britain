@@ -12,10 +12,16 @@ payload[3]=2
 speed=14
 weight=0.1
 way_wear_factor=1
-length=2
-cost=12800
+length=3
+cost=271737
+upgrade_cost=52484
 runningcost=0
-fixed_cost=4805
+fixed_cost=2103
+initial_overhaul_cost=15745
+max_overhaul_cost=31490
+overhauls_before_max_cost=2
+max_distance_between_overhauls=50000
+overhaul_month_tenths=5
 intro_year=1834
 intro_month=6
 retire_year=1913
@@ -48,6 +54,8 @@ Constraint[Prev][10]=road-horse-hackney-single
 Constraint[Prev][11]=road-horse-hackney-double
 
 Constraint[Next][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/hansom-cab_E.0.0,-33,14
 EmptyImage[SE]=./images/hansom-cab_SE.0.0,-13,0

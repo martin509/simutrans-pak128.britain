@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=2170
 power=100440
+# Fuel: 13996 mL per km at 2170 km/h (M: Olympus 593 at M2: SFC 1.195 lb/lbf/h). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=13996
+calibration_speed=2170
 tractive_effort=558
 freight=Passagiere
 payload[0]=0
@@ -14,9 +17,15 @@ payload[3]=0
 payload[4]=100
 weight=127
 #length=8
-cost=120000000
-runningcost=603
-fixed_cost=233333
+cost=3548985394
+upgrade_cost=360542100
+runningcost=0
+fixed_cost=6266663
+initial_overhaul_cost=18027055
+max_overhaul_cost=36054311
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1973
 intro_month=12
 # Delivery dates extended from actual dates to allow later purchases.
@@ -45,6 +54,9 @@ range=7223
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=3
+staff[11]=6
 
 EmptyImage[E]=../images/Aerospatiale_BAC_Concorde_BritishAirWays.0.2,-31,-46
 EmptyImage[SE]=../images/Aerospatiale_BAC_Concorde_BritishAirWays.0.1,-31,-46

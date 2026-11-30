@@ -8,6 +8,9 @@ speed=68
 gear=50
 # 60bhp: Baldwin p. 68
 power=44
+# Fuel: 300 mL per km at 68 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=68
 tractive_effort=5
 copyright=Kieron/JamesPetts
 intro_year=1934
@@ -28,12 +31,20 @@ max_loading_time=80
 # Guessed
 weight=4.2
 axles=2
-cost=240000
-runningcost=50
-fixed_cost=8100
+cost=1225300
+upgrade_cost=612650
+runningcost=28
+fixed_cost=2017
+initial_overhaul_cost=183694
+max_overhaul_cost=367590
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=LT
 liverytype[1]=LT-Green

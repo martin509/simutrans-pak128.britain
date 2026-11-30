@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=437
 power=2386
+# Fuel: 1437 mL per km at 437 km/h (M: F27-100, 2x Dart RDa.6). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1437
+calibration_speed=437
 tractive_effort=10
 #gear=1
 freight=Post
@@ -12,9 +15,15 @@ freight=Post
 payload[0]=0
 payload[1]=5250
 weight=12
-cost=8000000
-runningcost=10
-fixed_cost=15556
+cost=124136852
+upgrade_cost=62068426
+runningcost=0
+fixed_cost=923656
+initial_overhaul_cost=3103421
+max_overhaul_cost=6206843
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1958
 intro_month=11
 # Was 1986, but left a gap before the ATR-42 was introduced.
@@ -35,6 +44,8 @@ range=2600
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/Fokker_F27_100_300_RoyalMail.0.2
 EmptyImage[SE]=./images/Fokker_F27_100_300_RoyalMail.0.1

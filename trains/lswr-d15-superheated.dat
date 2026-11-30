@@ -5,6 +5,11 @@ smoke=Steam
 speed=147
 # Extrapolated
 power=383
+# Fuel: 11200 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LSWR D15 (s'heated); coal range at full bunker about 366 km.
+fuel_per_km=11200
+calibration_speed=147
+range=366
 tractive_effort=89
 copyright=James/JamesPetts
 intro_year=1916
@@ -18,13 +23,22 @@ length=5
 
 weight=62.5
 axle_load=20
-cost=8967500
-upgrade_price=1750500
-runningcost=213
-fixed_cost=47473
+cost=8573065
+upgrade_cost=2786297
+upgrade_price=2786297
+runningcost=19
+fixed_cost=6317
+initial_overhaul_cost=552899
+max_overhaul_cost=1657890
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=lswr-watercart-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LSWR-sage
 liverytype[1]=SR-Olive-Green

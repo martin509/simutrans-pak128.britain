@@ -10,15 +10,24 @@ payload=30
 overcrowded_capacity=0
 speed=70
 power=76
+# Fuel: 225 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=225
+calibration_speed=70
 tractive_effort=5
 gear=50
 # This 'bus in the London 'Bus Museum is marked on the body as being 6t 12cwt.
 weight=6.1
 axles=2
 length=5
-cost=401000
-runningcost=76
-fixed_cost=8209
+cost=1917686
+upgrade_cost=958843
+runningcost=27
+fixed_cost=1972
+initial_overhaul_cost=181676
+max_overhaul_cost=363351
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1938
 intro_month=11
 retire_year=1948
@@ -32,6 +41,10 @@ max_loading_time=225
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+
+staff[6]=1
 
 liverytype[0]=Green-Line-Coaches
 

@@ -7,6 +7,10 @@ speed=85
 power=215
 # Tractive effort calculated from http://orion.math.iastate.edu/jdhsmith/term/slgblyr.htm
 # Loss factor of 0.8
+# Fuel: 13860 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LYR Class 25.
+fuel_per_km=13860
+calibration_speed=85
 tractive_effort=75
 copyright=James
 intro_year=1876
@@ -22,14 +26,23 @@ way_wear_factor=61425
 # Weight given at: http://orion.math.iastate.edu/jdhsmith/term/slgblyr.htm
 weight=39
 axles=3
-cost=4051200
-runningcost=216
-fixed_cost=27376
+cost=5044523
+upgrade_cost=1765482
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=265852
+max_overhaul_cost=797354
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=30
 years_before_maintenance_max_reached=30
 
 Constraint[Next][0]=LYR-Class25-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LYR-Light-Green
 liverytype[1]=LYR-Black

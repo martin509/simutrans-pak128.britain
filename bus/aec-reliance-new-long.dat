@@ -14,15 +14,24 @@ speed=72
 # Assuming the AH590 engine at 9.6l.
 # Power figures not known
 power=89
+# Fuel: 255 mL per km at 72 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=255
+calibration_speed=72
 tractive_effort=11
 gear=50
 # Guessed
 weight=11.6
 axles=2
-length=7
-cost=1700000
-runningcost=88
-fixed_cost=4550
+length=6
+cost=2918920
+upgrade_cost=1459460
+runningcost=14
+fixed_cost=1030
+initial_overhaul_cost=94875
+max_overhaul_cost=189952
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1962
 intro_month=11
 # Guessed
@@ -40,6 +49,9 @@ max_loading_time=239
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Private
 liverytype[1]=Leaf-Green

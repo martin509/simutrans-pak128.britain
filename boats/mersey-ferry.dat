@@ -7,14 +7,23 @@ smoke=Diesel
 sound=ship-horn_b.wav
 speed=26
 power=1100
+# Fuel: 7202 mL per km at 26 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=7202
+calibration_speed=26
 freight=Passagiere
 payload[0]=0
 payload[1]=860
 weight=460
 length=12
-cost=56146000
-runningcost=224
-fixed_cost=223394
+cost=54611858
+upgrade_cost=16669737
+runningcost=0
+fixed_cost=29581
+initial_overhaul_cost=1092072
+max_overhaul_cost=2730583
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1959
 intro_month=1
 
@@ -26,6 +35,10 @@ range=60
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=3
+staff[8]=3
+staff[9]=8
 
 way_constraint_prohibitive[5]=5 # Ship
 way_constraint_prohibitive[6]=6 # Large ship

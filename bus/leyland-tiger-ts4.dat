@@ -12,15 +12,24 @@ overcrowded_capacity=2
 speed=50
 # Power: 96bhp (Phillips p. 36)
 power=72
+# Fuel: 400 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=400
+calibration_speed=50
 tractive_effort=9
 gear=50
 # Guessed
 weight=7.0
 axles=2
 length=5
-cost=400000
-runningcost=72
-fixed_cost=7000
+cost=1709768
+upgrade_cost=854884
+runningcost=33
+fixed_cost=2392
+initial_overhaul_cost=220433
+max_overhaul_cost=440866
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1932
 intro_month=7
 retire_year=1933
@@ -35,6 +44,9 @@ max_loading_time=64
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Ribble-standard

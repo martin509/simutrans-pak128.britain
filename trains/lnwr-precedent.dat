@@ -12,6 +12,10 @@ speed=130
 power=232
 # Tractive effort calculated from data on Ahrons p. 192
 # Loss factor 0.8
+# Fuel: 10490 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR Precedent.
+fuel_per_km=10490
+calibration_speed=130
 tractive_effort=44
 copyright=James
 intro_year=1874
@@ -26,13 +30,22 @@ brake_force=0
 
 weight=33
 axle_load=12
-cost=13531500
-runningcost=206
-fixed_cost=35276
+cost=4368287
+upgrade_cost=1528900
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 upgrade[0]=LNWR-Jumbo
 
 Constraint[Next][0]=LNWR-Precedent-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/lnwr-precedent_E.0.0
 EmptyImage[SE]=./locomotives/lnwr-precedent_SE.0.0
@@ -63,8 +76,14 @@ brake_force=8
 weight=23
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=210000
+overhaul_month_tenths=15
 
 
 upgrade[0]=LNWR-Jumbo-Tender

@@ -14,14 +14,24 @@ payload=37
 overcrowded_capacity=2
 speed=45
 power=37
+# Fuel: 1050 Wh per km at 45 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=1050
+calibration_speed=45
 tractive_effort=9
 gear=80
 # Guessed
 weight=5.9
 axles=2
-cost=92750
-runningcost=15
-fixed_cost=4175
+length=5
+cost=2149827
+upgrade_cost=1074913
+runningcost=39
+fixed_cost=2881
+initial_overhaul_cost=116070
+max_overhaul_cost=116070
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1926
 intro_month=5
 retire_year=1932
@@ -36,6 +46,9 @@ max_loading_time=95
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Bradford-standard
 liverytype[1]=Teesside-standard

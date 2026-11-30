@@ -4,6 +4,9 @@ name=BR-4EPB(front)
 engine_type=electric
 speed=120
 power=373
+# Fuel: 2194 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2194
+calibration_speed=120
 gear=80
 tractive_effort=81
 copyright=Kieron/JamesPetts
@@ -20,10 +23,16 @@ length=11
 
 weight=41
 axles=4
-cost=1920000
-upgrade_price=1542000
-runningcost=75
-fixed_cost=7600
+cost=5270608
+upgrade_cost=1712998
+upgrade_price=1712998
+runningcost=20
+fixed_cost=8815
+initial_overhaul_cost=491937
+max_overhaul_cost=702680
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -49,6 +58,9 @@ Constraint[Prev][8]=none
 
 Constraint[Next][0]=BR-4EPB(centre1)
 Constraint[Next][1]=BR-2EPB(rear)
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -124,10 +136,16 @@ length=11
 
 weight=30
 axles=4
-cost=1095000
-upgrade_price=717000
-runningcost=0
-fixed_cost=1304
+cost=5625885
+upgrade_cost=1828463
+upgrade_price=1828463
+runningcost=20
+fixed_cost=8815
+initial_overhaul_cost=491937
+max_overhaul_cost=702680
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -150,6 +168,11 @@ Constraint[Next][4]=BR-423-DTCL-Front
 Constraint[Next][5]=BR-421[CIG]Front
 Constraint[Next][6]=BR-4EPB(front)
 Constraint[Next][7]=none
+
+staff[2]=1
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -210,6 +233,9 @@ name=BR-4EPB(rear)
 engine_type=electric
 speed=120
 power=373
+# Fuel: 2194 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2194
+calibration_speed=120
 gear=80
 tractive_effort=81
 copyright=Kieron/JamesPetts
@@ -226,10 +252,16 @@ length=11
 
 weight=41
 axles=4
-cost=1920000
-upgrade_price=1542000
-runningcost=75
-fixed_cost=7600
+cost=5270608
+upgrade_cost=1712998
+upgrade_price=1712998
+runningcost=20
+fixed_cost=8815
+initial_overhaul_cost=491937
+max_overhaul_cost=702680
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -252,6 +284,10 @@ Constraint[Next][4]=BR-423-DTCL-Front
 Constraint[Next][5]=BR-421[CIG]Front
 Constraint[Next][6]=BR-4EPB(front)
 Constraint[Next][7]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -326,10 +362,16 @@ length=11
 
 weight=28
 axles=4
-cost=945000
-upgrade_price=567000
-runningcost=0
-fixed_cost=1125
+cost=5625885
+upgrade_cost=1828463
+upgrade_price=1828463
+runningcost=20
+fixed_cost=8815
+initial_overhaul_cost=491937
+max_overhaul_cost=702680
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -344,6 +386,7 @@ way_constraint_permissive[0]=0
 Constraint[Prev][0]=BR-4EPB(front)
 
 Constraint[Next][0]=BR-4EPB(centre2)
+
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised
@@ -418,10 +461,16 @@ length=11
 
 weight=28
 axles=4
-cost=945000
-upgrade_price=567000
-runningcost=0
-fixed_cost=1125
+cost=5625885
+upgrade_cost=1828463
+upgrade_price=1828463
+runningcost=20
+fixed_cost=8815
+initial_overhaul_cost=491937
+max_overhaul_cost=702680
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -436,6 +485,7 @@ way_constraint_permissive[0]=0
 Constraint[Prev][0]=BR-4EPB(centre1)
 
 Constraint[Next][0]=BR-4EPB(rear)
+
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised

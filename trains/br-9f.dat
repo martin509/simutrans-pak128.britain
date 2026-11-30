@@ -8,6 +8,11 @@ speed=110
 # efficiency, which is not accurate, so extrapolated on the basis of 
 # 7% thermal efficiency instead.
 power=601
+# Fuel: 23020 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for BR 9F; coal range at full bunker about 309 km.
+fuel_per_km=23020
+calibration_speed=110
+range=309
 tractive_effort=176
 copyright=Kieron
 intro_year=1954
@@ -24,14 +29,23 @@ way_wear_factor=122188
 # http://en.wikipedia.org/wiki/BR_Standard_Class_9F
 weight=85
 axle_load=16
-cost=7948000
-runningcost=445
-fixed_cost=56558
+cost=15995735
+upgrade_cost=4181968
+runningcost=26
+fixed_cost=13525
+initial_overhaul_cost=536548
+max_overhaul_cost=1609847
+overhauls_before_max_cost=2
+max_distance_between_overhauls=227500
+overhaul_month_tenths=15
 sound=the-mart-ban-br-9f.wav
 increase_maintenance_after_years=4
 years_before_maintenance_max_reached=12
 
 Constraint[Next][0]=BR-9F-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/br-9f_E.0.0
 EmptyImage[SE]=./locomotives/br-9f_SE.0.0

@@ -8,16 +8,25 @@ smoke=Steam
 sound=ship-horn_a.wav
 speed=40
 power=4250
+# Fuel: 55652 g per km at 40 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=55652
+calibration_speed=40
 weight=800
 length=10
-cost=67500000
+cost=135424250
+upgrade_cost=9700463
 freight=Passagiere
 payload[0]=0
 payload[1]=450
 payload[2]=0
 payload[3]=125
-runningcost=259
-fixed_cost=228125
+runningcost=0
+fixed_cost=73349
+initial_overhaul_cost=2708176
+max_overhaul_cost=6771853
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1903
 intro_month=4
 retire_year=1925
@@ -38,6 +47,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=SECRQueenAddMail
 Constraint[Prev][0]=none
+
+staff[7]=6
+staff[8]=8
+staff[9]=4
 
 EmptyImage[E]=./images/secr-queen_E.0.0
 EmptyImage[SE]=./images/secr-queen_SE.0.0

@@ -7,6 +7,9 @@ engine_type=electric
 speed=100
 gear=80
 power=400
+# Fuel: 2727 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2727
+calibration_speed=100
 tractive_effort=51
 length=9
 copyright=James
@@ -22,9 +25,15 @@ rolling_resistance=13
 
 weight=28
 axles=4
-cost=1950000
-runningcost=80
-fixed_cost=7625
+cost=11627232
+upgrade_cost=4069531
+runningcost=46
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=kukensius-s-stock.wav
 
 can_lead_from_rear=1
@@ -40,6 +49,9 @@ Constraint[Prev][0]=LUL_S_Stock(Rear)
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=LUL_S_Stock(Middle)
+
+driver[0]=1
+multiple_working_type=21
 
 EmptyImage[E]=./images/lul-s-stock-front.1.4
 EmptyImage[SE]=./images/lul-s-stock-front.1.5
@@ -58,6 +70,9 @@ engine_type=electric
 speed=100
 gear=80
 power=400
+# Fuel: 2727 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2727
+calibration_speed=100
 tractive_effort=51
 length=8
 copyright=James
@@ -73,9 +88,15 @@ rolling_resistance=13
 
 weight=26
 axles=4
-cost=1500000
-runningcost=80
-fixed_cost=1250
+cost=11627232
+upgrade_cost=4069531
+runningcost=46
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 
 bidirectional=1
@@ -92,6 +113,7 @@ Constraint[Prev][1]=LUL_S_Stock(Middle)
 
 Constraint[Next][0]=LUL_S_Stock(Middle)
 Constraint[Next][1]=LUL_S_Stock(Rear)
+
 
 
 EmptyImage[E]=./images/lul-s-stock-middle.1.4
@@ -111,6 +133,9 @@ engine_type=electric
 speed=100
 gear=80
 power=400
+# Fuel: 2727 Wh per km at 100 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2727
+calibration_speed=100
 tractive_effort=51
 length=9
 copyright=James
@@ -126,9 +151,15 @@ rolling_resistance=13
 
 weight=28
 axles=4
-cost=1950000
-runningcost=80
-fixed_cost=7625
+cost=11627232
+upgrade_cost=4069531
+runningcost=46
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=kukensius-s-stock.wav
 
 can_lead_from_rear=1
@@ -144,6 +175,9 @@ Constraint[Prev][0]=LUL_S_Stock(Middle)
 
 Constraint[Next][0]=LUL_S_Stock(Front)
 Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=21
 
 EmptyImage[E]=./images/lul-s-stock-rear.1.4
 EmptyImage[SE]=./images/lul-s-stock-rear.1.5

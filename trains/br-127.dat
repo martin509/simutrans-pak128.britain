@@ -8,6 +8,9 @@ smoke=Diesel
 speed=113
 # https://railcar.co.uk/type/class-127/power-train
 power=355
+# Fuel: 729 mL per km at 113 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=729
+calibration_speed=113
 gear=50
 tractive_effort=50
 copyright=Kieron/JamesPetts
@@ -29,9 +32,15 @@ length=11
 
 weight=40.6
 axles=4
-cost=1380000
-runningcost=355
-fixed_cost=13046
+cost=10456434
+upgrade_cost=3659752
+runningcost=24
+fixed_cost=10574
+initial_overhaul_cost=590042
+max_overhaul_cost=842974
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 # TODO: Get a better sound for this. There is a preserved example, so recordings should be available.
 sound=spompeytransportvideo-class-117.wav
 
@@ -50,6 +59,10 @@ Constraint[Prev][0]=BR-127-DMBS-rear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-127-TSL
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=11
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -107,9 +120,15 @@ length=11
 
 weight=30.5
 axles=4
-cost=605000
-runningcost=0
-fixed_cost=720
+cost=6403052
+upgrade_cost=2241068
+runningcost=24
+fixed_cost=10574
+initial_overhaul_cost=590042
+max_overhaul_cost=842974
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -125,6 +144,7 @@ Constraint[Prev][0]=BR-127-DMBS-front
 
 Constraint[Next][0]=BR-127-DMBS-rear
 Constraint[Next][1]=BR-127-TS
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -181,9 +201,15 @@ length=11
 
 weight=30.5
 axles=4
-cost=605000
-runningcost=0
-fixed_cost=720
+cost=6403052
+upgrade_cost=2241068
+runningcost=24
+fixed_cost=10574
+initial_overhaul_cost=590042
+max_overhaul_cost=842974
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -198,6 +224,7 @@ comfort[1]=75
 Constraint[Prev][0]=BR-127-TSL
 
 Constraint[Next][0]=BR-127-DMBS-rear
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -239,6 +266,9 @@ smoke=Diesel
 speed=113
 # https://railcar.co.uk/type/class-127/power-train
 power=355
+# Fuel: 729 mL per km at 113 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=729
+calibration_speed=113
 gear=50
 tractive_effort=50
 copyright=Kieron/JamesPetts
@@ -257,9 +287,15 @@ length=11
 
 weight=40.6
 axles=4
-cost=1380000
-runningcost=355
-fixed_cost=13046
+cost=0
+upgrade_cost=0
+runningcost=24
+fixed_cost=10574
+initial_overhaul_cost=590042
+max_overhaul_cost=842974
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 can_lead_from_rear=1
 bidirectional=0
@@ -277,6 +313,9 @@ Constraint[Prev][1]=BR-127-TS
 # Red triangle
 Constraint[Next][0]=BR-127-DMBS-front
 Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=11
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

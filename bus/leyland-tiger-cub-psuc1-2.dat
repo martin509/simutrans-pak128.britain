@@ -16,14 +16,23 @@ speed=113
 # 90BHP - Phillips p. 101
 power=67
 # Assume lower gearing for coach version
+# Fuel: 185 mL per km at 113 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=185
+calibration_speed=113
 tractive_effort=5
 gear=50
 # See Phillips p. 100 - 2t lighter than a Royal Tiger
 weight=6.1
 length=5
-cost=930000
-runningcost=62
-fixed_cost=7200
+cost=2456657
+upgrade_cost=1228328
+runningcost=15
+fixed_cost=1098
+initial_overhaul_cost=101335
+max_overhaul_cost=202467
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1953
 intro_month=4
 retire_year=1962
@@ -38,6 +47,9 @@ max_loading_time=308
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Ribble-coach

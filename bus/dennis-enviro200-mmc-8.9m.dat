@@ -12,15 +12,24 @@ payload=32
 overcrowded_capacity=16
 # Cummins ISB4.5 engine
 power=147
+# Fuel: 295 mL per km at 76 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=295
+calibration_speed=76
 tractive_effort=30
 gear=50
 length=5
 
 weight=12.9
 axles=2
-cost=4700000
-runningcost=44
-fixed_cost=10448
+cost=3272178
+upgrade_cost=1636089
+runningcost=12
+fixed_cost=904
+initial_overhaul_cost=176225
+max_overhaul_cost=282001
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 sound=the-bloke33-dennis-dart-modern.wav
 
 comfort=45
@@ -33,6 +42,8 @@ Constraint[Next][0]=none
 
 # TODO: Add more liveries
 # TODO: Add the EV version of this.
+
+driver[5]=1
 
 liverytype[0]=Metroline-plain-red
 

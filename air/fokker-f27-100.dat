@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=437
 power=2386
+# Fuel: 1437 mL per km at 437 km/h (M: F27-100, 2x Dart RDa.6). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1437
+calibration_speed=437
 tractive_effort=10
 freight=Passagiere
 #payload 5.25t
@@ -12,9 +15,15 @@ payload[0]=0
 payload[1]=0
 payload[2]=44
 weight=12
-cost=8500000
-runningcost=10
-fixed_cost=55903
+cost=106512310
+upgrade_cost=53256155
+runningcost=0
+fixed_cost=792511
+initial_overhaul_cost=2662757
+max_overhaul_cost=5325515
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1958
 intro_month=11
 retire_year=1986
@@ -39,6 +48,9 @@ range=2600
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=1
 
 EmptyImage[E]=./images/F27_100_300_BritishMidlandAir.0.2
 EmptyImage[SE]=./images/F27_100_300_BritishMidlandAir.0.1

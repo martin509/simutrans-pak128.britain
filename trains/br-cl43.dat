@@ -5,6 +5,9 @@ smoke=Diesel
 speed=200
 gear=50
 power=1678
+# Fuel: 1836 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1836
+calibration_speed=200
 tractive_effort=80
 copyright=Kieron/Rollmaterial
 intro_year=1976
@@ -22,9 +25,15 @@ air_resistance=108
 
 weight=70
 axles=4
-cost=9331000
-runningcost=840
-fixed_cost=12480
+cost=41595616
+upgrade_cost=14558465
+runningcost=80
+fixed_cost=59490
+initial_overhaul_cost=10895282
+max_overhaul_cost=10895282
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=5
 sound=sans-pareil-hst-valenta.wav
 # sound=konakaboom-hst-mtu.wav
 
@@ -34,13 +43,19 @@ max_loading_time=50
 can_lead_from_rear=1
 bidirectional=0
 
-Constraint[Prev][0]=none
+Constraint[Prev][0]=BR-Class43Rear
+Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-Mk3-TSO
 Constraint[Next][1]=BR-Mk3-TRB
 Constraint[Next][2]=BR-Mk3-TRFB
 Constraint[Next][3]=BR-Mk3-FO
 Constraint[Next][4]=BR-Mk3-TRFB-pullman
+
+driver[0]=1
+
+staff[2]=1
+multiple_working_type=14
 
 liverytype[0]=BR-Blue
 liverytype[1]=IC-Executive
@@ -182,6 +197,9 @@ gear=50
 smoke=Diesel
 speed=200
 power=1678
+# Fuel: 1836 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1836
+calibration_speed=200
 tractive_effort=80
 copyright=Kieron/Rollmaterial
 intro_year=1976
@@ -199,9 +217,15 @@ air_resistance=108
 
 weight=70
 axles=4
-cost=9331000
-runningcost=840
-fixed_cost=12480
+cost=41595616
+upgrade_cost=14558465
+runningcost=80
+fixed_cost=59490
+initial_overhaul_cost=10895282
+max_overhaul_cost=10895282
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=5
 sound=x84asrd84boxy-hst-valenta.wav
 # sound=konakaboom-hst-mtu.wav
 
@@ -217,7 +241,12 @@ Constraint[Prev][2]=BR-Mk3-TRFB
 Constraint[Prev][3]=BR-Mk3-FO
 Constraint[Prev][4]=BR-Mk3-TRFB-pullman
 
-Constraint[Next][0]=none
+Constraint[Next][0]=BR-Class43
+Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=14
 
 liverytype[0]=BR-Blue
 liverytype[1]=IC-Executive

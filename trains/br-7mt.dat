@@ -11,6 +11,11 @@ speed=160
 # by in-game tests. However, even this is out of line with other
 # locomotives, so extrapolated.
 power=639
+# Fuel: 17850 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for BR 7MT 'Britannia'; coal range at full bunker about 398 km.
+fuel_per_km=17850
+calibration_speed=160
+range=398
 tractive_effort=143
 copyright=Kieron
 intro_year=1951
@@ -26,14 +31,23 @@ way_wear_factor=147839
 weight=94
 # http://en.wikipedia.org/wiki/BR_Standard_Class_7
 axle_load=20
-cost=9849000
-runningcost=516
-fixed_cost=48208
+cost=13149269
+upgrade_cost=4602244
+runningcost=22
+fixed_cost=11502
+initial_overhaul_cost=619312
+max_overhaul_cost=1857935
+overhauls_before_max_cost=2
+max_distance_between_overhauls=341250
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 increase_maintenance_after_years=7
 years_before_maintenance_max_reached=13
 
 Constraint[Next][0]=BR-7MT-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/br-7mt_E.0.0
 EmptyImage[SE]=./locomotives/br-7mt_SE.0.0

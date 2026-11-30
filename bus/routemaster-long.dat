@@ -10,14 +10,23 @@ payload=72
 overcrowded_capacity=5
 speed=73
 power=86
+# Fuel: 320 mL per km at 73 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=320
+calibration_speed=73
 tractive_effort=14
 gear=50
 weight=7.87
 axle_load=5
-length=7
-cost=2500000
-runningcost=43
-fixed_cost=9302
+length=5
+cost=3942358
+upgrade_cost=1971179
+runningcost=14
+fixed_cost=999
+initial_overhaul_cost=92049
+max_overhaul_cost=184098
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1961
 intro_month=5
 retire_year=1968
@@ -32,6 +41,9 @@ max_loading_time=130
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=LT-revised
 liverytype[1]=LT-Green-revised

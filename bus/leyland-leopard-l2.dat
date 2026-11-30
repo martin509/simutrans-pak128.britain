@@ -17,15 +17,24 @@ payload=43
 # Leyland O.600 engine
 speed=75
 power=104
+# Fuel: 280 mL per km at 75 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=280
+calibration_speed=75
 tractive_effort=13
 gear=50
 # Guessed
 weight=10.6
 axles=2
-length=6
-cost=5025000
-runningcost=105
-fixed_cost=10617
+length=5
+cost=2537401
+upgrade_cost=1268701
+runningcost=13
+fixed_cost=977
+initial_overhaul_cost=90030
+max_overhaul_cost=180262
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1958
 intro_month=2
 retire_year=1965
@@ -39,6 +48,9 @@ sound=henergy1994-leyland-leopard.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Ribble-coach
 liverytype[1]=Southdown-standard

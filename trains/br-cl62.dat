@@ -7,6 +7,9 @@ smoke=Diesel
 # There is inconsistent information about the maximum speed, but this is a sensible guess for the production version.
 speed=175
 power=3000
+# Fuel: 3490 mL per km at 175 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3490
+calibration_speed=175
 gear=50
 tractive_effort=450
 copyright=Junna/Cake
@@ -20,9 +23,15 @@ payload=0
 length=11
 weight=126
 axles=6
-cost=1620000
-runningcost=1500
-fixed_cost=11125
+cost=69723021
+upgrade_cost=24403057
+runningcost=52
+fixed_cost=38928
+initial_overhaul_cost=8058722
+max_overhaul_cost=8058722
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=8
 
 increase_maintenance_after_years=30
 rolling_resistance=13
@@ -32,6 +41,8 @@ bidirectional=1
 
 # No multiple working fitted
 Constraint[Prev][0]=none
+
+driver[0]=1
 
 liverytype[0]=BR-Blue
 liverytype[1]=IC-Executive

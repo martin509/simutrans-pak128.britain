@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=815
 power=16740
+# Fuel: 2516 mL per km at 815 km/h (M: Spey RB.163). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=2516
+calibration_speed=815
 tractive_effort=93
 #gear=1
 freight=Passagiere
@@ -13,9 +16,15 @@ payload[1]=0
 payload[2]=89
 weight=23
 #length=8
-cost=19000000
-runningcost=101
-fixed_cost=63194
+cost=388547378
+upgrade_cost=194273689
+runningcost=0
+fixed_cost=2891034
+initial_overhaul_cost=9713785
+max_overhaul_cost=19427369
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1965
 intro_month=10
 retire_year=1979
@@ -38,6 +47,9 @@ range=1340
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=2
 
 EmptyImage[E]=images/BAC111_200_BUA.0.2
 EmptyImage[SE]=images/BAC111_200_BUA.0.1

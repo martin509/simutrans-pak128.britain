@@ -10,6 +10,10 @@ speed=76
 power=152
 # Calculated using data from: https://en.wikipedia.org/wiki/GWR_850_Class
 # assuming boiler pressure of 140psi and loss factor of 0.77.
+# Fuel: 9560 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 850 Class (rebuilt).
+fuel_per_km=9560
+calibration_speed=76
 tractive_effort=71
 copyright=Kieron/JamesPetts
 intro_year=1910
@@ -25,14 +29,23 @@ available_only_as_upgrade=1
 # Data not available, so guessed
 weight=38.7
 axle_load=14
-cost=3200000
-upgrade_price=55555
-runningcost=122
-fixed_cost=20200
+cost=4424808
+upgrade_cost=1438063
+upgrade_price=1438063
+runningcost=17
+fixed_cost=5677
+initial_overhaul_cost=285231
+max_overhaul_cost=855893
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=konakaboom-gwr-pannier.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-overall-brown
 liverytype[1]=WW1-Austerity

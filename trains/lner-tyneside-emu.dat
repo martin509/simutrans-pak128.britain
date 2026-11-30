@@ -4,6 +4,9 @@ engine_type=electric
 speed=90
 gear=80
 power=320
+# Fuel: 2510 Wh per km at 90 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2510
+calibration_speed=90
 tractive_effort=70
 copyright=Junna/Cake
 intro_year=1936
@@ -21,9 +24,15 @@ length=10
 
 weight=43
 axles=4
-cost=1512000
-runningcost=128
-fixed_cost=7260
+cost=4186611
+upgrade_cost=1255983
+runningcost=14
+fixed_cost=5995
+initial_overhaul_cost=334485
+max_overhaul_cost=477807
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=23
 
@@ -45,6 +54,9 @@ Constraint[Prev][3]=none
 
 Constraint[Next][0]=LNER-1937-Tyneside-EMU-rear
 Constraint[Next][1]=LNER-1937-Tyneside-EMU-rear-composite
+
+driver[0]=1
+multiple_working_type=29
 
 liverytype[0]=LNER
 liverytype[1]=BR-Early
@@ -90,9 +102,15 @@ length=10
 
 weight=31
 axles=4
-cost=1512000
-runningcost=0
-fixed_cost=1800
+cost=0
+upgrade_cost=0
+runningcost=14
+fixed_cost=5995
+initial_overhaul_cost=334485
+max_overhaul_cost=477807
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=23
 
@@ -111,6 +129,12 @@ Constraint[Prev][0]=LNER-1937-Tyneside-EMU-front
 Constraint[Next][0]=LNER-1937-Tyneside-EMU-front
 Constraint[Next][1]=LNER-1937-Tyneside-EMU-MPV
 Constraint[Next][2]=none
+
+
+staff[2]=1
+
+driver[0]=1
+multiple_working_type=29
 
 liverytype[0]=LNER
 liverytype[1]=BR-Early
@@ -156,9 +180,15 @@ length=10
 
 weight=31
 axles=4
-cost=1512000
-runningcost=0
-fixed_cost=1800
+cost=4051364
+upgrade_cost=1215409
+runningcost=14
+fixed_cost=5995
+initial_overhaul_cost=334485
+max_overhaul_cost=477807
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=23
 
@@ -177,6 +207,10 @@ Constraint[Prev][0]=LNER-1937-Tyneside-EMU-front
 Constraint[Next][0]=LNER-1937-Tyneside-EMU-front
 Constraint[Next][1]=LNER-1937-Tyneside-EMU-MPV
 Constraint[Next][2]=none
+
+
+driver[0]=1
+multiple_working_type=29
 
 liverytype[0]=LNER
 liverytype[1]=BR-Early
@@ -208,6 +242,9 @@ speed=90
 gear=80
 # These had four motors: https://en.wikipedia.org/wiki/LNER_Tyneside_electric_units
 power=640
+# Fuel: 5020 Wh per km at 90 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=5020
+calibration_speed=90
 tractive_effort=140
 copyright=Junna/Cake
 intro_year=1936
@@ -221,9 +258,15 @@ length=10
 
 weight=43
 axles=4
-cost=1620000
-runningcost=256
-fixed_cost=7350
+cost=4681172
+upgrade_cost=1404352
+runningcost=14
+fixed_cost=5995
+initial_overhaul_cost=334485
+max_overhaul_cost=477807
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=23
 
@@ -247,6 +290,9 @@ Constraint[Next][5]=SR-Maunsell-Parcels
 Constraint[Next][6]=BR-Mk1-POS
 Constraint[Next][7]=BR-Mk1-TPO
 Constraint[Next][8]=none
+
+driver[0]=1
+multiple_working_type=29
 
 liverytype[0]=LNER
 liverytype[1]=BR-Early

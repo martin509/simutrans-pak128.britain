@@ -4,6 +4,9 @@ engine_type=electric
 speed=177
 gear=80
 power=3730
+# Fuel: 16210 Wh per km at 177 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=16210
+calibration_speed=177
 tractive_effort=258
 copyright=Kieron/Rollmaterial
 intro_year=1987
@@ -20,9 +23,15 @@ air_resistance=120
 
 weight=85
 axles=4
-cost=6552000
-runningcost=373
-fixed_cost=11460
+cost=84618393
+upgrade_cost=29616337
+runningcost=44
+fixed_cost=32951
+initial_overhaul_cost=5898802
+max_overhaul_cost=5898802
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=8
 sound=treacher-rail-class-90.wav
 increase_maintenance_after_years=23
 
@@ -37,6 +46,9 @@ Constraint[Prev][2]=BR-Class89
 Constraint[Prev][3]=BR-Class90
 Constraint[Prev][4]=BR-Class91
 Constraint[Prev][5]=none
+
+driver[0]=1
+multiple_working_type=15
 
 liverytype[0]=IC-Swallow
 liverytype[1]=GNER

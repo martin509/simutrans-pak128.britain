@@ -7,6 +7,9 @@ gear=80
 # 57 electric horse power is 42.5KW, unlike the source states.
 # http://blackpool-trams.yolasite.com/railcoaches.php
 power=85
+# Fuel: 1538 Wh per km at 65 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1538
+calibration_speed=65
 tractive_effort=40
 copyright=James
 intro_year=1934
@@ -22,9 +25,15 @@ overcrowded_capacity=6
 # Guessed
 weight=11.4
 axles=4
-cost=410000
-runningcost=34
-fixed_cost=6342
+cost=2331502
+upgrade_cost=512931
+runningcost=7
+fixed_cost=1545
+initial_overhaul_cost=70046
+max_overhaul_cost=150387
+overhauls_before_max_cost=3
+max_distance_between_overhauls=96000
+overhaul_month_tenths=4
 sound=tom-tait-tram.wav
 
 can_lead_from_rear=1
@@ -40,6 +49,9 @@ upgrade[0]=Blackpool-ProgressTwin-Power
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Blackpool-green
 liverytype[1]=WW2-Austerity

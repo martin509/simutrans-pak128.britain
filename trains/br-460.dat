@@ -4,6 +4,9 @@ name=BR-460-DMSO
 engine_type=electric
 speed=160
 power=750
+# Fuel: 3196 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3196
+calibration_speed=160
 tractive_effort=75
 gear=80
 copyright=Kieron/jamespetts/James
@@ -26,9 +29,15 @@ air_resistance=117
 
 weight=45
 axles=4
-cost=1057500
-runningcost=113
-fixed_cost=6881
+cost=20329489
+upgrade_cost=7115220
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -50,6 +59,9 @@ Constraint[Next][1]=BR-460-TSO
 Constraint[Next][2]=BR-460-TCO
 Constraint[Next][3]=BR-460-TFO
 
+driver[0]=1
+multiple_working_type=62
+
 EmptyImage[E]=./railcars/br-460-front-gatex.1.4
 EmptyImage[SE]=./railcars/br-460-front-gatex.1.5
 EmptyImage[S]=./railcars/br-460-front-gatex.1.6
@@ -66,6 +78,9 @@ name=BR-460-MSO
 engine_type=electric
 speed=160
 power=750
+# Fuel: 3196 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3196
+calibration_speed=160
 tractive_effort=75
 copyright=Kieron/jamespetts/James
 intro_year=2000
@@ -85,9 +100,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=113
-fixed_cost=7583
+cost=20329489
+upgrade_cost=7115220
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -111,6 +132,7 @@ Constraint[Next][1]=BR-460-TSO
 Constraint[Next][2]=BR-460-TCO
 Constraint[Next][3]=BR-460-TFO
 Constraint[Next][4]=BR-460-DMLFO
+
 
 EmptyImage[E]=./railcars/br-460-middle-gatex.1.4
 EmptyImage[SE]=./railcars/br-460-middle-gatex.1.5
@@ -147,9 +169,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -173,6 +201,7 @@ Constraint[Next][1]=BR-460-TSO
 Constraint[Next][2]=BR-460-TCO
 Constraint[Next][3]=BR-460-TFO
 Constraint[Next][4]=BR-460-DMLFO
+
 
 EmptyImage[E]=./railcars/br-460-middle-gatex.1.4
 EmptyImage[SE]=./railcars/br-460-middle-gatex.1.5
@@ -209,9 +238,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -235,6 +270,7 @@ Constraint[Next][1]=BR-460-TSO
 Constraint[Next][2]=BR-460-TCO
 Constraint[Next][3]=BR-460-TFO
 Constraint[Next][4]=BR-460-DMLFO
+
 
 EmptyImage[E]=./railcars/br-460-middle-gatex.1.4
 EmptyImage[SE]=./railcars/br-460-middle-gatex.1.5
@@ -271,9 +307,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -298,6 +340,7 @@ Constraint[Next][2]=BR-460-TCO
 Constraint[Next][3]=BR-460-TFO
 Constraint[Next][4]=BR-460-DMLFO
 
+
 EmptyImage[E]=./railcars/br-460-middle-gatex.1.4
 EmptyImage[SE]=./railcars/br-460-middle-gatex.1.5
 EmptyImage[S]=./railcars/br-460-middle-gatex.1.6
@@ -314,6 +357,9 @@ name=BR-460-DMLFO
 engine_type=electric
 speed=160
 power=750
+# Fuel: 3196 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3196
+calibration_speed=160
 tractive_effort=75
 gear=80
 copyright=Kieron/jamespetts/James
@@ -335,9 +381,15 @@ air_resistance=117
 
 weight=45
 axles=4
-cost=1057500
-runningcost=113
-fixed_cost=6881
+cost=20329489
+upgrade_cost=7115220
+runningcost=30
+fixed_cost=21005
+initial_overhaul_cost=1172211
+max_overhaul_cost=1674644
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -357,6 +409,9 @@ Constraint[Prev][3]=BR-460-TFO
 
 Constraint[Next][0]=BR-460-DMSO
 Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=62
 
 EmptyImage[E]=./railcars/br-460-rear-gatex.1.4
 EmptyImage[SE]=./railcars/br-460-rear-gatex.1.5

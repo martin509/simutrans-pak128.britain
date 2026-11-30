@@ -5,6 +5,9 @@ gear=50
 smoke=Diesel-light
 speed=120
 power=212
+# Fuel: 377 mL per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=377
+calibration_speed=120
 tractive_effort=47
 copyright=Kieron/Rollmaterial/jamespetts
 intro_year=1987
@@ -21,10 +24,16 @@ brake_force=27
 
 weight=36
 axles=4
-cost=1960000
-upgrade_price=0
-runningcost=64
-fixed_cost=7021
+cost=7273076
+upgrade_cost=218212
+upgrade_price=218212
+runningcost=33
+fixed_cost=17444
+initial_overhaul_cost=973377
+max_overhaul_cost=1390625
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=spompeytransportvideo-class-150.wav
 
 can_lead_from_rear=1
@@ -54,6 +63,9 @@ Constraint[Prev][11]=br-159-rear
 Constraint[Prev][12]=none
 
 Constraint[Next][0]=br-156-rear
+
+driver[0]=1
+multiple_working_type=18
 
 liverytype[0]=Regional-Railways-Standard
 liverytype[1]=One
@@ -135,6 +147,9 @@ smoke=Diesel-light
 speed=120
 gear=50
 power=212
+# Fuel: 377 mL per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=377
+calibration_speed=120
 tractive_effort=47
 copyright=Kieron/Rollmaterial/jamespetts
 intro_year=1987
@@ -151,10 +166,16 @@ brake_force=27
 
 weight=36
 axles=4
-cost=1990000
-upgrade_price=1500
-runningcost=64
-fixed_cost=19036
+cost=7273076
+upgrade_cost=218212
+upgrade_price=218212
+runningcost=33
+fixed_cost=17444
+initial_overhaul_cost=973377
+max_overhaul_cost=1390625
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=1
 bidirectional=0
@@ -184,6 +205,9 @@ Constraint[Prev][11]=br-159-rear
 Constraint[Prev][12]=none
 
 Constraint[Next][0]=br-156-rear
+
+driver[0]=1
+multiple_working_type=18
 
 liverytype[0]=Regional-Railways-Standard
 liverytype[1]=One
@@ -265,6 +289,9 @@ smoke=Diesel-light
 speed=120
 gear=50
 power=212
+# Fuel: 377 mL per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=377
+calibration_speed=120
 tractive_effort=47
 copyright=Kieron/Rollmaterial/jamespetts
 intro_year=1987
@@ -282,9 +309,15 @@ rolling_resistance=13
 
 weight=36
 axles=4
-cost=1960000
-runningcost=64
-fixed_cost=7021
+cost=0
+upgrade_cost=0
+runningcost=33
+fixed_cost=17444
+initial_overhaul_cost=973377
+max_overhaul_cost=1390625
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=konakaboom-class-159.wav
 
 can_lead_from_rear=1
@@ -313,6 +346,10 @@ Constraint[Next][10]=br-144-1-front
 Constraint[Next][11]=BR-170Front
 Constraint[Next][12]=br-159-front
 Constraint[Next][13]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=18
 
 liverytype[0]=Regional-Railways-Standard
 liverytype[1]=One

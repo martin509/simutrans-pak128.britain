@@ -12,6 +12,9 @@ speed=62
 # 70hp - Baldwin p. 36
 power=52
 # Lower as assumed geared for high speed
+# Fuel: 400 mL per km at 62 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=400
+calibration_speed=62
 tractive_effort=5
 gear=50
 # Guessed
@@ -19,9 +22,15 @@ weight=5.5
 axles=2
 length=4
 # £885 chassis only in 1929: Baldwin p. 36
-cost=501200
-runningcost=56
-fixed_cost=9015
+cost=1421106
+upgrade_cost=710553
+runningcost=35
+fixed_cost=2549
+initial_overhaul_cost=102748
+max_overhaul_cost=102748
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1927
 intro_month=3
 retire_year=1930
@@ -35,6 +44,9 @@ max_loading_time=188
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Private

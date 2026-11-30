@@ -11,6 +11,10 @@ speed=105
 power=140
 # Calculated from data from Ahrons, pp. 72-3
 # Loss factor set at 0.7, assumed 100lbs boiler pressure. 
+# Fuel: 13390 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for MR 130 'Crampton'.
+fuel_per_km=13390
+calibration_speed=105
 tractive_effort=21
 copyright=James/jamespetts
 intro_year=1848
@@ -29,13 +33,22 @@ weight=22.2
 sound=lwalker-br-4mt-tank.wav
 # Cannot be greater than 10 to go with contemporary track
 axle_load=10
-cost=19540000
+cost=3106651
+upgrade_cost=1087227
 # These were, according to Ahrons, very fuel inefficient,
 # as they had no brick arch, so much heat energy was wasted.
-runningcost=226
-fixed_cost=40283
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493956
+max_overhaul_cost=1480655
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 Constraint[Next][0]=MR-130-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=MR-Early
 liverytype[1]=MR-Standard
@@ -78,8 +91,14 @@ brake_force=3
 # Weight not given in Ahrons, but guessed from contemporaneous types
 weight=14
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 
 Constraint[Prev][0]=MR-130

@@ -7,14 +7,23 @@ waytype=air
 engine_type=turbine
 speed=829
 power=16020
+# Fuel: 3645 mL per km at 829 km/h (S: E-190 at 1,124 km sector: 3.24 kg/km, x0.90, /0.80; CF34-). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3645
+calibration_speed=829
 tractive_effort=89
 freight=Passagiere
 payload=100
 weight=27.8
 #length=8
-cost=61173333
-runningcost=64
-fixed_cost=92481
+cost=675897464
+upgrade_cost=337948732
+runningcost=0
+fixed_cost=5029099
+initial_overhaul_cost=16897437
+max_overhaul_cost=33794873
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=2006
 intro_month=9
 # Single class
@@ -31,6 +40,9 @@ sound=bigpickle51-jet-takeoff.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=2
 
 EmptyImage[E]=./images/embraer-erj-190-ba_E.0.0
 EmptyImage[SE]=./images/embraer-erj-190-ba_SE.0.0

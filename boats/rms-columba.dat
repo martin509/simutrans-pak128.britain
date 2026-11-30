@@ -8,6 +8,9 @@ smoke=Steam
 sound=ship-horn_a.wav
 speed=39
 power=650
+# Fuel: 16358 g per km at 39 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=16358
+calibration_speed=39
 freight=Passagiere
 payload[0]=0
 payload[1]=0
@@ -16,9 +19,15 @@ payload[3]=0
 payload[4]=500
 weight=500
 length=12
-cost=318000000
-runningcost=107
-fixed_cost=732500
+cost=49109977
+upgrade_cost=33728057
+runningcost=0
+fixed_cost=26600
+initial_overhaul_cost=982057
+max_overhaul_cost=2455647
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1878
 intro_month=6
 retire_year=1901
@@ -38,6 +47,10 @@ range=130
 
 Constraint[Next][0]=RMSColumbaMail
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=16
+staff[9]=6
 
 EmptyImage[E]=./images/rms-columba_E.0.0
 EmptyImage[SE]=./images/rms-columba_SE.0.0

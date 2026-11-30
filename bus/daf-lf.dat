@@ -9,15 +9,25 @@ payload=8
 engine_type=diesel
 smoke=Diesel-light
 power=87
+# Fuel: 210 mL per km at 100 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=210
+calibration_speed=100
 tractive_effort=20
 gear=50
 speed=100
 weight=7.5
 axle_load=8
+length=4
 way_wear_factor=20000
-cost=100000
-runningcost=17
-fixed_cost=8052
+cost=662106
+upgrade_cost=331053
+runningcost=11
+fixed_cost=624
+initial_overhaul_cost=128384
+max_overhaul_cost=385152
+overhauls_before_max_cost=2
+max_distance_between_overhauls=400000
+overhaul_month_tenths=5
 intro_year=2002
 intro_month=5
 
@@ -28,6 +38,8 @@ fixed_maintenance=0
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/daf-lf-bulk-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/daf-lf-bulk-empty_SE.0.0,-13,0
@@ -97,15 +109,25 @@ payload=8
 engine_type=diesel
 smoke=Diesel-light
 power=87
+# Fuel: 210 mL per km at 100 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=210
+calibration_speed=100
 tractive_effort=20
 gear=50
 speed=100
 weight=7.5
 axle_load=8
+length=4
 way_wear_factor=20000
-cost=100000
-runningcost=17
-fixed_cost=8052
+cost=662106
+upgrade_cost=331053
+runningcost=11
+fixed_cost=624
+initial_overhaul_cost=128384
+max_overhaul_cost=385152
+overhauls_before_max_cost=2
+max_distance_between_overhauls=400000
+overhaul_month_tenths=5
 intro_year=2002
 intro_month=5
 
@@ -116,6 +138,8 @@ fixed_maintenance=0
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/daf-lf-long-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/daf-lf-long-empty_SE.0.0,-13,0
@@ -156,15 +180,25 @@ payload=13
 engine_type=diesel
 smoke=Diesel-light
 power=87
+# Fuel: 210 mL per km at 100 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=210
+calibration_speed=100
 tractive_effort=20
 gear=50
 speed=100
 weight=7.5
 axle_load=8
+length=4
 way_wear_factor=20000
-cost=100000
-runningcost=17
-fixed_cost=8052
+cost=361332
+upgrade_cost=180666
+runningcost=5
+fixed_cost=171
+initial_overhaul_cost=56118
+max_overhaul_cost=168554
+overhauls_before_max_cost=2
+max_distance_between_overhauls=400000
+overhaul_month_tenths=5
 intro_year=2002
 intro_month=5
 
@@ -175,6 +209,8 @@ fixed_maintenance=0
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/daf-lf-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/daf-lf-piece_SE.0.0,-13,0
@@ -196,14 +232,24 @@ payload=13
 engine_type=diesel
 smoke=Diesel-light
 power=87
+# Fuel: 210 mL per km at 100 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=210
+calibration_speed=100
 tractive_effort=20
 speed=100
 weight=7.5
 axle_load=8
+length=4
 way_wear_factor=20000
-cost=100000
-runningcost=17
-fixed_cost=8052
+cost=952787
+upgrade_cost=476394
+runningcost=13
+fixed_cost=777
+initial_overhaul_cost=159874
+max_overhaul_cost=479623
+overhauls_before_max_cost=2
+max_distance_between_overhauls=400000
+overhaul_month_tenths=5
 intro_year=2002
 intro_month=5
 
@@ -214,6 +260,8 @@ fixed_maintenance=0
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/daf-lf-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/daf-lf-cool_SE.0.0,-13,0
@@ -234,14 +282,24 @@ payload=13
 engine_type=diesel
 smoke=Diesel-light
 power=87
+# Fuel: 210 mL per km at 100 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=210
+calibration_speed=100
 tractive_effort=20
 gear=50
 speed=100
 weight=7.5
 axles=2
-cost=100000
-runningcost=17
-fixed_cost=8052
+length=4
+cost=952787
+upgrade_cost=476394
+runningcost=13
+fixed_cost=777
+initial_overhaul_cost=159874
+max_overhaul_cost=479623
+overhauls_before_max_cost=2
+max_distance_between_overhauls=400000
+overhaul_month_tenths=5
 intro_year=2002
 intro_month=5
 
@@ -252,6 +310,8 @@ fixed_maintenance=0
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/daf-lf-livestock_E.0.0,-33,14
 EmptyImage[SE]=./images/daf-lf-livestock_SE.0.0,-13,0
@@ -272,14 +332,24 @@ payload=400
 engine_type=diesel
 smoke=Diesel-light
 power=87
+# Fuel: 210 mL per km at 100 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=210
+calibration_speed=100
 tractive_effort=20
 gear=50
 speed=100
 weight=7.5
 axles=2
-cost=100000
-runningcost=17
-fixed_cost=8052
+length=4
+cost=506673
+upgrade_cost=253336
+runningcost=8
+fixed_cost=459
+initial_overhaul_cost=94471
+max_overhaul_cost=283414
+overhauls_before_max_cost=2
+max_distance_between_overhauls=400000
+overhaul_month_tenths=5
 intro_year=2002
 intro_month=5
 
@@ -290,6 +360,8 @@ fixed_maintenance=0
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/daf-lf-post_E.0.0,-33,14
 EmptyImage[SE]=./images/daf-lf-post_SE.0.0,-13,0

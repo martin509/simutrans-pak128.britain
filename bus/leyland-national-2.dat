@@ -6,6 +6,9 @@ speed=75
 gear=50
 # Leyland O.680 engine
 power=114
+# Fuel: 310 mL per km at 75 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=310
+calibration_speed=75
 tractive_effort=18
 copyright=Kieron
 intro_year=1980
@@ -21,9 +24,15 @@ length=6
 
 weight=9
 axles=2
-cost=7250000
-runningcost=35
-fixed_cost=13552
+cost=2700966
+upgrade_cost=1384771
+runningcost=15
+fixed_cost=1109
+initial_overhaul_cost=216194
+max_overhaul_cost=345991
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 sound=leyland-atlantean-an68-ff3170.wav
 
 comfort=43
@@ -35,6 +44,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+driver[5]=1
+
 liverytype[0]=LT-revised
 liverytype[1]=Leaf-Green
 liverytype[2]=Poppy-Red
@@ -76,6 +87,9 @@ speed=75
 gear=50
 # Leyland O.680 engine
 power=114
+# Fuel: 310 mL per km at 75 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=310
+calibration_speed=75
 tractive_effort=18
 copyright=Kieron
 intro_year=1980
@@ -89,9 +103,15 @@ overcrowded_capacity=18
 length=6
 
 weight=9
-cost=7715000
-runningcost=35
-fixed_cost=14036
+cost=2700966
+upgrade_cost=1346417
+runningcost=15
+fixed_cost=1098
+initial_overhaul_cost=214175
+max_overhaul_cost=342761
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 sound=leyland-atlantean-an68-ff3170.wav
 
 comfort=43
@@ -103,6 +123,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+driver[5]=1
+
 liverytype[0]=LT-revised
 liverytype[1]=Leaf-Green
 liverytype[2]=Poppy-Red

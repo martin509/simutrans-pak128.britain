@@ -3,6 +3,9 @@ name=BR-380(front)
 engine_type=electric
 speed=160
 power=750
+# Fuel: 3196 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3196
+calibration_speed=160
 tractive_effort=100
 gear=80
 copyright=Kieron/jamespetts/James
@@ -21,9 +24,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1057500
-runningcost=150
-fixed_cost=6881
+cost=20329489
+upgrade_cost=7115220
+runningcost=34
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=video47-class-350.wav
 
 min_loading_time=17
@@ -39,6 +48,9 @@ Constraint[Prev][0]=BR-380(rear)
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-380(centre1)
+
+driver[0]=1
+multiple_working_type=56
 
 EmptyImage[E]=./railcars/br-380-front.1.4
 EmptyImage[SE]=./railcars/br-380-front.1.5
@@ -73,9 +85,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=34
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=55
@@ -90,6 +108,7 @@ Constraint[Prev][0]=BR-380(front)
 
 Constraint[Next][0]=BR-380(centre2)
 Constraint[Next][1]=BR-380(rear)
+
 
 EmptyImage[E]=./railcars/br-380-panto.1.4
 EmptyImage[SE]=./railcars/br-380-panto.1.5
@@ -124,9 +143,15 @@ rolling_resistance=13
 
 weight=40
 axles=4
-cost=1899100
-runningcost=0
-fixed_cost=3956
+cost=8879895
+upgrade_cost=3107862
+runningcost=34
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=55
@@ -140,6 +165,7 @@ way_constraint_permissive[2]=2
 Constraint[Prev][0]=BR-380(centre1)
 
 Constraint[Next][0]=BR-380(rear)
+
 
 EmptyImage[E]=./railcars/br-380-middle.1.4
 EmptyImage[SE]=./railcars/br-380-middle.1.5
@@ -157,6 +183,9 @@ name=BR-380(rear)
 engine_type=electric
 speed=160
 power=750
+# Fuel: 3196 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3196
+calibration_speed=160
 tractive_effort=100
 gear=80
 copyright=Kieron/jamespetts/James
@@ -175,9 +204,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1057500
-runningcost=150
-fixed_cost=6881
+cost=20329489
+upgrade_cost=7115220
+runningcost=34
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=55
@@ -193,6 +228,9 @@ Constraint[Prev][1]=BR-380(centre1)
 
 Constraint[Next][0]=BR-380(front)
 Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=56
 
 EmptyImage[E]=./railcars/br-380-rear.1.4
 EmptyImage[SE]=./railcars/br-380-rear.1.5

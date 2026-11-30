@@ -9,14 +9,24 @@ payload=32
 overcrowded_capacity=3
 speed=55
 power=71
+# Fuel: 1450 Wh per km at 55 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=1450
+calibration_speed=55
 tractive_effort=51
 gear=80
 # Guessed
 weight=6.2
 axles=2
-cost=240000
-runningcost=21
-fixed_cost=9900
+length=5
+cost=1949984
+upgrade_cost=974992
+runningcost=20
+fixed_cost=1425
+initial_overhaul_cost=131210
+max_overhaul_cost=262622
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1947
 intro_month=3
 retire_year=1959
@@ -31,6 +41,9 @@ max_loading_time=64
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=LT
 liverytype[1]=Glasgow-Corporation-standard

@@ -5,6 +5,11 @@ smoke=Steam
 speed=155
 # Extrapolated
 power=548
+# Fuel: 15790 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for SR Rebuilt 'West Country'; coal range at full bunker about 323 km.
+fuel_per_km=15790
+calibration_speed=155
+range=323
 tractive_effort=123
 copyright=Kieron/JamesPetts
 # http://www.semgonline.com/steam/blp_dat.html
@@ -24,10 +29,16 @@ axle_load=20
 way_wear_factor=127325
 # See here for pricing details: http://www.semgonline.com/steam/blp51.html
 # Each rebuild was estimated to cost approx. £5,428 in 1954
-cost=9992500
-upgrade_price=6450000
-runningcost=406
-fixed_cost=60818
+cost=13256256
+upgrade_cost=4308334
+upgrade_price=4308334
+runningcost=30
+fixed_cost=15727
+initial_overhaul_cost=598520
+max_overhaul_cost=1795156
+overhauls_before_max_cost=2
+max_distance_between_overhauls=195223
+overhaul_month_tenths=15
 sound=the-mart-ban-rebuilt-wc.wav
 
 increase_maintenance_after_years=3
@@ -36,6 +47,9 @@ years_before_maintenance_max_reached=10
 available_only_as_upgrade=1
 
 Constraint[Next][0]=BR-7MT-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/sr-wc-4-6-2-rebuilt_E.0.0
 EmptyImage[SE]=./locomotives/sr-wc-4-6-2-rebuilt_SE.0.0

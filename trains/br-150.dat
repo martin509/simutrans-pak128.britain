@@ -4,6 +4,9 @@ engine_type=diesel
 smoke=Diesel-light
 speed=121
 power=212
+# Fuel: 406 mL per km at 121 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=406
+calibration_speed=121
 gear=50
 tractive_effort=36
 copyright=Kieron/Jamespetts/Rollmaterial
@@ -22,9 +25,15 @@ rolling_resistance=13
 
 weight=36
 axles=4
-cost=1840000
-runningcost=64
-fixed_cost=6958
+cost=7273076
+upgrade_cost=2545476
+runningcost=32
+fixed_cost=16691
+initial_overhaul_cost=931390
+max_overhaul_cost=1330470
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=spompeytransportvideo-class-150.wav
 
 can_lead_from_rear=1
@@ -53,6 +62,9 @@ Constraint[Prev][12]=none
 
 Constraint[Next][0]=br-150-rear
 Constraint[Next][1]=br-150-centre
+
+driver[0]=1
+multiple_working_type=18
 
 liverytype[0]=Provincial
 liverytype[1]=Sprinter
@@ -102,6 +114,9 @@ engine_type=diesel
 smoke=Diesel-light
 speed=121
 power=212
+# Fuel: 406 mL per km at 121 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=406
+calibration_speed=121
 gear=50
 tractive_effort=36
 copyright=Kieron/Jamespetts/Rollmaterial
@@ -120,9 +135,15 @@ rolling_resistance=13
 
 weight=36
 axles=4
-cost=1840000
-runningcost=64
-fixed_cost=958
+cost=7273076
+upgrade_cost=2545476
+runningcost=32
+fixed_cost=16691
+initial_overhaul_cost=931390
+max_overhaul_cost=1330470
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=24
 
@@ -137,6 +158,7 @@ comfort[1]=82
 Constraint[Prev][0]=br-150-front
 
 Constraint[Next][0]=br-150-rear
+
 
 liverytype[0]=Provincial
 liverytype[1]=Sprinter
@@ -188,6 +210,9 @@ smoke=Diesel
 speed=121
 gear=50
 power=212
+# Fuel: 406 mL per km at 121 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=406
+calibration_speed=121
 tractive_effort=36
 copyright=Kieron/Jamespetts/Rollmaterial
 intro_year=1984
@@ -204,9 +229,15 @@ brake_force=27
 rolling_resistance=13
 
 weight=36
-cost=1840000
-runningcost=64
-fixed_cost=6958
+cost=0
+upgrade_cost=0
+runningcost=32
+fixed_cost=16691
+initial_overhaul_cost=931390
+max_overhaul_cost=1330470
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=24
 
@@ -236,6 +267,10 @@ Constraint[Next][10]=br-144-1-front
 Constraint[Next][11]=BR-170Front
 Constraint[Next][12]=br-159-front
 Constraint[Next][13]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=18
 
 liverytype[0]=Provincial
 liverytype[1]=Sprinter

@@ -8,6 +8,9 @@ waytype=air
 engine_type=petrol
 speed=503
 power=5904
+# Fuel: 3298 mL per km at 503 km/h (M: L-049 Constellation, 4x2,200 hp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3298
+calibration_speed=503
 tractive_effort=32
 freight=Passagiere
 # Payload: 10.3t
@@ -18,10 +21,16 @@ payload[3]=0
 payload[4]=60
 weight=28.8
 #length=8
-cost=10900000
-upgrade_price=5000
-runningcost=263
-fixed_cost=57569
+cost=152517706
+upgrade_cost=4022497
+upgrade_price=4022497
+runningcost=0
+fixed_cost=997650
+initial_overhaul_cost=3352115
+max_overhaul_cost=6704028
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1943
 intro_month=1
 retire_year=1946
@@ -50,6 +59,9 @@ upgrade[0]=lockheed-l049-constellation-high-density
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=5
+staff[11]=2
+
 EmptyImage[E]=./images/lockheed-l049-constellation_E.0.0
 EmptyImage[SE]=./images/lockheed-l049-constellation_SE.0.0
 EmptyImage[S]=./images/lockheed-l049-constellation_S.0.0
@@ -69,6 +81,9 @@ waytype=air
 engine_type=petrol
 speed=503
 power=5904
+# Fuel: 3298 mL per km at 503 km/h (M: L-049 Constellation, 4x2,200 hp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3298
+calibration_speed=503
 tractive_effort=32
 freight=Passagiere
 # Payload: 10.3t
@@ -78,10 +93,16 @@ payload[2]=0
 payload[3]=81
 weight=28.8
 #length=8
-cost=10900000
-upgrade_price=5000
-runningcost=263
-fixed_cost=57569
+cost=152517706
+upgrade_cost=5217720
+upgrade_price=5217720
+runningcost=0
+fixed_cost=1294126
+initial_overhaul_cost=4348100
+max_overhaul_cost=8696403
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1943
 intro_month=1
 retire_year=1946
@@ -108,6 +129,9 @@ upgrade[0]=lockheed-l049-constellation
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=5
+staff[11]=2
 
 EmptyImage[E]=./images/lockheed-l049-constellation_E.0.0
 EmptyImage[SE]=./images/lockheed-l049-constellation_SE.0.0

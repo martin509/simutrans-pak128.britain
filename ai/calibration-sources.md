@@ -1,6 +1,6 @@
 ---
 status: draft
-verified: New ex-15 @ b8f011fcd (working tree)
+verified: New ex-15 working tree, 2026-11-29
 ---
 # Calibration sources
 
@@ -45,13 +45,13 @@ from observed values.
 | Series | Measures | Sources | Coverage | Config use |
 |---|---|---|---|---|
 | General consumer prices | UK price level | officialdata.org UK inflation (RPI-linked before 1988, CPI after) | 1750-2026 | `general` |
-| Rail fares | UK rail fares | ONS series DOCW (Jan 1987 = 100) | 1987-2026, linked to earlier fare anchors | `passenger fare` |
+| Passenger fares | UK rail fares and UK bus fare receipts per fare-paying passenger-mile | Bus: Traffic Commissioners' Seventh Annual Reports via *Commercial Motor*, 13 January 1939; Annual Abstract of Statistics tables 230, 234 and 244 (1949-1970), 10.17 (1971-1974), 238 (1960-1967 trip lengths) and 10.2 (1968-1974 trip lengths); DfT local bus fares index shape 1974-2004; DfT BUS0501/BUS05ai passenger fare receipts, BUS03a_mi passenger miles and BUS01c concessionary journeys 2005-2026. Rail: earlier fare anchors to 1937 | Rail 1750-1937; bus fare receipts per fare-paying passenger-mile 1937-2026; projected to 2050 | `passenger fare` |
 | Postage | Inland letter rate | GBPS rate tables; Postal Museum; Hansard 1925 | 1750-2026 | `mail rate` |
 | Coal | English coal price | Publisher not recorded in `fuel.tab`; the file says only "English coal prices" | 1750-2026 | `fuel[steam]` |
 | Road fuel | Petrol and diesel pump prices | DESNZ annual average road fuel prices | 1900-2026 | `fuel[petrol]`, `fuel[diesel]` |
 | Electricity | Non-domestic electricity price | DESNZ QEP table 3.4.1, excluding CCL | 1900-2026 | `fuel[electric]` |
 | Jet fuel | Jet fuel price | EUROCONTROL/IATA (Platts) | 1900-2026 | `fuel[turbine]` |
-| Wages | Average and occupational earnings | ONS AWE series a3wx; measuringworth | 1750-2026 | `staff[*]` |
+| Wages | Railway, tram and general wages | Board of Trade railway and public-utility enquiries 1906-1907; Hansard 1922, 1925, 1962, 1976 and 1980; Williamson 1982 (via Stanier's archived page); Simutrans forum topic 6521; *British Labour Statistics: Historical Abstract 1886-1968* Table 50; New Earnings Survey April 1980 (ONS adhoc 005457); ONS ASHE 4-digit occupational timeseries 1999-2016 and Table 14.7a 2017-2026 | 1710-2026 measured, projected to 2050 | `staff[*]` |
 | Corporation tax | UK main rate | GOV.UK rates and allowances | 1798-2023 | `corporation tax` |
 | Bank Rate | Bank of England policy rate | Bank of England Bank Rate history | 1750-2025 | `base rate` |
 | Building construction | Nominal price of building work | Mitchell, *British Historical Statistics* (1988) Ch VII Table 8, building costs (1930=100), 1845-1938; Holmans, *Historical Statistics of Housing in Britain*, Table M.10, construction costs (1958-60=100), 1939-1970, with 1940-1947 from Mitchell and Deane, *Abstract of British Historical Statistics* (1962) Ch IX Table 4; BIS output price index, all new construction, 1955-2013; ONS construction output price index, all new work, 2014-2026. The first two are taken from the Bank of England "A millennium of macroeconomic data" workbook, sheet A32, columns S and T. Before 1845 the 1845 real level is held and tracks the general index (backcast tested against a wage-based alternative; see [prices-config](prices-config.md)) | 1845-2026, backcast to 1750 | `buildings` |
@@ -60,12 +60,18 @@ from observed values.
 | Urban land | UK residential land price | JST Macrohistory Database UK nominal house price index (1900-1995 proxy); ONS land underlying dwellings, AN.21111 (1995-2025) | 1899-2025 | `city land` |
 | Vehicles | Purchase prices of transport equipment | Feinstein 1972 table 63 column 6 (railway rolling stock, 1856-1938) and column 4 (plant and machinery, 1938-1965); Blue Book 1997 tables 13.2 and 13.4 (vehicles, ships and aircraft, 1965-1997); the 1997 real level held thereafter | 1750-2050 | `vehicle purchase` (implemented) |
 | Vehicle maintenance | Repair and servicing prices | ONS RPI DOCT; CPI maintenance and repair components; wage and parts indices | 1987-2026; earlier under research | `vehicle maintenance` (planned) |
+| Car access | Share of households with a car or van, by income quintile | National Travel Survey table NTS0703, "Household car availability by household income quintile: England, 2002 onwards" (DfT, NTS 2025 release, 10 September 2026), value = 100 minus the "no car or van" percentage; the general Great Britain vehicle-availability series in DfT Transport Statistics Great Britain 2008, section 9, is the anchor for the 1951-2001 rows, which are extrapolations, not measurements | 2002-2025 measured; 1951-2001 extrapolated; 2030 and 2050 projected by a logarithmic continuation of the 2002-2025 trend, with the three highest classes held at their 2025 equality | `privatecar.tab` |
 | Freight | Rail freight revenue per ton-mile | Canal Acts and Acworth 1905 (pre-1845); Cmd. 525 (1920) and HANSARD charge changes (1913-1923); Ministry of Transport monthly Railway Statistics via NBER (1920-1931); Annual Abstract of Statistics (1938-1951); BR Facts and Figures and GERS yearbooks RH087/RH062/RH071 (1948-1977); Serpell 1982 (real, cross-check); ORR Table 1310 and nominal freight income (1982-2026) | 1750-2050 | `goods rate` (implemented) |
+| Stop waiting comfort | Maximum comfortable and tolerable waiting time, and comfortable waiting capacity, at passenger stops and station buildings | Board of Trade, *Requirements ... in regard to the Opening of Railways* (1892/1902); Hansard 1889-90, 1940 and 1957; Quick, *Railway Passenger Stations in Great Britain* (RCHS 2023); Network Rail NR/GN/CIV/100/03 (2023) and NR/GN/CIV/200/03 (2022); DfT, *Rail Passenger Experience of Disruption Handling* (2021); CAA CAP 1258 (2015); Heathrow Winter Resilience Enquiry (2011); TRB TRR 817 (1981); IATA ADRM; Fan et al. (2016); Arhin et al. (2019); Shore (1898); Woodforde diaries; Harper (1903); Watson (1917); Place (1990) | 1700-2026 | `maximum_comfortable_wait_minutes`, `maximum_tolerable_wait_minutes` and `comfort_capacity` in `New/stations/*.dat` |
 
 The general index measures consumer prices. Land, construction and vehicles are assets or
 investment goods whose real prices can diverge from consumer prices by a large factor. The
 registry exists so that each price type is tied to the series that measures that type, not to
 the general index by default.
+
+Stop waiting comfort is recorded in the headers of the affected `New/stations/*.dat` files and in
+[comfort/stop-waiting](comfort/stop-waiting.md); the evidence and source records are in
+[comfort/stop-waiting-evidence](comfort/stop-waiting-evidence.md).
 
 ## Splicing and cross-checks
 
@@ -79,6 +85,10 @@ the general index by default.
 - The land series are first-pass: `country land` is an England series and `city land` uses a
   house price proxy before 1995 and a total land value, not a value per dwelling, after it.
   They will be revisited when the engine models land value per tile.
+- `privatecar.tab` is a measured block (NTS0703, 2002 onwards) behind extrapolated rows
+  (1951-2001). NTS revises earlier years at each release, so replace the whole 2002-latest
+  block from the current NTS0703 rather than appending the new year alone; the 2026 release
+  changed the 2009 and 2013 values that the 2024 copy had recorded.
 - `buildings` is a four-block chain: Mitchell's building cost index (1845-1938), Holmans's
   construction cost index (1939-1954), the BIS output price index for all new construction
   (1955-2013) and the ONS construction output price index for all new work (2014-2026). The
@@ -89,6 +99,11 @@ the general index by default.
   reaches back that far. The consequence is that the pre-1980 range of that index carries
   building prices. The method, the link factors and the test that rejected the forum structure
   prices as a substitute are in [prices-infrastructure](prices-infrastructure.md).
+- `staff[*]` is compiled as nominal annual old pence and converted at **×10/3** to the engine's
+  monthly Simucents: 1 old penny = 80 Simucents at the revenue rate, divided by 12 months and by
+  the engine's ×2 monthly factor. The anchor table, the measured/derived/estimated status and the
+  remaining gaps are in [staff-wages](staff-wages.md) and
+  [staff-wages/reconstruction](staff-wages/reconstruction.md).
 
 ## Open questions
 

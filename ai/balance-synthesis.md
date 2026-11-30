@@ -1,6 +1,6 @@
 ---
 status: draft
-verified: none
+verified: New ex-15 @ e01f6b504 (cost-pass-2026-11-29), 2026-11-29
 ---
 # Balance synthesis
 
@@ -12,9 +12,11 @@ effect, the decisions, and the measurements outstanding.
 Sources: [vehicle-cost-evidence](vehicle-cost-evidence.md), [base-maintenance](vehicle-cost/base-maintenance.md),
 [infrastructure-cost-synthesis](infrastructure-cost-synthesis.md), [balance-conversion-check](balance-conversion-check.md),
 [fuel-evidence](fuel-evidence.md), [staff-wages](staff-wages.md), [prices-config](prices-config.md),
-[goods-rate-evidence](goods-rate-evidence.md), `New/config/prices.tab`. **No `.dat` or `config` file has
-been changed.** Every figure is quoted with a link or is arithmetic shown in the text. `[ASSUMPTION]`
-marks a working assumption no source supports; `[UNVERIFIED]` an agent inference.
+[goods-rate-evidence](goods-rate-evidence.md), `New/config/prices.tab`. The `.dat` files carry the
+cost-balancing targets and `New/config/simuconf.tab` carries the five engine settings; the pass
+record is [dat-pass-2026-11-29](cost-balancing/dat-pass-2026-11-29.md). Every figure is quoted with a
+link or is arithmetic shown in the text. `[ASSUMPTION]` marks a working assumption no source
+supports; `[UNVERIFIED]` an agent inference.
 
 ## 1. The conversion basis
 
@@ -29,12 +31,30 @@ Simucredit. The pakset uses two conversions because the engine has two timescale
 The ratio between them is 76.0917, the workbook's time compression.
 [prices-config](prices-config.md), [balance-conversion-check](balance-conversion-check.md)
 
-**The capital rate is settled by measurement.** [balance-conversion-check](balance-conversion-check.md)
-reads the engine's tooltip path: `set_scale` multiplies the `.dat` value by `meters_per_tile / 1000`,
-the tooltip multiplies by `base_meters_per_tile / meters_per_tile`, the length factors cancel, and
-`money_to_string` divides by 100. Two screenshots of `wssri-intermediate` (`cost=90000`, forge 15,000)
-confirm it: (90,000 + 15,000) × 0.00396311 = **£416 a kilometre**. They display 1,974.00 and 1,100.00,
-the same object under the `infrastructure` index at 188 (1930) and 104.76 (about 1910).
+**The capital rate is settled by the engine path and the in-game confirmation.**
+[balance-conversion-check](balance-conversion-check.md): `set_scale` multiplies the `.dat` value by
+`meters_per_tile / 1000`, the tooltip multiplies by `1000 / meters_per_tile`, the length factors
+cancel, and the display divides by 100. At 125 m/tile and 1900, `wssri` (`cost=75000`) displays
+750.00 a kilometre and `wssr_light` (`cost=32000`) 320.00, exactly `.dat × 0.01`. The 97.5 lb
+`wssri-intermediate` with its 15,000 forge gives (90,000 + 15,000) × 0.00396311 = **£416 a
+kilometre**.
+
+**Each object type is indexed by its own series.** `.dat` values are 1900 nominal. Vehicle `cost`
+is indexed by `vehicle purchase`, vehicle running and fixed by `general`, ways/tunnels/bridges/way
+objects/signals by `infrastructure`, and buildings by `buildings`. The series diverge: in 2026
+`vehicle purchase` is 0.90 times `general`, `infrastructure` 0.57 and `buildings` 1.35. The
+2026-11-22 rebuild of the two cost workbooks uses the type series on both sides of every
+comparison; the first version deflated everything with `general`. [prices-config](prices-config.md)
+`[USER-DIRECTION:2026-11-22]`
+
+**Per-month charges are doubled.** `calc_adjusted_monthly_figure` = 2^(22-18) / INT(1000/125) = 2 at
+the pakset settings, and it applies to vehicle `fixed_cost`, to way/tunnel/bridge/way-object
+maintenance (`finance_t::get_maintenance_with_bits`) and to building maintenance. The structured way
+tooltip applies the doubling, uses `maintenance_milli` for the exact per-tile fraction, and indexes
+the line with the tool's own series (`infrastructure` for ways, bridges, tunnels and way objects;
+`buildings` for stations, depots, signalboxes and headquarters). It therefore matches the charge.
+[vehicle-cost-model](vehicle-cost-model.md)
+`[CODE simutrans-extended ex-15 @ 3a648db873 and working tree, 2026-11-28]`
 
 **The revenue rate is pinned by two independent anchors:**
 
@@ -46,7 +66,10 @@ the same object under the `infrastructure` index at 188 (1930) and 104.76 (about
 
 **The fare index does no work at 1900.** `passenger fare` is flat at 100 from 1750 to 1914 and `general`
 is 100 at 1900, so the **fare-to-general ratio at 1900 is 1.00**: any fare error is in the level, not the
-series. (At 2026 the ratio is 7,073 ÷ 16,281 = 0.43.) `New/config/prices.tab`
+series. (At 2026 the ratio is 16,274 ÷ 16,281 = 1.00.) The series holds its 1937 absolute
+value, takes the bus rate of change per passenger-mile from 1937 onward, and projects the
+2026 level with `general` to 2050; the class rationale is in [prices-config](prices-config.md).
+`New/config/prices.tab`
 
 ## 2. The representative railway, 1900, from measured sources
 
@@ -84,6 +107,9 @@ rates give £237.68, 11 per cent lower.
 
 ## 3. The same railway priced with the pakset's data
 
+The table is the pre-pass baseline, kept to measure the correction; the applied `.dat` values are in
+[dat-pass-2026-11-29](cost-balancing/dat-pass-2026-11-29.md).
+
 ### 3.1 Operating account
 
 Per train-kilometre in Simucents, the unit the player pays and receives. No rate assumption enters this
@@ -105,17 +131,23 @@ table.
 Arithmetic: `runningcost` 199 is per kilometre by definition; standing charges are `fixed_cost × 2` a
 month ([vehicle-cost-model](vehicle-cost-model.md)) × 12 ÷ 37,000 km; way maintenance is
 550 × 0.125 × 16 × 12 ÷ 12,410 km and station maintenance (11,800 + 2 × 2,700) × 0.125 × 12 ÷ 5 ÷
-12,410; crew is £266.72 ÷ 37,000 km at the revenue rate.
+12,410; crew is £266.72 ÷ 37,000 km at the revenue rate (1907 earnings: driver 45s 11d, fireman
+27s 5d, guard 29s 3d).
 
-**The pakset charges no crew at all.** Only two of the 871 train `.dat` files declare any `staff`, and
-an undeclared type is absent from the engine's staff map rather than defaulted.
-`[CODE New ex-15 @ 8d0603d81]` The 138.4 is the whole crew cost, not an addition. `staff.tab` would
-charge 32,052 Simucents a month for the same three men, or 10.4 a train-kilometre: 13 times too low.
+**The pakset charges crew almost nowhere.** Only two of the 871 train `.dat` files declare any
+`staff`, and an undeclared type is absent from the engine's staff map rather than defaulted.
+`[CODE New ex-15 @ 8d0603d81]` The 138.4 is the whole crew cost, not an addition. `staff.tab` now
+charges the measured 1907 rates, or 123.3 Simucents a train-kilometre (driver £104, fireman
+£61.75, guard £71.93; [staff-wages/reconstruction](staff-wages/reconstruction.md)); the remaining
+gap is coverage, not the wage level.
 
 **The timescale caveat.** Per-month charges are 76 times smaller in pounds than per-kilometre charges of
 the same engine value. Way maintenance therefore reads 0.03 per cent of receipts in engine cash but 1.5
 per cent in pounds, and the gap column overstates the pound shortfall for every per-month item. **The
-6.85 per cent is the player's ratio; whether it should be 64 per cent depends on M2.** `[UNVERIFIED]`
+6.85 per cent is the player's ratio. Expressing it against Acworth's 64 per cent needs each per-month
+item stated per train-kilometre as 12 times its monthly charge divided by the line's annual
+train-kilometres; that is an assumption about the line's duty (37,000 km a year above), not a missing
+conversion.** `[UNVERIFIED]`
 
 ### 3.2 Capital per route kilometre
 
@@ -151,15 +183,16 @@ times too small, which pushes the return up again.
 
 ### 5.1 Infrastructure maintenance is 4 to 100 times too high — **false; the direction is reversed**
 
-At the confirmed rate `wssr` is **£218 a kilometre** with **£26 a kilometre a year** of maintenance, and
-`wssri_intermediate` with its forge is £416. The measured permanent-way-only capital is £1,300-1,900 a
-kilometre and the measured maintenance excluding renewal £44-334 a kilometre a year.
-[infrastructure-cost-synthesis](infrastructure-cost-synthesis.md) §2 So capital is six to nine times
-too **low** and maintenance two to thirteen times too **low**. The ratio errs the same way: the way
-returns 8.3 years of capital (55,000 ÷ (550 × 12)) against Acworth's 72.7, because maintenance is
-relatively less under-priced than capital. The correction is capital about sixfold and maintenance
-about twofold, which is the synthesis's recommendation (`wssr` 55,000 → 320,000, maintenance 550 →
-1,300). The "maintenance carries renewal" finding survives and explains why maintenance rises less than
+At the confirmed rate `wssr` is **£218 a kilometre** of capital with **£52 a kilometre a year** of
+maintenance, and `wssri_intermediate` with its forge is £416. The measured permanent-way-only
+capital is £1,300-1,900 a kilometre and the measured maintenance excluding renewal £44-334 a
+kilometre a year. [infrastructure-cost-synthesis](infrastructure-cost-synthesis.md) §2 So capital
+is six to nine times too **low**, while maintenance sits just inside the measured range. The
+capital-to-maintenance ratio errs accordingly: the way returns 4.2 years of capital
+(55,000 ÷ (550 × 2 × 12)) against Acworth's 72.7, because capital is under-priced and maintenance
+is not. The correction is capital about sixfold and maintenance about twofold, which is the
+synthesis's recommendation (`wssr` 55,000 → 320,000, maintenance 550 → 1,300). The "maintenance
+carries renewal" finding survives and explains why maintenance rises less than
 capital: the accounts combine routine maintenance with renewal, and the engine renews separately
 through `weg_t::renew()`.
 
@@ -173,9 +206,9 @@ through `weg_t::renew()`.
 
 The bracket is real and the upper bound has a cause: the calibration workbook applies the capital
 conversion and then multiplies by 8, giving 2,019 Simucents to the pound where the confirmed rate is
-252.33. `[CODE New ex-15 @ 8d0603d81]` That 8 is exactly the excess in every steam row, so "no uniform
-correction factor" does not hold on the capital rate; the scatter is in the measured prices and the
-diesel rows. [balance-conversion-check](balance-conversion-check.md) records the same multiple.
+252.33. `[CODE New ex-15 @ 8d0603d81]` That 8 is exactly the excess in every steam row, so "no
+uniform correction factor" does not hold on the capital rate; the scatter is in the measured prices
+and the diesel rows.
 
 ### 5.3 Vehicle running cost is roughly right while fixed cost is too small — **supported**
 
@@ -262,8 +295,9 @@ remaining unexplained gap sits.
 The operating ratio does not depend on either conversion rate: it is a ratio of engine Simucents. The
 capital ratios do. At the revenue rate every capital figure divides by 76.09 and the return multiplies
 by 76.09, which is impossible as a level — a way would cost £5.70 a kilometre. Only the capital rate
-gives levels within an order of magnitude of history, and it is confirmed by measurement. The residual
-uncertainty is the timescale of per-month charges (M2).
+gives levels within an order of magnitude of history, and it is confirmed by measurement. Per-month
+charges take the capital rate and the engine's monthly factor; what remains open is the duty at which
+they are expressed per train-kilometre, which is an assumption about utilisation.
 
 ## 7. Decisions
 
@@ -284,20 +318,31 @@ uncertainty is the timescale of per-month charges (M2).
 
 ## 8. Measurement questions
 
-1. **M1 — the maintenance conversion.** [balance-conversion-check](balance-conversion-check.md) shows the
-   screenshots confirm capital and are silent on maintenance: `maintenance=450` should display 72.00 and
-   displays 4.21 and 0.00. Until one controlled reading reconciles that, every maintenance figure here is
-   provisional.
-2. **M2 — kilometres per game month.** Log the distance one vehicle covers in a game month at
-   `bits_per_month = 22`, `meters_per_tile = 125`: it fixes the time compression, and therefore whether
-   per-month charges use the capital or the revenue rate.
+1. **M1 — the maintenance conversion (resolved 2026-11-28).**
+   [balance-conversion-check](balance-conversion-check.md) confirms `wssri` 10.00 and `wssr_light`
+   7.50 per km per month at 1900, the exact `.dat × 0.02` values.
+2. **M2 — the timescale of per-month charges.** A per-month charge is booked through
+   `finance_t::get_maintenance_with_bits`, which applies `calc_adjusted_monthly_figure` and
+   the capital rate; a per-kilometre charge is booked through the odometer at the revenue
+   rate. Neither conversion contains a distance, so no game-month measurement enters it.
+   The time compression is 76.0917, the ratio of the two rates. The distance the costing
+   uses is the class's real-world mean annual distance, which sets the per-km rate and
+   converts an overhaul interval in years to kilometres:
+   [vehicle-cost/mean-annual-distance](vehicle-cost/mean-annual-distance.md).
 3. **M3 — `fuel[steam]` unit and basis.** Pithead or delivered, and whether consumption is grammes or
    kilograms. The series equals the pithead price in shillings and the file comment says kilograms;
    both cannot be right. [fuel-evidence](fuel-evidence.md)
-4. **M4 — the staff domain.** [staff-wages](staff-wages.md) gives 1907 earnings by grade and the
-   1901-1910 averages. Open: hours per duty, wages before 1901, the complement each class requires, and
-   the re-basing of `staff.tab`, whose 13,824 Simucents a month for a driver at 1900 is neither
-   conversion of a 1900 wage.
+4. **M4 — the staff domain (resolved 2026-11-23).** `staff.tab` is now compiled as annual old
+   pence × 10/3, with twelve grade series: seven land grades from the 1907 Board of Trade rates, the
+   1914-1925 Hansard ranges, the 1962 Hansard standard time rates (1914, 1920, 1930, 1940, 1950,
+   1961), the 1946 grades, the New Earnings Survey of April 1980 and the ASHE medians 1999-2026;
+   three sea grades from the 18th-century rates, the 1912 able seaman, the 1928-1960 National
+   Maritime Board series and ASHE; and two air grades from the 1924, 1954 and 1969 anchors and ASHE.
+   The reconstruction and its estimates are in
+   [staff-wages/reconstruction](staff-wages/reconstruction.md), and the post-1980 evidence and
+   the 2026-2050 projection in [staff-wages/post-1980](staff-wages/post-1980.md). Remaining: the
+   1926-1968 fireman/guard rates, the 1981-1998 grade series, sea 1938-1966 and 1981-1989, and air
+   1909-1998.
 5. **M5 — the residual head.** Railway Returns "repairs to carriages and wagons" and the traffic-expense
    columns, divided by stock and by receipts, would separate the largest gap.
 6. **M6 — an average-mix line.** Asset counts by line class from a real company's accounts.

@@ -12,14 +12,23 @@ speed=74
 # Mercedes OM-906-LA engine
 # https://www.mercedes-benz.com.sg/content/singapore/mpc/mpc_singapore_website/enng/home_mpc/truck_home/home/trucks/econic/engine_transmission_axles/engines.fb0002.html
 power=205
+# Fuel: 380 mL per km at 74 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=74
 tractive_effort=39
 gear=50
 weight=9
 axles=2
 length=6
-cost=2700000
-runningcost=41
-fixed_cost=9406
+cost=3738478
+upgrade_cost=1869239
+runningcost=14
+fixed_cost=993
+initial_overhaul_cost=193787
+max_overhaul_cost=309858
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=2004
 intro_month=1
 retire_year=2012
@@ -35,6 +44,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more length varients of this.
+
+driver[5]=1
 
 liverytype[0]=Arriva-original
 

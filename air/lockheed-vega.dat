@@ -12,6 +12,9 @@ waytype=air
 engine_type=petrol
 speed=285
 power=302
+# Fuel: 274 mL per km at 285 km/h (M: Lockheed Vega, 1x450 hp Wasp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=274
+calibration_speed=285
 tractive_effort=3
 freight=Passagiere
 payload[0]=0
@@ -22,9 +25,15 @@ payload[4]=6
 weight=1.5
 air_resistance=40
 #length=8
-cost=2290000
-runningcost=15
-fixed_cost=51590
+cost=5321074
+upgrade_cost=2660537
+runningcost=0
+fixed_cost=39600
+initial_overhaul_cost=133027
+max_overhaul_cost=266054
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1928
 intro_month=3
 retire_year=1933
@@ -49,6 +58,8 @@ sound=planelow.wav
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=1
+
 EmptyImage[E]=./images/lockheed-vega_E.0.0
 EmptyImage[SE]=./images/lockheed-vega_SE.0.0
 EmptyImage[S]=./images/lockheed-vega_S.0.0
@@ -69,6 +80,9 @@ waytype=air
 engine_type=petrol
 speed=285
 power=302
+# Fuel: 274 mL per km at 285 km/h (M: Lockheed Vega, 1x450 hp Wasp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=274
+calibration_speed=285
 tractive_effort=3
 freight=Post
 # Max. payload 600kg
@@ -77,9 +91,15 @@ payload[1]=1500
 weight=1.5
 air_resistance=40
 #length=8
-cost=2290000
-runningcost=15
-fixed_cost=11590
+cost=11778628
+upgrade_cost=5889314
+runningcost=0
+fixed_cost=87638
+initial_overhaul_cost=294516
+max_overhaul_cost=589032
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1928
 intro_month=3
 retire_year=1933
@@ -97,6 +117,8 @@ sound=planelow.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=1
 
 EmptyImage[E]=./images/lockheed-vega-mail_E.0.0
 EmptyImage[SE]=./images/lockheed-vega-mail_SE.0.0

@@ -5,6 +5,9 @@ name=BR-700Front
 engine_type=electric
 speed=160
 power=850
+# Fuel: 4194 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4194
+calibration_speed=160
 tractive_effort=85
 gear=80
 copyright=James, Rollmaterial
@@ -23,9 +26,15 @@ rolling_resistance=13
 
 weight=36
 axles=4
-cost=1008000
-runningcost=170
-fixed_cost=6840
+cost=22723568
+upgrade_cost=7953148
+runningcost=37
+fixed_cost=26345
+initial_overhaul_cost=1470159
+max_overhaul_cost=2100371
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=12
@@ -42,6 +51,9 @@ Constraint[Prev][0]=BR-700Rear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-700Panto
+
+driver[0]=1
+multiple_working_type=39
 
 liverytype[0]=GTR
 
@@ -61,6 +73,9 @@ name=BR-700MiddlePower
 engine_type=electric
 speed=160
 power=850
+# Fuel: 4194 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4194
+calibration_speed=160
 tractive_effort=85
 gear=80
 copyright=James, Rollmaterial
@@ -79,9 +94,15 @@ rolling_resistance=13
 
 weight=36
 axles=4
-cost=1512000
-runningcost=170
-fixed_cost=1260
+cost=22723568
+upgrade_cost=7953148
+runningcost=37
+fixed_cost=26345
+initial_overhaul_cost=1470159
+max_overhaul_cost=2100371
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -102,6 +123,7 @@ Constraint[Next][0]=BR-700PantoRear
 Constraint[Next][1]=BR-700MiddlePower
 Constraint[Next][2]=BR-700MiddleTrailer
 Constraint[Next][3]=BR-700TSOW
+
 
 liverytype[0]=GTR
 
@@ -136,9 +158,15 @@ rolling_resistance=13
 
 weight=30
 axles=4
-cost=1012000
-runningcost=0
-fixed_cost=2108
+cost=8879895
+upgrade_cost=3107862
+runningcost=37
+fixed_cost=26345
+initial_overhaul_cost=1470159
+max_overhaul_cost=2100371
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -159,6 +187,7 @@ Constraint[Next][0]=BR-700PantoRear
 Constraint[Next][1]=BR-700MiddlePower
 Constraint[Next][2]=BR-700MiddleTrailer
 Constraint[Next][3]=BR-700TSOW
+
 
 liverytype[0]=GTR
 
@@ -193,9 +222,15 @@ rolling_resistance=13
 
 weight=30
 axles=4
-cost=1012000
-runningcost=0
-fixed_cost=2108
+cost=8879895
+upgrade_cost=3107862
+runningcost=37
+fixed_cost=26345
+initial_overhaul_cost=1470159
+max_overhaul_cost=2100371
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -211,6 +246,7 @@ Constraint[Prev][0]=BR-700MiddleTrailer
 Constraint[Prev][1]=BR-700MiddlePower
 
 Constraint[Next][0]=BR-700TSOLW
+
 
 liverytype[0]=GTR
 
@@ -245,9 +281,15 @@ rolling_resistance=13
 
 weight=30
 axles=4
-cost=1012000
-runningcost=0
-fixed_cost=2108
+cost=8879895
+upgrade_cost=3107862
+runningcost=37
+fixed_cost=26345
+initial_overhaul_cost=1470159
+max_overhaul_cost=2100371
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -263,6 +305,7 @@ Constraint[Prev][0]=BR-700TSOW
 
 Constraint[Next][0]=BR-700MiddlePower
 Constraint[Next][1]=BR-700MiddleTrailer
+
 
 liverytype[0]=GTR
 
@@ -297,9 +340,15 @@ rolling_resistance=13
 
 weight=30
 axles=4
-cost=1012000
-runningcost=0
-fixed_cost=2108
+cost=8879895
+upgrade_cost=3107862
+runningcost=37
+fixed_cost=26345
+initial_overhaul_cost=1470159
+max_overhaul_cost=2100371
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -314,6 +363,7 @@ comfort[3]=94
 Constraint[Prev][0]=BR-700Front
 
 Constraint[Next][0]=BR-700MiddlePower
+
 
 liverytype[0]=GTR
 
@@ -348,9 +398,15 @@ rolling_resistance=13
 
 weight=30
 axles=4
-cost=1012000
-runningcost=0
-fixed_cost=2108
+cost=8879895
+upgrade_cost=3107862
+runningcost=37
+fixed_cost=26345
+initial_overhaul_cost=1470159
+max_overhaul_cost=2100371
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -365,6 +421,7 @@ comfort[3]=94
 Constraint[Prev][0]=BR-700MiddlePower
 
 Constraint[Next][0]=BR-700Rear
+
 
 liverytype[0]=GTR
 
@@ -384,6 +441,9 @@ name=BR-700Rear
 engine_type=electric
 speed=160
 power=850
+# Fuel: 4194 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4194
+calibration_speed=160
 tractive_effort=85
 gear=80
 copyright=James, Rollmaterial
@@ -402,9 +462,15 @@ rolling_resistance=13
 
 weight=36
 axles=4
-cost=1008000
-runningcost=170
-fixed_cost=6840
+cost=22723568
+upgrade_cost=7953148
+runningcost=37
+fixed_cost=26345
+initial_overhaul_cost=1470159
+max_overhaul_cost=2100371
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=12
@@ -422,6 +488,9 @@ Constraint[Prev][1]=BR-700PantoRear
 
 Constraint[Next][0]=BR-700Front
 Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=39
 
 liverytype[0]=GTR
 

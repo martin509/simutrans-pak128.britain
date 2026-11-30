@@ -7,6 +7,9 @@ engine_type=electric
 speed=60
 gear=80
 power=280
+# Fuel: 3500 Wh per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3500
+calibration_speed=60
 tractive_effort=38
 length=8
 copyright=James
@@ -24,9 +27,15 @@ overcrowded_capacity=74
 # prompting their early withdrawal. 
 weight=34
 axles=4
-cost=7000000
-runningcost=169
-fixed_cost=11833
+cost=2486936
+upgrade_cost=870428
+runningcost=6
+fixed_cost=2549
+initial_overhaul_cost=142111
+max_overhaul_cost=203073
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 
 bidirectional=0
@@ -47,6 +56,9 @@ Constraint[Next][1]=District_A_StockMiddle-first
 Constraint[Next][2]=District_A_StockRearDM
 
 # These were apparently originally bright yellow: see Hamilton Ellis p. 260.
+
+driver[0]=1
+multiple_working_type=21
 
 EmptyImage[E]=./images/district-a-stock-front.1.4
 EmptyImage[SE]=./images/district-a-stock-front.1.5
@@ -77,9 +89,15 @@ overcrowded_capacity=82
 
 weight=29
 axles=4
-cost=1400000
-runningcost=0
-fixed_cost=1667
+cost=2771561
+upgrade_cost=969945
+runningcost=6
+fixed_cost=2549
+initial_overhaul_cost=142111
+max_overhaul_cost=203073
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=10
 
 way_constraint_permissive[3]=3
 is_tall=0
@@ -96,6 +114,7 @@ Constraint[Prev][3]=District_A_StockRearDM
 
 Constraint[Next][0]=District_A_StockRearDM
 Constraint[Next][1]=District_A_StockMiddle
+
 
 EmptyImage[E]=./images/district-a-stock-middle.1.4
 EmptyImage[SE]=./images/district-a-stock-middle.1.5
@@ -129,9 +148,15 @@ overcrowded_capacity=82
 
 weight=29
 axles=4
-cost=1400000
-runningcost=0
-fixed_cost=1667
+cost=2771561
+upgrade_cost=969945
+runningcost=6
+fixed_cost=2549
+initial_overhaul_cost=142111
+max_overhaul_cost=203073
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=10
 
 way_constraint_permissive[3]=3
 is_tall=0
@@ -152,6 +177,7 @@ Constraint[Next][0]=District_A_StockRearDM
 Constraint[Next][1]=District_A_StockMiddle
 Constraint[Next][2]=District_A_StockMiddle-first
 
+
 EmptyImage[E]=./images/district-a-stock-middle.1.4
 EmptyImage[SE]=./images/district-a-stock-middle.1.5
 EmptyImage[S]=./images/district-a-stock-middle.1.6
@@ -169,6 +195,9 @@ engine_type=electric
 speed=60
 gear=80
 power=280
+# Fuel: 3500 Wh per km at 60 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3500
+calibration_speed=60
 tractive_effort=38
 length=8
 copyright=James
@@ -184,9 +213,15 @@ overcrowded_capacity=74
 
 weight=34
 axles=4
-cost=7000000
-runningcost=169
-fixed_cost=11833
+cost=2486936
+upgrade_cost=870428
+runningcost=6
+fixed_cost=2549
+initial_overhaul_cost=142111
+max_overhaul_cost=203073
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=lul-1938-stock-ff3170.wav
 
 bidirectional=0
@@ -207,6 +242,10 @@ Constraint[Next][0]=District_A_StockFrontDM
 Constraint[Next][1]=District_A_StockMiddle
 Constraint[Next][2]=District_A_StockMiddle-first
 Constraint[Next][3]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=21
 
 EmptyImage[E]=./images/district-a-stock-rear.1.4
 EmptyImage[SE]=./images/district-a-stock-rear.1.5

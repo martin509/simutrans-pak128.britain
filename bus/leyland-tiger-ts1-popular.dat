@@ -13,15 +13,24 @@ overcrowded_capacity=2
 speed=50
 # Power: 90bhp (Phillips p. 30)
 power=67
+# Fuel: 410 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=410
+calibration_speed=50
 tractive_effort=8
 gear=50
 # Guessed
 weight=6.8
 axles=2
 length=5
-cost=385000
-runningcost=67
-fixed_cost=6900
+cost=1709768
+upgrade_cost=854884
+runningcost=36
+fixed_cost=2649
+initial_overhaul_cost=106785
+max_overhaul_cost=106785
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1928
 intro_month=2
 retire_year=1932
@@ -36,6 +45,9 @@ max_loading_time=64
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Ribble-standard

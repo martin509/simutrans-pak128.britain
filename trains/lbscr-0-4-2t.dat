@@ -7,6 +7,10 @@ speed=78
 power=95
 # Calculated from data in http://www.steamindex.com/locotype/lbscrloc.htm  
 # with loss factor of 0.71
+# Fuel: 7760 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR 0-4-2ST.
+fuel_per_km=7760
+calibration_speed=78
 tractive_effort=26
 copyright=James/jamespetts
 intro_year=1855
@@ -24,13 +28,22 @@ way_wear_factor=41500
 # Weight not given in Ahrons, but guessed based on contemporaneous types.
 weight=20
 axles=3
-cost=7010000
-runningcost=128
-fixed_cost=29842
+cost=2981497
+upgrade_cost=1043423
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=118695
+max_overhaul_cost=356084
+overhauls_before_max_cost=2
+max_distance_between_overhauls=62500
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Craven
 liverytype[1]=LBSCR-Stroudley

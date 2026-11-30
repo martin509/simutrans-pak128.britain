@@ -9,6 +9,9 @@ gear=50
 # Heavy fuel consumption and hard to maintain
 # Downrated: cheaper maintenance
 power=108
+# Fuel: 310 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=310
+calibration_speed=70
 tractive_effort=17
 copyright=Kieron
 # Guessed
@@ -26,9 +29,15 @@ weight=8.5
 axles=2
 # "A lot" cheaper than the basic version:
 # http://web.archive.org/web/20160509175310/http://www.countrybus.org/National/SN.htm
-cost=5800000
-runningcost=55
-fixed_cost=12042
+cost=2353707
+upgrade_cost=1176854
+runningcost=14
+fixed_cost=1035
+initial_overhaul_cost=201862
+max_overhaul_cost=322979
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 sound=video47-leyland-national.wav
 
 # No pods
@@ -41,6 +50,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+driver[5]=1
+
 liverytype[0]=Leaf-Green
 liverytype[1]=Poppy-Red
 
@@ -74,6 +85,9 @@ gear=50
 # Heavy fuel consumption and hard to maintain
 # Downrated: cheaper maintenance
 power=108
+# Fuel: 310 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=310
+calibration_speed=70
 tractive_effort=17
 copyright=Kieron
 # Guessed
@@ -88,9 +102,15 @@ overcrowded_capacity=14
 length=6
 
 weight=8.5
-cost=5950000
-runningcost=55
-fixed_cost=12198
+cost=2317372
+upgrade_cost=1158686
+runningcost=14
+fixed_cost=1030
+initial_overhaul_cost=200852
+max_overhaul_cost=321364
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 sound=video47-leyland-national.wav
 
 comfort=41
@@ -102,6 +122,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+driver[5]=1
+
 liverytype[0]=Leaf-Green
 liverytype[1]=Poppy-Red
 

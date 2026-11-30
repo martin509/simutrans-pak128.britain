@@ -7,6 +7,11 @@ speed=85
 # Extrapolated
 power=220
 # https://en.wikipedia.org/wiki/GWR_6400_Class
+# Fuel: 12030 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 6400 Class; coal range at full bunker about 249 km.
+fuel_per_km=12030
+calibration_speed=85
+range=249
 tractive_effort=73
 copyright=Kieron/JamesPetts
 intro_year=1932
@@ -21,9 +26,15 @@ length=5
 # https://en.wikipedia.org/wiki/GWR_6400_Class
 weight=46.3
 axles=3
-cost=2750000
-runningcost=135
-fixed_cost=20000
+cost=5456321
+upgrade_cost=1909611
+runningcost=25
+fixed_cost=8250
+initial_overhaul_cost=333274
+max_overhaul_cost=999417
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=konakaboom-gwr-pannier.wav
 
 can_lead_from_rear=0
@@ -32,6 +43,9 @@ bidirectional=1
 # NOTE: This shares a .blend file with the 5400 class.
 # The only difference is wheel size, so the different
 # wheels are on different layers.
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-shirtbutton

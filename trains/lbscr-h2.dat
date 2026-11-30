@@ -6,6 +6,10 @@ speed=150
 # Extrapolated
 power=438
 # http://en.wikipedia.org/wiki/LB%26SCR_H2_class
+# Fuel: 11200 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR H2 Class.
+fuel_per_km=11200
+calibration_speed=150
 tractive_effort=92
 copyright=Kieron/JamesPetts
 intro_year=1911
@@ -21,14 +25,23 @@ length=6
 # http://www.bluebell-railway.co.uk/bluebell/locos/atlantic/
 weight=68
 axle_load=19
-cost=9070100
-runningcost=173
-fixed_cost=47558
+cost=8841541
+upgrade_cost=3094539
+runningcost=18
+fixed_cost=5780
+initial_overhaul_cost=430773
+max_overhaul_cost=1292924
+overhauls_before_max_cost=2
+max_distance_between_overhauls=210000
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 increase_maintenance_after_years=28
 years_before_maintenance_max_reached=25
 
 Constraint[Next][0]=LBSCR-H1-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Marsh
 liverytype[1]=SR-Olive-Green

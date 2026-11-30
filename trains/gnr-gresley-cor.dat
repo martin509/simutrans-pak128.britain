@@ -19,9 +19,15 @@ length=10
 # Guessed
 weight=33
 axles=4
-cost=740000
-runningcost=0
-fixed_cost=881
+cost=3401369
+upgrade_cost=1190580
+runningcost=2
+fixed_cost=844
+initial_overhaul_cost=69844
+max_overhaul_cost=99720
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -146,9 +152,15 @@ length=10
 # Guessed
 weight=33
 axles=4
-cost=760000
-runningcost=0
-fixed_cost=889
+cost=3401369
+upgrade_cost=1190580
+runningcost=2
+fixed_cost=844
+initial_overhaul_cost=69844
+max_overhaul_cost=99720
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -273,9 +285,15 @@ length=10
 # Guessed
 weight=32.7
 axles=4
-cost=735000
-runningcost=0
-fixed_cost=5675
+cost=3401369
+upgrade_cost=1190580
+runningcost=2
+fixed_cost=844
+initial_overhaul_cost=69844
+max_overhaul_cost=99720
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -317,6 +335,8 @@ Constraint[Next][26]=gnr-clerestory-cor-composite-53ft-6
 Constraint[Next][27]=LNER-Gresley-Express-first
 Constraint[Next][28]=LNER-Gresley-Express-first
 Constraint[Next][29]=none
+
+staff[2]=1
 
 liverytype[0]=GNR-Standard
 liverytype[1]=LNER-Standard
@@ -371,9 +391,15 @@ length=10
 # Guessed
 weight=32.7
 axles=4
-cost=735000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5675
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=240000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -414,6 +440,8 @@ Constraint[Prev][25]=gnr-clerestory-cor-63ft-5-first
 Constraint[Prev][26]=gnr-clerestory-cor-composite-53ft-6
 Constraint[Prev][27]=LNER-Gresley-Express-first
 Constraint[Prev][28]=LNER-Gresley-Express-first
+
+staff[2]=1
 
 liverytype[0]=GNR-Standard
 liverytype[1]=LNER-Standard
@@ -469,9 +497,15 @@ rolling_resistance=17
 # Guessed
 weight=36
 axles=4
-cost=825000
-runningcost=0
-fixed_cost=18982
+cost=4933499
+upgrade_cost=1726725
+runningcost=2
+fixed_cost=844
+initial_overhaul_cost=69844
+max_overhaul_cost=99720
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -544,6 +578,8 @@ Constraint[Prev][26]=gnr-clerestory-cor-composite-53ft-6
 Constraint[Prev][27]=LNER-Gresley-Express-first
 Constraint[Prev][28]=LNER-Gresley-Express-first
 
+staff[3]=3
+
 liverytype[0]=GNR-Standard
 liverytype[1]=LNER-Standard
 liverytype[2]=BR-Early
@@ -593,14 +629,22 @@ length=10
 # Guessed
 weight=32
 axles=4
-cost=730000
-runningcost=0
-fixed_cost=5669
+cost=1374678
+upgrade_cost=481036
+runningcost=1
+fixed_cost=422
+initial_overhaul_cost=34922
+max_overhaul_cost=49860
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
 min_loading_time=25
 max_loading_time=180
+
+staff[2]=1
 
 liverytype[0]=GNR-Standard
 liverytype[1]=LNER-Standard
@@ -650,9 +694,15 @@ length=10
 # Guessed
 weight=32
 axles=4
-cost=730000
-runningcost=0
-fixed_cost=304
+cost=2061008
+upgrade_cost=721252
+runningcost=2
+fixed_cost=633
+initial_overhaul_cost=52282
+max_overhaul_cost=74689
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -769,9 +819,15 @@ length=10
 # Guessed
 weight=32
 axles=4
-cost=730000
-runningcost=0
-fixed_cost=24304
+cost=2061008
+upgrade_cost=721252
+runningcost=2
+fixed_cost=633
+initial_overhaul_cost=52282
+max_overhaul_cost=74689
+overhauls_before_max_cost=3
+max_distance_between_overhauls=180000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -838,6 +894,8 @@ Constraint[Prev][25]=gnr-clerestory-cor-63ft-5-first
 Constraint[Prev][26]=gnr-clerestory-cor-composite-53ft-6
 Constraint[Prev][27]=LNER-Gresley-Express-first
 Constraint[Prev][28]=LNER-Gresley-Express-first
+
+staff[3]=3
 
 liverytype[0]=GNR-Standard
 liverytype[1]=LNER-Standard

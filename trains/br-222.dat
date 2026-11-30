@@ -6,6 +6,9 @@ smoke=Diesel-light
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=47
 copyright=Kieron/jonbridg
 intro_year=2004
@@ -25,9 +28,15 @@ rolling_resistance=13
 
 weight=48
 axles=4
-cost=2415000
-runningcost=112
-fixed_cost=1258
+cost=15680614
+upgrade_cost=5488215
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 fixed_maintenance=0
 sound=video47-class-220.wav
 
@@ -47,6 +56,9 @@ Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-222MidStandard
 Constraint[Next][1]=BR-222MidBuffet
+
+driver[0]=1
+multiple_working_type=42
 
 liverytype[0]=East-Midlands-Trains
 liverytype[1]=HullTrains
@@ -98,6 +110,9 @@ smoke=Diesel-light
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=47
 copyright=Kieron/jonbridg
 intro_year=2004
@@ -117,9 +132,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=2415000
-runningcost=112
-fixed_cost=1258
+cost=15680614
+upgrade_cost=5488215
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 fixed_maintenance=0
 
 
@@ -141,6 +162,7 @@ Constraint[Next][1]=BR-222MidBuffet
 Constraint[Next][2]=BR-222Rear
 Constraint[Next][3]=BR-222MidFirst
 Constraint[Next][4]=BR-222MidComposite
+
 
 liverytype[0]=East-Midlands-Trains
 liverytype[1]=HullTrains
@@ -192,6 +214,9 @@ smoke=Diesel-light
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=47
 copyright=Kieron/jonbridg
 intro_year=2004
@@ -211,9 +236,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=2630000
-runningcost=112
-fixed_cost=1258
+cost=15680614
+upgrade_cost=5488215
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 fixed_maintenance=0
 
 
@@ -237,6 +268,7 @@ Constraint[Prev][1]=BR-222Front
 
 Constraint[Next][0]=BR-222MidFirst
 Constraint[Next][1]=BR-222MidComposite
+
 
 liverytype[0]=East-Midlands-Trains
 liverytype[1]=HullTrains
@@ -288,6 +320,9 @@ smoke=Diesel-light
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=47
 copyright=Kieron/jonbridg
 intro_year=2004
@@ -307,9 +342,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=2415000
-runningcost=112
-fixed_cost=1258
+cost=15680614
+upgrade_cost=5488215
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 fixed_maintenance=0
 
 
@@ -330,6 +371,7 @@ Constraint[Prev][3]=BR-222MidStandard
 
 Constraint[Next][0]=BR-222Rear
 Constraint[Next][1]=BR-222MidFirst
+
 
 liverytype[0]=East-Midlands-Trains
 liverytype[1]=HullTrains
@@ -381,6 +423,9 @@ smoke=Diesel-light
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=47
 copyright=Kieron/jonbridg
 intro_year=2004
@@ -400,9 +445,15 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=2415000
-runningcost=112
-fixed_cost=1258
+cost=15680614
+upgrade_cost=5488215
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 fixed_maintenance =0
 
 
@@ -421,6 +472,7 @@ Constraint[Prev][1]=BR-222MidStandard
 
 Constraint[Next][0]=BR-222MidFirst
 Constraint[Next][1]=BR-222Rear
+
 
 liverytype[0]=East-Midlands-Trains
 liverytype[1]=HullTrains
@@ -473,6 +525,9 @@ smoke=Diesel-light
 speed=200
 gear=50
 power=560
+# Fuel: 570 mL per km at 200 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=570
+calibration_speed=200
 tractive_effort=47
 copyright=Kieron/jonbridg
 intro_year=2004
@@ -491,9 +546,15 @@ rolling_resistance=13
 
 weight=48
 axles=4
-cost=2630000
-runningcost=112
-fixed_cost=15000
+cost=15680614
+upgrade_cost=5488215
+runningcost=32
+fixed_cost=22227
+initial_overhaul_cost=1240440
+max_overhaul_cost=1771942
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 fixed_maintenance=0
 sound=video47-class-220.wav
 
@@ -515,6 +576,10 @@ Constraint[Prev][2]=BR-222MidStandard
 
 Constraint[Next][0]=BR-222Front
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=42
 
 liverytype[0]=East-Midlands-Trains
 liverytype[1]=HullTrains

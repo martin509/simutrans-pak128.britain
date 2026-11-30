@@ -2,12 +2,18 @@
 
 obj=vehicle
 name=LNWR-Renown
+cost=6742180
+upgrade_cost=2191208
 engine_type=steam
 smoke=Steam
 speed=135
 # Extrapolated
 power=274
 # Tractive effort from Wikipedia: http://en.wikipedia.org/wiki/LNWR_Renown_Class
+# Fuel: 9220 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR Renown Class.
+fuel_per_km=9220
+calibration_speed=135
 tractive_effort=73
 copyright=James/jamespetts
 intro_year=1908
@@ -22,11 +28,19 @@ length=6
 # Weight from Wikipedia: http://en.wikipedia.org/wiki/LNWR_Renown_Class
 weight=57
 axle_load=15
-upgrade_price=1700000
-runningcost=122
-fixed_cost=24000
+upgrade_price=2191208
+runningcost=17
+fixed_cost=5472
+initial_overhaul_cost=522418
+max_overhaul_cost=1567052
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 available_only_as_upgrade=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Black
 liverytype[1]=LMS-Standard

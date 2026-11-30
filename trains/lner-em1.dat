@@ -3,6 +3,9 @@ name=LNER-ClassEM1
 engine_type=electric
 speed=105
 power=1400
+# Fuel: 9412 Wh per km at 105 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=9412
+calibration_speed=105
 gear=80
 tractive_effort=200
 copyright=James
@@ -17,9 +20,15 @@ length=8
 
 weight=88
 axles=4
-cost=5068000
-runningcost=281
-fixed_cost=13519
+cost=19782444
+upgrade_cost=6923855
+runningcost=15
+fixed_cost=4029
+initial_overhaul_cost=785646
+max_overhaul_cost=785646
+overhauls_before_max_cost=0
+max_distance_between_overhauls=280000
+overhaul_month_tenths=8
 sound=antman09ful1-class-71.wav
 increase_maintenance_after_years=25
 
@@ -30,6 +39,8 @@ way_constraint_permissive[1]=1
 # Within type only
 Constraint[Prev][0]=LNER-ClassEM1
 Constraint[Prev][1]=none
+
+driver[0]=1
 
 liverytype[0]=LNER-Standard
 liverytype[1]=WW2-Austerity

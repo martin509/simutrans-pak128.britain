@@ -25,9 +25,15 @@ rolling_resistance=13
 
 weight=30.0
 axles=4
-cost=1975000
-runningcost=0
-fixed_cost=4115
+cost=8879895
+upgrade_cost=3107862
+runningcost=33
+fixed_cost=17190
+initial_overhaul_cost=959247
+max_overhaul_cost=1370439
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-508.wav
 
 can_lead_from_rear=1
@@ -47,6 +53,10 @@ Constraint[Prev][2]=BR-320(rear)
 Constraint[Prev][3]=none
 
 Constraint[Next][0]=BR-318-Motor
+
+
+driver[0]=1
+multiple_working_type=34
 
 liverytype[0]=Strathclyde-orange-black
 liverytype[1]=Strathclyde-carmine-cream
@@ -99,6 +109,9 @@ overcrowded_capacity=48
 length=10
 engine_type=electric
 power=1072
+# Fuel: 5687 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=5687
+calibration_speed=145
 tractive_effort=107
 gear=80
 brake_force=38
@@ -106,9 +119,15 @@ rolling_resistance=13
 
 weight=50.9
 axles=4
-cost=1975000
-runningcost=107
-fixed_cost=11029
+cost=27929581
+upgrade_cost=9775353
+runningcost=33
+fixed_cost=17190
+initial_overhaul_cost=959247
+max_overhaul_cost=1370439
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=1
 bidirectional=0
@@ -124,6 +143,7 @@ comfort[3]=148
 Constraint[Next][0]=BR-318-Driving-Rear
 
 Constraint[Prev][0]=BR-318-Driving-Front
+
 
 liverytype[0]=Strathclyde-orange-black
 liverytype[1]=Strathclyde-carmine-cream
@@ -181,9 +201,15 @@ rolling_resistance=13
 
 weight=26.6
 axles=4
-cost=1975000
-runningcost=0
-fixed_cost=4115
+cost=0
+upgrade_cost=0
+runningcost=33
+fixed_cost=17190
+initial_overhaul_cost=959247
+max_overhaul_cost=1370439
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-508.wav
 
 can_lead_from_rear=1
@@ -203,6 +229,10 @@ Constraint[Next][2]=BR-320(front)
 Constraint[Next][3]=none
 
 Constraint[Prev][0]=BR-318-Motor
+
+
+driver[0]=1
+multiple_working_type=34
 
 liverytype[0]=Strathclyde-orange-black
 liverytype[1]=Strathclyde-carmine-cream

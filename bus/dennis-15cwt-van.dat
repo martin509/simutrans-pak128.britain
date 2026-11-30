@@ -9,15 +9,25 @@ payload=2
 engine_type=petrol
 # 12hp (Baldwin, p. 8)
 power=9
+# Fuel: 165 mL per km at 30 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=165
+calibration_speed=30
 tractive_effort=2
 gear=50
 speed=30
 weight=2
 axles=2
+length=3
 way_wear_factor=8
-cost=84500
-runningcost=11
-fixed_cost=8044
+cost=312886
+upgrade_cost=156443
+runningcost=3
+fixed_cost=97
+initial_overhaul_cost=14938
+max_overhaul_cost=44611
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1904
 intro_month=4
 retire_year=1916
@@ -30,6 +40,8 @@ constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=350
+
+driver[5]=1
 
 EmptyImage[E]=./images/dennis-15cwt-van-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/dennis-15cwt-van-piece_SE.0.0,-13,0
@@ -51,15 +63,25 @@ payload=2
 engine_type=petrol
 # 12hp (Baldwin, p. 8)
 power=9
+# Fuel: 165 mL per km at 30 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=165
+calibration_speed=30
 tractive_effort=2
 gear=50
 speed=30
 weight=2
 axles=2
+length=3
 way_wear_factor=8
-cost=84500
-runningcost=11
-fixed_cost=8044
+cost=623753
+upgrade_cost=311876
+runningcost=10
+fixed_cost=558
+initial_overhaul_cost=31087
+max_overhaul_cost=93462
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1904
 intro_month=4
 retire_year=1916
@@ -72,6 +94,8 @@ constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=350
+
+driver[5]=1
 
 EmptyImage[E]=./images/dennis-15cwt-van-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/dennis-15cwt-van-cool_SE.0.0,-13,0
@@ -94,15 +118,25 @@ payload=70
 engine_type=petrol
 # 12hp (Baldwin, p. 8)
 power=9
+# Fuel: 165 mL per km at 30 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=165
+calibration_speed=30
 tractive_effort=2
 gear=50
 speed=30
 weight=2
 axles=2
+length=3
 way_wear_factor=8
-cost=84500
-runningcost=11
-fixed_cost=8044
+cost=454189
+upgrade_cost=227094
+runningcost=5
+fixed_cost=197
+initial_overhaul_cost=22609
+max_overhaul_cost=68229
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1904
 intro_month=4
 retire_year=1916
@@ -115,6 +149,8 @@ constraint[prev][0]=none
 
 min_loading_time=25
 max_loading_time=300
+
+driver[5]=1
 
 EmptyImage[E]=./images/dennis-15cwt-van-post_E.0.0,-33,14
 EmptyImage[SE]=./images/dennis-15cwt-van-post_SE.0.0,-13,0

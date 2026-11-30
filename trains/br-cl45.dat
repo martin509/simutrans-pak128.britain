@@ -5,6 +5,9 @@ smoke=Diesel-heavy
 speed=145
 gear=50
 power=1864
+# Fuel: 2984 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2984
+calibration_speed=145
 tractive_effort=245
 copyright=Kieron/jamespetts
 intro_year=1960
@@ -20,9 +23,15 @@ rolling_resistance=13
 
 weight=136
 axles=8
-cost=12000000
-runningcost=934
-fixed_cost=18333
+cost=45671203
+upgrade_cost=15984820
+runningcost=36
+fixed_cost=15168
+initial_overhaul_cost=4039858
+max_overhaul_cost=4039858
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 sound=russell-thewils-class-46.wav
 
 can_lead_from_rear=0
@@ -41,6 +50,9 @@ Constraint[Prev][8]=BR-Class37
 Constraint[Prev][9]=BR-Class40
 Constraint[Prev][10]=BR-Class45
 Constraint[Prev][11]=none
+
+driver[0]=1
+multiple_working_type=1
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

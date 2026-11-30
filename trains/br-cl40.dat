@@ -5,6 +5,9 @@ smoke=Diesel-heavy
 speed=145
 gear=50
 power=1490
+# Fuel: 2385 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2385
+calibration_speed=145
 tractive_effort=231
 copyright=Kieron
 intro_year=1958
@@ -19,9 +22,15 @@ rolling_resistance=13
 
 weight=136
 axles=8
-cost=10598000
-runningcost=1493
-fixed_cost=21040
+cost=37425153
+upgrade_cost=13098804
+runningcost=33
+fixed_cost=13979
+initial_overhaul_cost=3392083
+max_overhaul_cost=3392083
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 sound=lwalker-class-40.wav
 increase_maintenance_after_years=22
 
@@ -41,6 +50,9 @@ Constraint[Prev][8]=BR-Class37
 Constraint[Prev][9]=BR-Class40
 Constraint[Prev][10]=BR-Class45
 Constraint[Prev][11]=none
+
+driver[0]=1
+multiple_working_type=1
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

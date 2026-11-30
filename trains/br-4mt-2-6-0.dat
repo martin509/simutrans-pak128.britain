@@ -6,6 +6,11 @@ speed=115
 # Extrapolated
 power=331
 # http://en.wikipedia.org/wiki/BR_Standard_Class_4_2-6-0
+# Fuel: 12700 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for BR 4MT 2-6-0; coal range at full bunker about 480 km.
+fuel_per_km=12700
+calibration_speed=115
+range=480
 tractive_effort=108
 copyright=Kieron/JamesPetts
 intro_year=1952
@@ -19,9 +24,15 @@ rolling_resistance=13
 
 weight=61
 axle_load=17
-cost=4621000
-runningcost=284
-fixed_cost=27851
+cost=8623531
+upgrade_cost=3018236
+runningcost=23
+fixed_cost=12153
+initial_overhaul_cost=300370
+max_overhaul_cost=901110
+overhauls_before_max_cost=2
+max_distance_between_overhauls=151666
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 length=6
 increase_maintenance_after_years=8
@@ -31,6 +42,9 @@ can_lead_from_rear=0
 bidirectional=0
 
 Constraint[Next][0]=BR-4MT-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/br-4mt-2-6-0_E.0.0
 EmptyImage[SE]=./locomotives/br-4mt-2-6-0_SE.0.0

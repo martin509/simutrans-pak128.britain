@@ -4,6 +4,9 @@ engine_type=electric
 speed=80
 gear=80
 power=140
+# Fuel: 1193 Wh per km at 80 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1193
+calibration_speed=80
 tractive_effort=35
 copyright=Kieron
 intro_year=1992
@@ -18,9 +21,15 @@ overcrowded_capacity=115
 
 weight=17
 axles=4
-cost=500000
-runningcost=14
-fixed_cost=6417
+cost=4572167
+upgrade_cost=1600359
+runningcost=36
+fixed_cost=18756
+initial_overhaul_cost=1046653
+max_overhaul_cost=1495189
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-dlr.wav
 
 can_lead_from_rear=1
@@ -37,6 +46,8 @@ Constraint[Prev][0]=DLR-B92Rear
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=DLR-B92Rear
+
+staff[6]=1
 
 EmptyImage[E]=./images/dlr-b92.0.0
 EmptyImage[SE]=./images/dlr-b92.0.1
@@ -55,6 +66,9 @@ engine_type=electric
 speed=80
 gear=80
 power=140
+# Fuel: 1193 Wh per km at 80 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1193
+calibration_speed=80
 tractive_effort=35
 copyright=Kieron
 intro_year=1992
@@ -69,9 +83,15 @@ overcrowded_capacity=115
 
 weight=17
 axles=4
-cost=500000
-runningcost=14
-fixed_cost=6417
+cost=4572167
+upgrade_cost=1600359
+runningcost=36
+fixed_cost=18756
+initial_overhaul_cost=1046653
+max_overhaul_cost=1495189
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-dlr.wav
 
 can_lead_from_rear=1

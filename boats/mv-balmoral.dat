@@ -7,6 +7,9 @@ smoke=Diesel
 sound=ship-horn_b.wav
 speed=35
 power=700
+# Fuel: 3560 mL per km at 35 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3560
+calibration_speed=35
 freight=Passagiere
 payload[0]=0
 payload[1]=500
@@ -14,9 +17,15 @@ payload[2]=0
 payload[3]=150
 weight=300
 length=12
-cost=80000000
-runningcost=145
-fixed_cost=233333
+cost=64571349
+upgrade_cost=12601215
+runningcost=0
+fixed_cost=34978
+initial_overhaul_cost=1291511
+max_overhaul_cost=3228374
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1949
 intro_month=3
 retire_year=1968
@@ -40,6 +49,10 @@ Constraint[Prev][0]=none
 
 Constraint[Next][0]=ferry-mail
 Constraint[Next][1]=none
+
+staff[7]=4
+staff[8]=8
+staff[9]=8
 
 EmptyImage[E]=./images/mv-balmoral_E.0.0
 EmptyImage[SE]=./images/mv-balmoral_SE.0.0

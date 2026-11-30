@@ -5,15 +5,24 @@ waytype=water
 engine_type=steam
 speed=15
 power=200
+# Fuel: 3578 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3578
+calibration_speed=15
 smoke=Steam
 sound=ship-horn_b.wav
 freight=vegetables
 payload=45
 weight=50
 length=6
-cost=8909120
-runningcost=55
-fixed_cost=22187
+cost=540989
+upgrade_cost=270495
+runningcost=0
+fixed_cost=296
+initial_overhaul_cost=10901
+max_overhaul_cost=27049
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1814
 intro_month=2
 retire_year=1842
@@ -30,6 +39,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=5
+staff[9]=1
 
 EmptyImage[E]=./images/ps-industry-empty.1.0
 EmptyImage[SE]=./images/ps-industry-empty.1.1
@@ -56,14 +69,23 @@ waytype=water
 engine_type=steam
 speed=15
 power=200
+# Fuel: 3578 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3578
+calibration_speed=15
 smoke=Steam
 freight=meat
 payload=45
 weight=50
 length=6
-cost=8909120
-runningcost=55
-fixed_cost=22187
+cost=314904
+upgrade_cost=157452
+runningcost=0
+fixed_cost=169
+initial_overhaul_cost=6258
+max_overhaul_cost=15745
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1814
 intro_month=2
 retire_year=1842
@@ -80,6 +102,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=5
+staff[9]=1
 
 EmptyImage[E]=./images/ps-industry-empty.1.0
 EmptyImage[SE]=./images/ps-industry-empty.1.1
@@ -106,14 +132,23 @@ waytype=water
 engine_type=steam
 speed=15
 power=200
+# Fuel: 3578 g per km at 15 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=3578
+calibration_speed=15
 smoke=Steam
 freight=Post
 payload=450
 weight=50
 length=6
-cost=8909120
-runningcost=55
-fixed_cost=22187
+cost=40372
+upgrade_cost=20186
+runningcost=0
+fixed_cost=22
+initial_overhaul_cost=807
+max_overhaul_cost=2019
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1814
 intro_month=2
 retire_year=1842
@@ -130,6 +165,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=5
+staff[9]=1
 
 EmptyImage[E]=./images/ps-industry-empty.1.0
 EmptyImage[SE]=./images/ps-industry-empty.1.1

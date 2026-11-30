@@ -8,15 +8,25 @@ payload=16
 engine_type=diesel
 smoke=Diesel-light
 power=84
+# Fuel: 280 mL per km at 79 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=280
+calibration_speed=79
 tractive_effort=25
 gear=50
 speed=79
 weight=8
 axle_load=7
+length=5
 way_wear_factor=23448
-cost=100000
-runningcost=84
-fixed_cost=8052
+cost=1342380
+upgrade_cost=671190
+runningcost=9
+fixed_cost=548
+initial_overhaul_cost=67018
+max_overhaul_cost=200852
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1955
 intro_month=1
 retire_year=1978
@@ -27,6 +37,8 @@ max_loading_time=560
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/scammel-routeman-bulk-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/scammel-routeman-bulk-empty_SE.0.0,-13,0
@@ -96,15 +108,25 @@ payload=16
 engine_type=diesel
 smoke=Diesel-light
 power=84
+# Fuel: 280 mL per km at 79 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=280
+calibration_speed=79
 tractive_effort=25
 gear=50
 speed=79
 weight=8
 axle_load=7
+length=5
 way_wear_factor=23448
-cost=100000
-runningcost=84
-fixed_cost=8052
+cost=1342380
+upgrade_cost=671190
+runningcost=9
+fixed_cost=548
+initial_overhaul_cost=67018
+max_overhaul_cost=200852
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1955
 intro_month=1
 retire_year=1978
@@ -115,6 +137,8 @@ max_loading_time=560
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/scammel-routeman-long-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/scammel-routeman-long-empty_SE.0.0,-13,0
@@ -155,15 +179,25 @@ payload=20
 engine_type=diesel
 smoke=Diesel-light
 power=84
+# Fuel: 280 mL per km at 79 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=280
+calibration_speed=79
 tractive_effort=25
 gear=50
 speed=79
 weight=8
 axle_load=5
+length=5
 way_wear_factor=6104
-cost=100000
-runningcost=84
-fixed_cost=8052
+cost=496580
+upgrade_cost=248290
+runningcost=4
+fixed_cost=229
+initial_overhaul_cost=24829
+max_overhaul_cost=74487
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1955
 intro_month=1
 retire_year=1978
@@ -174,6 +208,8 @@ max_loading_time=560
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/scammel-routeman-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/scammel-routeman-piece_SE.0.0,-13,0
@@ -195,15 +231,25 @@ payload=20
 engine_type=diesel
 smoke=Diesel-light
 power=84
+# Fuel: 280 mL per km at 79 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=280
+calibration_speed=79
 tractive_effort=25
 gear=50
 speed=79
 weight=8
 axle_load=5
+length=5
 way_wear_factor=6104
-cost=100000
-runningcost=84
-fixed_cost=8052
+cost=1586633
+upgrade_cost=793316
+runningcost=10
+fixed_cost=603
+initial_overhaul_cost=73680
+max_overhaul_cost=221039
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1955
 intro_month=1
 retire_year=1978
@@ -214,6 +260,8 @@ max_loading_time=560
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/scammel-routeman-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/scammel-routeman-cool_SE.0.0,-13,0
@@ -235,15 +283,25 @@ payload=20
 engine_type=diesel
 smoke=Diesel-light
 power=84
+# Fuel: 280 mL per km at 79 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=280
+calibration_speed=79
 tractive_effort=25
 gear=50
 speed=79
 weight=8
 axle_load=5
+length=5
 way_wear_factor=6104
-cost=100000
-runningcost=84
-fixed_cost=8052
+cost=1586633
+upgrade_cost=793316
+runningcost=10
+fixed_cost=603
+initial_overhaul_cost=73680
+max_overhaul_cost=221039
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1955
 intro_month=1
 retire_year=1978
@@ -254,6 +312,8 @@ max_loading_time=560
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/scammel-routeman-livestock_E.0.0,-33,14
 EmptyImage[SE]=./images/scammel-routeman-livestock_SE.0.0,-13,0
@@ -276,15 +336,25 @@ payload=21
 engine_type=diesel
 smoke=Diesel-light
 power=84
+# Fuel: 280 mL per km at 79 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=280
+calibration_speed=79
 tractive_effort=25
 gear=50
 speed=79
 weight=8
 axle_load=7
+length=5
 way_wear_factor=23448
-cost=100000
-runningcost=84
-fixed_cost=8052
+cost=1645173
+upgrade_cost=822586
+runningcost=11
+fixed_cost=618
+initial_overhaul_cost=75496
+max_overhaul_cost=226489
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1955
 intro_month=1
 retire_year=1978
@@ -295,6 +365,8 @@ max_loading_time=560
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/scammel-routeman-tanker_E.0.0,-33,14
 EmptyImage[SE]=./images/scammel-routeman-tanker_SE.0.0,-13,0

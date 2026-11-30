@@ -15,6 +15,9 @@ payload=33
 overcrowded_capacity=6
 # Cummins 6BT engine
 power=123
+# Fuel: 300 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=64
 tractive_effort=22
 gear=50
 length=5
@@ -22,9 +25,15 @@ length=5
 # Guessed
 weight=5.5
 axles=2
-cost=3500000
-runningcost=37
-fixed_cost=9823
+cost=2252776
+upgrade_cost=1126388
+runningcost=13
+fixed_cost=915
+initial_overhaul_cost=178244
+max_overhaul_cost=285231
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 
 comfort=36
 # Single entrance pay driver: 4.0 seconds per passenger
@@ -34,6 +43,8 @@ sound=the-bloke33-dennis-dart-modern.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=LT-revised
 liverytype[1]=Metroline-blue-skirt

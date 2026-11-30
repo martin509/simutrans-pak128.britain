@@ -4,6 +4,9 @@ engine_type=diesel
 smoke=Diesel-heavy
 speed=145
 power=1097
+# Fuel: 1756 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1756
+calibration_speed=145
 gear=50
 tractive_effort=160
 copyright=Kieron/JamesPetts/Rollmaterial
@@ -17,10 +20,16 @@ payload=0
 length=10
 weight=110
 axles=6
-cost=9450000
-upgrade_price=976800
-runningcost=550
-fixed_cost=16563
+cost=36616768
+upgrade_cost=9264845
+upgrade_price=9264845
+runningcost=28
+fixed_cost=20864
+initial_overhaul_cost=5283124
+max_overhaul_cost=5283124
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=8
 
 increase_maintenance_after_years=17
 rolling_resistance=13
@@ -43,6 +52,9 @@ Constraint[Prev][8]=BR-Class37
 Constraint[Prev][9]=BR-Class40
 Constraint[Prev][10]=BR-Class45
 Constraint[Prev][11]=none
+
+driver[0]=1
+multiple_working_type=1
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

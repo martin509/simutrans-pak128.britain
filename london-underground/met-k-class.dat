@@ -7,6 +7,11 @@ speed=100
 # Extrapolated
 power=371
 # Same as the SECR N class
+# Fuel: 15250 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for Metropolitak K Class; coal range at full bunker about 266 km.
+fuel_per_km=15250
+calibration_speed=100
+range=266
 tractive_effort=116
 copyright=James/jamespetts
 intro_year=1925
@@ -23,13 +28,22 @@ length=7
 weight=88.8
 # https://www.lner.info/locos/L/l2.php
 axle_load=19
-cost=14300000
-runningcost=242
-fixed_cost=40744
+cost=10331280
+upgrade_cost=3615948
+runningcost=23
+fixed_cost=7362
+initial_overhaul_cost=294516
+max_overhaul_cost=883347
+overhauls_before_max_cost=2
+max_distance_between_overhauls=130000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 bidirectional=1
 is_tall=0
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=Metropolitan-Red
 liverytype[1]=LNER-Standard

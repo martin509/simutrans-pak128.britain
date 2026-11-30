@@ -5,6 +5,9 @@ smoke=Diesel-light
 speed=65
 gear=50
 power=64
+# Fuel: 201 mL per km at 65 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=201
+calibration_speed=65
 tractive_effort=23
 copyright=Kieron
 intro_year=2009
@@ -20,9 +23,15 @@ rolling_resistance=13
 
 weight=12
 axles=2
-cost=1296000
-runningcost=13
-fixed_cost=10675
+cost=2279018
+upgrade_cost=797555
+runningcost=34
+fixed_cost=23861
+initial_overhaul_cost=1331480
+max_overhaul_cost=1902143
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=video47-class-139.wav
 
 min_loading_time=13
@@ -33,9 +42,14 @@ comfort[1]=45
 can_lead_from_rear=1
 bidirectional=1
 
-Constraint[Prev][0]=none
+Constraint[Prev][0]=BR-139
+Constraint[Prev][1]=none
 
-Constraint[Next][0]=none
+Constraint[Next][0]=BR-139
+Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
 
 EmptyImage[E]=./railcars/br-139-lm.1.4
 EmptyImage[SE]=./railcars/br-139-lm.1.5

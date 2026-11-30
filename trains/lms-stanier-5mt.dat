@@ -6,6 +6,11 @@ speed=135
 # Extrapolated
 power=451
 # http://en.wikipedia.org/wiki/LMS_Stanier_Class_5_4-6-0
+# Fuel: 12650 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMS 'Black Five'; coal range at full bunker about 719 km.
+fuel_per_km=12650
+calibration_speed=135
+range=719
 tractive_effort=113
 copyright=Kieron
 intro_year=1934
@@ -19,14 +24,23 @@ length=7
 
 weight=72
 axle_load=19
-cost=4598000
-runningcost=252
-fixed_cost=27832
+cost=9689360
+upgrade_cost=3473232
+runningcost=26
+fixed_cost=8517
+initial_overhaul_cost=221240
+max_overhaul_cost=663923
+overhauls_before_max_cost=2
+max_distance_between_overhauls=91682
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 increase_maintenance_after_years=10
 years_before_maintenance_max_reached=13
 
 Constraint[Next][0]=LMS-Stanier-5MT-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LMS-Standard
 liverytype[1]=BR-Early

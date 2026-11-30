@@ -13,17 +13,26 @@ payload=11
 engine_type=diesel
 smoke=Diesel-light
 power=50
+# Fuel: 110 mL per km at 96 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=110
+calibration_speed=96
 tractive_effort=6
 gear=50
 speed=96
 weight=2
 axles=2
-cost=97500
-runningcost=15
-fixed_cost=8051
+cost=290681
+upgrade_cost=145340
+runningcost=5
+fixed_cost=165
+initial_overhaul_cost=54301
+max_overhaul_cost=162701
+overhauls_before_max_cost=2
+max_distance_between_overhauls=400000
+overhaul_month_tenths=5
 intro_year=1986
 intro_month=1
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
@@ -32,6 +41,8 @@ min_loading_time=30
 max_loading_time=300
 available_only_as_upgrade=0
 fixed_maintenance=0 
+
+driver[5]=1
 
 EmptyImage[E]=./images/ford-transit-mk2-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/ford-transit-mk2-piece_SE.0.0,-13,0
@@ -52,17 +63,26 @@ payload=11
 engine_type=diesel
 smoke=Diesel-light
 power=50
+# Fuel: 110 mL per km at 96 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=110
+calibration_speed=96
 tractive_effort=6
 gear=50
 speed=96
 weight=2
 axles=2
-cost=97500
-runningcost=15
-fixed_cost=8051
+cost=710553
+upgrade_cost=355277
+runningcost=13
+fixed_cost=748
+initial_overhaul_cost=153819
+max_overhaul_cost=461456
+overhauls_before_max_cost=2
+max_distance_between_overhauls=400000
+overhaul_month_tenths=5
 intro_year=1986
 intro_month=1
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
@@ -71,6 +91,8 @@ min_loading_time=30
 max_loading_time=300
 available_only_as_upgrade=0
 fixed_maintenance=0
+
+driver[5]=1
 
 EmptyImage[E]=./images/ford-transit-mk2-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/ford-transit-mk2-cool_SE.0.0,-13,0
@@ -90,17 +112,26 @@ payload=300
 engine_type=diesel
 smoke=Diesel-light
 power=50
+# Fuel: 110 mL per km at 96 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=110
+calibration_speed=96
 tractive_effort=6
 gear=50
 speed=96
 weight=2
 axles=2
-cost=97500
-runningcost=15
-fixed_cost=8051
+cost=393630
+upgrade_cost=196815
+runningcost=7
+fixed_cost=418
+initial_overhaul_cost=85993
+max_overhaul_cost=257979
+overhauls_before_max_cost=2
+max_distance_between_overhauls=400000
+overhaul_month_tenths=5
 intro_year=1986
 intro_month=1
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
@@ -109,6 +140,8 @@ min_loading_time=30
 max_loading_time=200
 available_only_as_upgrade=0
 fixed_maintenance=0
+
+driver[5]=1
 
 EmptyImage[E]=./images/ford-transit-mk2-post_E.0.0,-33,14
 EmptyImage[SE]=./images/ford-transit-mk2-post_SE.0.0,-13,0

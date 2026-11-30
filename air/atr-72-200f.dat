@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=450
 power=3220
+# Fuel: 1495 mL per km at 450 km/h (M: ATR 72-200, 2x PW124). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1495
+calibration_speed=450
 tractive_effort=25
 #gear=1
 freight=Post
@@ -13,9 +16,15 @@ payload[0]=0
 payload[1]=4800
 weight=14
 #length=8
-cost=14000000
-runningcost=13
-fixed_cost=19722
+cost=161725514
+upgrade_cost=80862757
+runningcost=0
+fixed_cost=1203330
+initial_overhaul_cost=4043087
+max_overhaul_cost=8086377
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1989
 intro_month=10
 min_loading_time=2700
@@ -36,6 +45,8 @@ minimum_runway_length=1550
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+
 EmptyImage[E]=./images/ATR_72_200_FedEx.0.2
 EmptyImage[SE]=./images/ATR_72_200_FedEx.0.1
 EmptyImage[S]=./images/ATR_72_200_FedEx.0.0
@@ -53,6 +64,9 @@ waytype=air
 engine_type=turbine
 speed=450
 power=3220
+# Fuel: 1495 mL per km at 450 km/h (M: ATR 72-200, 2x PW124). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1495
+calibration_speed=450
 tractive_effort=25
 #gear=1
 freight=Bucher
@@ -60,9 +74,15 @@ freight=Bucher
 payload=56
 weight=14
 #length=8
-cost=14000000
-runningcost=13
-fixed_cost=19722
+cost=184848768
+upgrade_cost=92424384
+runningcost=0
+fixed_cost=1375399
+initial_overhaul_cost=4621219
+max_overhaul_cost=9242438
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1989
 intro_month=10
 min_loading_time=2700
@@ -80,6 +100,8 @@ range=1528
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/ATR_72_200_FedEx.0.2
 EmptyImage[SE]=./images/ATR_72_200_FedEx.0.1
@@ -99,6 +121,9 @@ waytype=air
 engine_type=turbine
 speed=450
 power=3220
+# Fuel: 1495 mL per km at 450 km/h (M: ATR 72-200, 2x PW124). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=1495
+calibration_speed=450
 tractive_effort=25
 #gear=1
 freight=fish
@@ -106,9 +131,15 @@ freight=fish
 payload=56
 weight=14
 #length=8
-cost=14000000
-runningcost=13
-fixed_cost=19722
+cost=184848768
+upgrade_cost=92424384
+runningcost=0
+fixed_cost=1375399
+initial_overhaul_cost=4621219
+max_overhaul_cost=9242438
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1989
 intro_month=10
 min_loading_time=2700
@@ -126,6 +157,8 @@ range=1528
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/ATR_72_200_FedEx.0.2
 EmptyImage[SE]=./images/ATR_72_200_FedEx.0.1

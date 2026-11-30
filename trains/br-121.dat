@@ -4,6 +4,9 @@ engine_type=diesel
 smoke=Diesel
 speed=112
 power=224
+# Fuel: 464 mL per km at 112 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=464
+calibration_speed=112
 gear=50
 tractive_effort=32
 copyright=Kieron/JamesPetts
@@ -21,9 +24,15 @@ length=11
 
 weight=38.0
 axles=4
-cost=1300000
-runningcost=112
-fixed_cost=10903
+cost=6944041
+upgrade_cost=2430414
+runningcost=21
+fixed_cost=10816
+initial_overhaul_cost=603566
+max_overhaul_cost=862353
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=spompeytransportvideo-class-117.wav
 
 can_lead_from_rear=1
@@ -57,6 +66,10 @@ Constraint[Next][5]=BR-120-DMBC
 Constraint[Next][6]=BR-114-DMBS
 Constraint[Next][7]=BR-110-DMBC
 Constraint[Next][8]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=9
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

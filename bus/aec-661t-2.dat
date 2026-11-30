@@ -14,16 +14,26 @@ speed=56
 # other 60kW 2 axle double decker trolleybuses 
 # available in this period.
 power=71
+# Fuel: 1400 Wh per km at 56 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=1400
+calibration_speed=56
 tractive_effort=47
 gear=80
 weight=6.7
 axles=2
+length=5
 # A similar trolleybus (albeit the Portsmouth, rather than the
 # London version, with a 50 seater body and a 80hp motor) cost 
 # £1,811-8-4 in 1934.
-cost=105000
-runningcost=35
-fixed_cost=9250
+cost=2971404
+upgrade_cost=1485702
+runningcost=36
+fixed_cost=2644
+initial_overhaul_cost=243647
+max_overhaul_cost=487294
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=5
 retire_year=1941
@@ -38,6 +48,9 @@ max_loading_time=120
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Bradford-standard
 liverytype[1]=Teesside-standard

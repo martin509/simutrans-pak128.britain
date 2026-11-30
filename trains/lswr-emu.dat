@@ -3,6 +3,9 @@ name=LSWR-EMU(front)
 engine_type=electric
 speed=97
 power=402
+# Fuel: 3108 Wh per km at 97 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3108
+calibration_speed=97
 gear=80
 tractive_effort=35
 copyright=Kieron/JamesPetts
@@ -21,10 +24,16 @@ length=10
 
 weight=30
 axles=4
-cost=1461000
-upgrade_price=1022700
-runningcost=241
-fixed_cost=7218
+cost=2789361
+upgrade_cost=1161916
+upgrade_price=1161916
+runningcost=8
+fixed_cost=3303
+initial_overhaul_cost=184300
+max_overhaul_cost=263228
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=30
 
@@ -65,6 +74,9 @@ Constraint[Prev][14]=SR-5-BEL-driving-motor-rear
 Constraint[Prev][15]=none
 
 Constraint[Next][0]=LSWR-EMU(centre)
+
+driver[0]=1
+multiple_working_type=23
 
 liverytype[0]=LSWR-sage
 liverytype[1]=SR-Olive-Green
@@ -139,10 +151,16 @@ length=10
 
 weight=25
 axles=4
-cost=716000
-upgrade_price=143200
-runningcost=0
-fixed_cost=852
+cost=2789361
+upgrade_cost=937446
+upgrade_price=937446
+runningcost=8
+fixed_cost=3303
+initial_overhaul_cost=184300
+max_overhaul_cost=263228
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=30
 
@@ -169,6 +187,7 @@ Constraint[Next][0]=LSWR-EMU(rear)
 Constraint[Next][1]=SR-4SUB(centre2)
 
 Constraint[Prev][0]=LSWR-EMU(front)
+
 
 liverytype[0]=LSWR-sage
 liverytype[1]=SR-Olive-Green
@@ -228,6 +247,9 @@ name=LSWR-EMU(rear)
 engine_type=electric
 speed=97
 power=402
+# Fuel: 3108 Wh per km at 97 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3108
+calibration_speed=97
 gear=80
 tractive_effort=35
 copyright=Kieron/JamesPetts
@@ -246,10 +268,16 @@ length=10
 
 weight=30
 axles=4
-cost=1461000
-upgrade_price=1022700
-runningcost=241
-fixed_cost=7218
+cost=2789361
+upgrade_cost=1161916
+upgrade_price=1161916
+runningcost=8
+fixed_cost=3303
+initial_overhaul_cost=184300
+max_overhaul_cost=263228
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=30
 
@@ -291,6 +319,10 @@ Constraint[Next][12]=lswr-48ft-augmentation-trailer-front
 Constraint[Next][13]=lswr-56ft-augmentation-trailer-front
 Constraint[Next][14]=SR-5-BEL-driving-motor-front
 Constraint[Next][15]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=23
 
 liverytype[0]=LSWR-sage
 liverytype[1]=SR-Olive-Green

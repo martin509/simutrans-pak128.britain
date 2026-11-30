@@ -14,6 +14,9 @@ name=bombardier-incentro-front
 engine_type=electric
 speed=80
 power=180
+# Fuel: 2557 Wh per km at 80 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2557
+calibration_speed=80
 gear=80
 tractive_effort=29
 copyright=James
@@ -29,9 +32,15 @@ length=5
 weight=13.1
 brake_force=18
 axles=2
-cost=620000
-runningcost=18
-fixed_cost=6517
+cost=48751612
+upgrade_cost=24375806
+runningcost=118
+fixed_cost=46528
+initial_overhaul_cost=1782035
+max_overhaul_cost=1782035
+overhauls_before_max_cost=1
+max_distance_between_overhauls=1080000
+overhaul_month_tenths=8
 sound=zabuhailo-modern-tram.wav
 
 can_lead_from_rear=1
@@ -46,6 +55,10 @@ max_loading_time=45
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=bombardier-incentro-middle1
+
+driver[5]=1
+multiple_working_type=16
+
 
 EmptyImage[E]=./images/bombardier-incentro-front.1.4
 EmptyImage[SE]=./images/bombardier-incentro-front.1.5
@@ -77,8 +90,14 @@ weight=0
 brake_force=0
 #axles=0
 cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=1292
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=3
+max_distance_between_overhauls=600000
+overhaul_month_tenths=5
 
 
 can_lead_from_rear=0
@@ -93,6 +112,7 @@ max_loading_time=45
 
 Constraint[Prev][0]=bombardier-incentro-front
 Constraint[Next][0]=bombardier-incentro-panto
+
 
 EmptyImage[E]=./images/bombardier-incentro-middle.1.4
 EmptyImage[SE]=./images/bombardier-incentro-middle.1.5
@@ -124,8 +144,14 @@ weight=0
 brake_force=0
 #axles=0
 cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=1292
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=3
+max_distance_between_overhauls=600000
+overhaul_month_tenths=5
 
 
 can_lead_from_rear=0
@@ -140,6 +166,7 @@ max_loading_time=45
 
 Constraint[Prev][0]=bombardier-incentro-panto
 Constraint[Next][0]=bombardier-incentro-rear
+
 
 EmptyImage[E]=./images/bombardier-incentro-middle.1.4
 EmptyImage[SE]=./images/bombardier-incentro-middle.1.5
@@ -171,8 +198,14 @@ weight=13.1
 brake_force=18
 axles=2
 cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=517
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=3
+max_distance_between_overhauls=600000
+overhaul_month_tenths=5
 
 
 can_lead_from_rear=0
@@ -187,6 +220,7 @@ max_loading_time=45
 
 Constraint[Prev][0]=bombardier-incentro-middle1
 Constraint[Next][0]=bombardier-incentro-middle2
+
 
 EmptyImage[E]=./images/bombardier-incentro-panto.1.4
 EmptyImage[SE]=./images/bombardier-incentro-panto.1.5
@@ -204,6 +238,9 @@ name=bombardier-incentro-rear
 engine_type=electric
 speed=80
 power=180
+# Fuel: 2557 Wh per km at 80 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2557
+calibration_speed=80
 gear=80
 tractive_effort=29
 copyright=James
@@ -221,8 +258,14 @@ weight=13.1
 brake_force=18
 axles=2
 cost=0
-runningcost=18
-fixed_cost=6000
+upgrade_cost=0
+runningcost=0
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=3
+max_distance_between_overhauls=600000
+overhaul_month_tenths=5
 
 
 can_lead_from_rear=1
@@ -237,6 +280,10 @@ max_loading_time=45
 
 Constraint[Prev][0]=bombardier-incentro-middle2
 Constraint[Next][0]=none
+
+driver[5]=1
+multiple_working_type=16
+
 
 EmptyImage[E]=./images/bombardier-incentro-rear.1.4
 EmptyImage[SE]=./images/bombardier-incentro-rear.1.5

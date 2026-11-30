@@ -9,6 +9,10 @@ speed=48
 # Max. speed given as 30mph with a gross weight of 21t
 # Assumed level ground. Actual figure is 11.55Kw12 - rounded up.
 power=12
+# Fuel: 5500 g of coke per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMR Rocket.
+fuel_per_km=5500
+calibration_speed=48
 tractive_effort=4
 copyright=Kieron
 intro_year=1829
@@ -26,13 +30,22 @@ way_wear_factor=9375
 # Weight confirmed by "The Railway Engineer", July 1929 ed., p. 265
 weight=5
 axle_load=3
-cost=5544000
-runningcost=42
-fixed_cost=23700
+cost=861949
+upgrade_cost=301581
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=494763
+max_overhaul_cost=1480050
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=25
 
 Constraint[Next][0]=LMR-Rocket-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./carriages/lmr-rocket_E.0.0
 EmptyImage[SE]=./carriages/lmr-rocket_SE.0.0

@@ -13,16 +13,25 @@ overcrowded_capacity=3
 speed=20
 # Guessed to be the same as the double deck 4t bus - but uncertain
 power=34
+# Fuel: 430 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=430
+calibration_speed=20
 tractive_effort=6
 gear=50
 # Guessed
 weight=5.3
 axles=2
 way_wear_factor=850
-length=5
-cost=110300
-runningcost=27
-fixed_cost=8200
+length=4
+cost=1568465
+upgrade_cost=784233
+runningcost=38
+fixed_cost=2771
+initial_overhaul_cost=111630
+max_overhaul_cost=111630
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 # Guessed
 intro_year=1921
 intro_month=7
@@ -40,6 +49,9 @@ upgrade[0]=dennis-4t-bus-single-pneumatic
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT

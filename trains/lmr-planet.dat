@@ -15,6 +15,10 @@ speed=59
 power=18
 # Tractive effort value calculated from data from Ahrons (p. 19)
 # Loss factor set to 0.5, pressure assumed to be 50lb
+# Fuel: 6100 g of coke per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LMR Planet.
+fuel_per_km=6100
+calibration_speed=59
 tractive_effort=4
 copyright=Kieron
 intro_year=1830
@@ -32,14 +36,23 @@ way_wear_factor=14600
 # Weight confirmed by Ahrons, p. 19
 weight=8.1
 axle_load=5
-cost=4752000
-runningcost=61
-fixed_cost=22600
+cost=1574521
+upgrade_cost=457015
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=494359
+max_overhaul_cost=1480252
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 years_before_maintenance_max_reached=70
 increase_maintenance_after_years=25
 
 Constraint[Next][0]=LMR-Planet-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./carriages/lmr-planet_E.0.0
 EmptyImage[SE]=./carriages/lmr-planet_SE.0.0

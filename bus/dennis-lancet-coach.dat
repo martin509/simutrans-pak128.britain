@@ -12,15 +12,24 @@ speed=85
 # 85hp - Baldwin p. 62
 power=63
 # Assume geared higher for coach work
+# Fuel: 240 mL per km at 85 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=240
+calibration_speed=85
 tractive_effort=4
 gear=50
 # Guessed
 weight=6.5
 axles=2
-length=5
-cost=455000
-runningcost=63
-fixed_cost=8440
+length=4
+cost=1568465
+upgrade_cost=784233
+runningcost=33
+fixed_cost=2392
+initial_overhaul_cost=220433
+max_overhaul_cost=440866
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=3
 retire_year=1935
@@ -35,6 +44,10 @@ max_loading_time=218
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=Green-Line-Coaches

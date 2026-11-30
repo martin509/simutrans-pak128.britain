@@ -13,15 +13,24 @@ speed=64
 # AH470 engine, 7.7l
 # Power output not known - guessed
 power=82
+# Fuel: 260 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=260
+calibration_speed=64
 tractive_effort=8
 gear=50
 # Guessed
 weight=10.7
 axles=2
 length=6
-cost=1430000
-runningcost=81
-fixed_cost=4500
+cost=2497029
+upgrade_cost=1248514
+runningcost=14
+fixed_cost=1041
+initial_overhaul_cost=95884
+max_overhaul_cost=191769
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1954
 intro_month=6
 # Guessed
@@ -38,6 +47,9 @@ max_loading_time=189
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Private
 liverytype[1]=Leaf-Green

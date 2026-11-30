@@ -10,16 +10,25 @@ overcrowded_capacity=3
 speed=50
 # "Big four" engine 6.786l. Power not given, so guessed.
 power=78
+# Fuel: 165 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=165
+calibration_speed=50
 tractive_effort=9
 gear=50
 # Guessed
 weight=6.5
 axles=2
 length=5
-cost=477000
+cost=1915667
+upgrade_cost=957834
 # 17MPG - see Baldwin p. 76
-runningcost=75
-fixed_cost=8500
+runningcost=32
+fixed_cost=2308
+initial_overhaul_cost=212560
+max_overhaul_cost=425323
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1935
 intro_month=5
 retire_year=1939
@@ -33,6 +42,9 @@ max_loading_time=98
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=LT
 liverytype[1]=LT-revised

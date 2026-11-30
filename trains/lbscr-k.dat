@@ -7,6 +7,11 @@ speed=115
 # Are values in Wikipedia from which it might be calculated.
 power=386
 # http://en.wikipedia.org/wiki/LB%26SCR_K_class#cite_ref-7
+# Fuel: 13040 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR K Class; coal range at full bunker about 314 km.
+fuel_per_km=13040
+calibration_speed=115
+range=314
 tractive_effort=118
 copyright=Kieron/JamesPetts
 # http://www.semgonline.com/steam/kclass_dat.html
@@ -22,12 +27,21 @@ length=6
 # http://orion.math.iastate.edu/jdhsmith/term/slgblbsc.htm
 weight=64
 axle_load=18
-cost=6852500
-runningcost=149
-fixed_cost=29710
+cost=9198836
+upgrade_cost=3219492
+runningcost=18
+fixed_cost=5991
+initial_overhaul_cost=291488
+max_overhaul_cost=874061
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=LBSCR-K-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Marsh
 liverytype[1]=SR-Olive-Green
@@ -99,8 +113,14 @@ length=4
 weight=32
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 
 Constraint[Prev][0]=LBSCR-K

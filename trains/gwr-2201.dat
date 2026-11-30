@@ -10,6 +10,11 @@ speed=128
 # The information for those boilers can be found here: http://www.gwr.org.uk/no-boilers.html
 power=203
 # Calculated from data given at Ahrons p. 266 with a loss factor of 0.77
+# Fuel: 7740 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 2201 Class; coal range at full bunker about 426 km.
+fuel_per_km=7740
+calibration_speed=128
+range=426
 tractive_effort=44
 copyright=James/JamesPetts
 intro_year=1881
@@ -28,12 +33,21 @@ brake_force=20
 weight=39.8
 # Guessed
 axle_load=15
-cost=9933229
-runningcost=122
-fixed_cost=32348
+cost=5133342
+upgrade_cost=1796569
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1480857
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=nick-parry-gwr-city-class.wav
 
 Constraint[Next][0]=gwr-armstrong-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

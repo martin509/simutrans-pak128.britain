@@ -7,6 +7,10 @@ speed=85
 power=186
 # Tractive effort taken from:
 # http://en.wikipedia.org/wiki/LB%26SCR_E1_class
+# Fuel: 11670 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR E1 Class.
+fuel_per_km=11670
+calibration_speed=85
 tractive_effort=78
 copyright=Kieron/JamesPetts
 intro_year=1874
@@ -28,10 +32,19 @@ years_before_maintenance_max_reached=35
 # http://en.wikipedia.org/wiki/LB%26SCR_E1_class
 weight=45
 axles=3
-cost=4400000
-runningcost=194
-fixed_cost=27667
+cost=5989236
+upgrade_cost=2096333
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=265852
+max_overhaul_cost=797555
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Stroudley
 liverytype[1]=LBSCR-Marsh

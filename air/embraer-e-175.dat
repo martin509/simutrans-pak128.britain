@@ -7,14 +7,23 @@ waytype=air
 engine_type=turbine
 speed=797
 power=11340
+# Fuel: 3150 mL per km at 797 km/h (S: E-175 at 1,120 km sector: 2.80 kg/km, x0.90, /0.80; CF34-). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3150
+calibration_speed=797
 tractive_effort=63
 freight=Passagiere
 payload=78
 weight=21.9
 #length=8
-cost=53280000
-runningcost=46
-fixed_cost=87000
+cost=533013719
+upgrade_cost=266506860
+runningcost=0
+fixed_cost=3965963
+initial_overhaul_cost=13325293
+max_overhaul_cost=26650787
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=2004
 intro_month=3
 # Single class
@@ -31,6 +40,9 @@ sound=bigpickle51-jet-takeoff.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=2
 
 EmptyImage[E]=./images/embraer-erj-175-flybe_E.0.0
 EmptyImage[SE]=./images/embraer-erj-175-flybe_SE.0.0

@@ -5,6 +5,11 @@ smoke=Steam
 speed=107
 # Extrapolated
 power=362
+# Fuel: 14020 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for SECR N1 Class; coal range at full bunker about 364 km.
+fuel_per_km=14020
+calibration_speed=107
+range=364
 tractive_effort=123
 copyright=James/JamesPetts
 intro_year=1922
@@ -21,12 +26,21 @@ way_wear_factor=88000
 weight=64
 # http://orion.math.iastate.edu/jdhsmith/term/slgbsr.htm
 axle_load=18
-cost=7400000
-runningcost=198
-fixed_cost=46167
+cost=9065608
+upgrade_cost=3172862
+runningcost=22
+fixed_cost=7002
+initial_overhaul_cost=310463
+max_overhaul_cost=931390
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=SECR-N-Class-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=WW1-Austerity
 liverytype[1]=SR-Olive-Green

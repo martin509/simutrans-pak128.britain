@@ -5,6 +5,9 @@ waytype=road
 engine_type=diesel
 smoke=Diesel-light
 power=173
+# Fuel: 360 mL per km at 86 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=86
 tractive_effort=35
 gear=50
 speed=86
@@ -12,9 +15,15 @@ weight=18
 axle_load=12
 way_wear_factor=202500
 length=5
-cost=125000
-runningcost=87
-fixed_cost=8065
+cost=1572502
+upgrade_cost=786251
+runningcost=19
+fixed_cost=1104
+initial_overhaul_cost=114254
+max_overhaul_cost=342559
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 freight=Kohle
 mixed_load_prohibition=1
 payload=30
@@ -28,6 +37,8 @@ retire_month=9
 
 min_loading_time=180
 max_loading_time=570
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-t45-constructor-bulk-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-t45-constructor-bulk-empty_SE.0.0,-13,0
@@ -95,6 +106,9 @@ waytype=road
 engine_type=diesel
 smoke=Diesel-light
 power=173
+# Fuel: 360 mL per km at 86 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=86
 tractive_effort=35
 gear=50
 speed=86
@@ -102,9 +116,15 @@ weight=18
 axle_load=12
 way_wear_factor=202500
 length=5
-cost=125000
-runningcost=87
-fixed_cost=8065
+cost=1572502
+upgrade_cost=786251
+runningcost=19
+fixed_cost=1104
+initial_overhaul_cost=114254
+max_overhaul_cost=342559
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 freight=Bretter
 payload=30
 
@@ -117,6 +137,8 @@ intro_year=1978
 intro_month=1
 retire_year=1990
 retire_month=9
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-t45-constructor-long-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-t45-constructor-long-empty_SE.0.0,-13,0
@@ -156,6 +178,9 @@ waytype=road
 engine_type=diesel
 smoke=Diesel-light
 power=173
+# Fuel: 360 mL per km at 86 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=86
 tractive_effort=35
 gear=50
 speed=86
@@ -163,9 +188,15 @@ weight=18
 axle_load=12
 way_wear_factor=202500
 length=5
-cost=125000
-runningcost=87
-fixed_cost=8065
+cost=1651228
+upgrade_cost=825614
+runningcost=19
+fixed_cost=1137
+initial_overhaul_cost=117483
+max_overhaul_cost=352652
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 freight=Oel
 mixed_load_prohibition=1
 payload=32
@@ -180,6 +211,8 @@ retire_month=10
 
 min_loading_time=180
 max_loading_time=570
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-t45-constructor-tanker_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-t45-constructor-tanker_SE.0.0,-13,0

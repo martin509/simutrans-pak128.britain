@@ -1,3 +1,14 @@
+# Building staff, added 2026-11-29. staff[N] is the headcount for the whole
+# building, not per tile; wages come from config/staff.tab. Type 4 general
+# labourer; 12 workshop and maintenance; 13 signalling; 14 station and office.
+# Evidence and the per-type table: New/ai/staff-wages/building-staff.md.
+
+# Stop waiting comfort values added 2026-11-27.
+# Sources: Board of Trade Requirements 1892/1902; Hansard 1889-90, 1940;
+# Quick, Railway Passenger Stations (RCHS 2023); NR/GN/CIV/100/03 (2023);
+# NR/GN/CIV/200/03 (2022); DfT disruption handling (2021); CAA CAP 1258 (2015).
+# Method and full table: New/ai/comfort/stop-waiting.md.
+
 ##################################
 # Harbours for PakBritain
 # James Hood - March 2009
@@ -5,6 +16,8 @@
 
 Obj=building
 Name=OldGoodsHarbour
+cost=349221
+maintenance=167
 Dims=1,1,16
 #NoInfo=1
 type=habour
@@ -17,7 +30,12 @@ retire_month=2
 level=1
 # Passenger data guessed
 population_and_visitor_demand_capacity=4
-employment_capacity=35
+employment_capacity=19
+staff[4]=13
+staff[12]=2
+staff[14]=2
+staff[17]=1
+staff[18]=1
 mail_demand=6
 class_proportion[0]=0
 class_proportion[1]=4
@@ -72,6 +90,8 @@ BackImage[15][0][0][0][0][1]=harbour-goods-old.0.8
 ---------------------------------------------------
 Obj=building
 Name=ModernGoodsHarbour
+cost=349221
+maintenance=167
 Dims=1,1,16
 #NoInfo=1
 type=habour
@@ -83,7 +103,12 @@ intro_month=2
 level=1
 # Passenger data guessed
 population_and_visitor_demand_capacity=4
-employment_capacity=30
+employment_capacity=18
+staff[4]=9
+staff[12]=5
+staff[14]=2
+staff[17]=1
+staff[18]=1
 mail_demand=6
 class_proportion[0]=0
 class_proportion[1]=4
@@ -147,7 +172,11 @@ cursor=harbour-passenger.3.4
 level=1
 # Passenger data guessed
 population_and_visitor_demand_capacity=4
-employment_capacity=25
+employment_capacity=14
+staff[4]=9
+staff[14]=3
+staff[17]=1
+staff[18]=1
 mail_demand=6
 class_proportion[0]=0
 class_proportion[1]=4
@@ -163,9 +192,13 @@ intro_year=1750
 retire_year=1922
 retire_month=2
 
-maintenance=15000
-cost=1275000
+maintenance=167
+cost=349221
 capacity=85
+# Stop waiting comfort (see New/ai/comfort/stop-waiting.md)
+maximum_comfortable_wait_minutes=60
+maximum_tolerable_wait_minutes=1440
+comfort_capacity=60
 
 layover_enable=1
 replenish_enable=1
@@ -218,7 +251,11 @@ cursor=harbour-passenger-deco.3.4
 level=1
 # Passenger data guessed
 population_and_visitor_demand_capacity=4
-employment_capacity=23
+employment_capacity=13
+staff[4]=8
+staff[14]=3
+staff[17]=1
+staff[18]=1
 mail_demand=6
 class_proportion[0]=0
 class_proportion[1]=4
@@ -235,9 +272,13 @@ intro_month=2
 retire_year=1949
 retire_month=8
 
-maintenance=15300
-cost=1567500
+maintenance=167
+cost=349221
 capacity=95
+# Stop waiting comfort (see New/ai/comfort/stop-waiting.md)
+maximum_comfortable_wait_minutes=60
+maximum_tolerable_wait_minutes=1200
+comfort_capacity=70
 
 layover_enable=1
 replenish_enable=1
@@ -290,7 +331,11 @@ cursor=harbour-passenger-1950s.3.4
 level=1
 # Passenger data guessed
 population_and_visitor_demand_capacity=4
-employment_capacity=22
+employment_capacity=13
+staff[4]=7
+staff[14]=3
+staff[17]=2
+staff[18]=1
 mail_demand=6
 class_proportion[0]=0
 class_proportion[1]=4
@@ -307,9 +352,13 @@ intro_month=7
 retire_year=1977
 retire_month=1
 
-maintenance=16350
-cost=2371875
+maintenance=167
+cost=349221
 capacity=115
+# Stop waiting comfort (see New/ai/comfort/stop-waiting.md)
+maximum_comfortable_wait_minutes=60
+maximum_tolerable_wait_minutes=1080
+comfort_capacity=85
 
 layover_enable=1
 replenish_enable=1
@@ -363,7 +412,11 @@ cursor=harbour-passenger-modern.3.4
 level=1
 # Passenger data guessed
 population_and_visitor_demand_capacity=4
-employment_capacity=18
+employment_capacity=11
+staff[4]=5
+staff[14]=3
+staff[17]=2
+staff[18]=1
 mail_demand=6
 class_proportion[0]=0
 class_proportion[1]=4
@@ -378,9 +431,13 @@ class_proportion_jobs[4]=0
 intro_year=1977
 intro_month=1
 
-maintenance=24840
-cost=2052000
+maintenance=167
+cost=349221
 capacity=135
+# Stop waiting comfort (see New/ai/comfort/stop-waiting.md)
+maximum_comfortable_wait_minutes=60
+maximum_tolerable_wait_minutes=900
+comfort_capacity=105
 
 layover_enable=1
 replenish_enable=1

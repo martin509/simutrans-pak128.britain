@@ -11,6 +11,11 @@ speed=160
 #
 # Now extrapolated. Calibration from data as above produces a result inconsistently low compared to other locomotives.
 power=690
+# Fuel: 19400 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for SR Rebuilt 'Merchant Navy'; coal range at full bunker about 263 km.
+fuel_per_km=19400
+calibration_speed=160
+range=263
 tractive_effort=149
 copyright=Kieron/JamesPetts
 intro_year=1956
@@ -26,10 +31,16 @@ weight=99.5
 axle_load=21
 # 3 cylinder
 way_wear_factor=136813
-cost=13522500
-upgrade_price=6900000
-runningcost=514
-fixed_cost=68172
+cost=14596617
+upgrade_cost=4743951
+upgrade_price=4743951
+runningcost=28
+fixed_cost=14976
+initial_overhaul_cost=555927
+max_overhaul_cost=1667983
+overhauls_before_max_cost=2
+max_distance_between_overhauls=197935
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 increase_maintenance_after_years=4
 years_before_maintenance_max_reached=10
@@ -37,6 +48,9 @@ years_before_maintenance_max_reached=10
 available_only_as_upgrade=1
 
 Constraint[Next][0]=BR-7MT-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/sr-mn-4-6-2-rebuilt_E.0.0
 EmptyImage[SE]=./locomotives/sr-mn-4-6-2-rebuilt_SE.0.0

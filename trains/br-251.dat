@@ -5,6 +5,9 @@ smoke=Diesel
 speed=145
 gear=50
 power=750
+# Fuel: 1200 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1200
+calibration_speed=145
 tractive_effort=65
 copyright=Kieron
 intro_year=1960
@@ -22,9 +25,15 @@ length=11
 
 weight=67
 axles=4
-cost=39980
-runningcost=375
-fixed_cost=6028
+cost=20329489
+upgrade_cost=7115220
+runningcost=21
+fixed_cost=10816
+initial_overhaul_cost=603566
+max_overhaul_cost=862353
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=spompeytransportvideo-class-52.wav
 increase_maintenance_after_years=15
 
@@ -46,6 +55,9 @@ Constraint[Prev][2]=none
 Constraint[Next][0]=BR-251SecondParlour
 Constraint[Next][1]=BR-251FirstParlour
 Constraint[Next][2]=BR-251Kitchen
+
+driver[0]=1
+multiple_working_type=67
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -77,6 +89,9 @@ smoke=Diesel
 speed=145
 gear=50
 power=750
+# Fuel: 1200 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1200
+calibration_speed=145
 tractive_effort=65
 copyright=Kieron
 intro_year=1960
@@ -94,9 +109,15 @@ length=11
 
 weight=67
 axles=4
-cost=39980
-runningcost=375
-fixed_cost=28
+cost=20329489
+upgrade_cost=7115220
+runningcost=21
+fixed_cost=10816
+initial_overhaul_cost=603566
+max_overhaul_cost=862353
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=spompeytransportvideo-class-52.wav
 increase_maintenance_after_years=15
 
@@ -118,6 +139,9 @@ Constraint[Prev][2]=none
 Constraint[Next][0]=BR-251SecondParlour
 Constraint[Next][1]=BR-251FirstParlour
 Constraint[Next][2]=BR-251Kitchen
+
+driver[0]=1
+multiple_working_type=67
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -163,9 +187,15 @@ length=11
 
 weight=33
 axles=4
-cost=1142000
-runningcost=0
-fixed_cost=1360
+cost=6570597
+upgrade_cost=2299608
+runningcost=21
+fixed_cost=10816
+initial_overhaul_cost=603566
+max_overhaul_cost=862353
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=7
 
 increase_maintenance_after_years=15
 
@@ -191,6 +221,7 @@ Constraint[Next][1]=BR-251FirstParlour
 Constraint[Next][2]=BR-251Kitchen
 Constraint[Next][3]=BR-251RearFirst
 Constraint[Next][4]=BR-251RearSecond
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -236,9 +267,15 @@ length=11
 
 weight=45
 axles=4
-cost=1142000
-runningcost=0
-fixed_cost=1360
+cost=6570597
+upgrade_cost=2299608
+runningcost=21
+fixed_cost=10816
+initial_overhaul_cost=603566
+max_overhaul_cost=862353
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=7
 
 increase_maintenance_after_years=15
 
@@ -264,6 +301,7 @@ Constraint[Next][1]=BR-251FirstParlour
 Constraint[Next][2]=BR-251Kitchen
 Constraint[Next][3]=BR-251RearFirst
 Constraint[Next][4]=BR-251RearSecond
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -308,9 +346,15 @@ length=11
 
 weight=45
 axles=4
-cost=1657000
-runningcost=0
-fixed_cost=19973
+cost=9525852
+upgrade_cost=3333947
+runningcost=21
+fixed_cost=10816
+initial_overhaul_cost=603566
+max_overhaul_cost=862353
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=7
 
 increase_maintenance_after_years=15
 
@@ -335,6 +379,9 @@ Constraint[Next][0]=BR-251SecondParlour
 Constraint[Next][1]=BR-251FirstParlour
 Constraint[Next][2]=BR-251RearFirst
 Constraint[Next][3]=BR-251RearSecond
+
+staff[3]=3
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -366,6 +413,9 @@ smoke=Diesel
 speed=145
 gear=50
 power=750
+# Fuel: 1200 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1200
+calibration_speed=145
 tractive_effort=65
 copyright=Kieron
 intro_year=1960
@@ -383,9 +433,15 @@ length=11
 
 weight=67
 axles=4
-cost=3998000
-runningcost=375
-fixed_cost=8776
+cost=20329489
+upgrade_cost=7115220
+runningcost=21
+fixed_cost=10816
+initial_overhaul_cost=603566
+max_overhaul_cost=862353
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=7
 sound=spompeytransportvideo-class-52.wav
 increase_maintenance_after_years=15
 
@@ -407,6 +463,10 @@ Constraint[Prev][2]=BR-251Kitchen
 Constraint[Next][0]=BR-251FrontFirst
 Constraint[Next][1]=BR-251FrontFirst
 Constraint[Next][2]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=67
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -438,6 +498,9 @@ smoke=Diesel
 speed=145
 gear=50
 power=750
+# Fuel: 1200 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1200
+calibration_speed=145
 tractive_effort=65
 copyright=Kieron
 intro_year=1960
@@ -455,9 +518,15 @@ length=11
 
 weight=67
 axles=4
-cost=3998000
-runningcost=375
-fixed_cost=2776
+cost=20329489
+upgrade_cost=7115220
+runningcost=21
+fixed_cost=10816
+initial_overhaul_cost=603566
+max_overhaul_cost=862353
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=7
 sound=spompeytransportvideo-class-52.wav
 increase_maintenance_after_years=15
 
@@ -479,6 +548,10 @@ Constraint[Prev][2]=BR-251Kitchen
 Constraint[Next][0]=BR-251FrontFirst
 Constraint[Next][1]=BR-251FrontFirst
 Constraint[Next][2]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=67
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

@@ -4,6 +4,9 @@ engine_type=electric
 speed=150
 gear=80
 power=2060
+# Fuel: 9694 Wh per km at 150 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=9694
+calibration_speed=150
 tractive_effort=200
 copyright=James
 intro_year=1953
@@ -17,9 +20,15 @@ length=10
 
 weight=103
 axles=6
-cost=7296000
-runningcost=413
-fixed_cost=15067
+cost=29108453
+upgrade_cost=10187958
+runningcost=13
+fixed_cost=5519
+initial_overhaul_cost=1095907
+max_overhaul_cost=1095907
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 sound=antman09ful1-class-71.wav
 increase_maintenance_after_years=25
 
@@ -29,6 +38,8 @@ way_constraint_permissive[1]=1
 
 # No multiple working
 Constraint[Prev][0]=none
+
+driver[0]=1
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised

@@ -7,6 +7,10 @@ speed=113
 power=156
 # Calculated from data from Ahrons, p. 113
 # Loss factor set at 0.7, assumed 120lbs boiler pressure. 
+# Fuel: 8790 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for MR 1 Class.
+fuel_per_km=8790
+calibration_speed=113
 tractive_effort=27
 copyright=James/jamespetts
 intro_year=1856
@@ -23,12 +27,21 @@ rolling_resistance=19
 # Weight taken from Ahrons, p. 113
 weight=29
 axle_load=12
-cost=15950000
-runningcost=252
-fixed_cost=37292
+cost=3910061
+upgrade_cost=1368420
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1480857
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=MR-1-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=MR-Early
 liverytype[1]=MR-Standard
@@ -71,8 +84,14 @@ brake_force=3
 # Weight not given in Ahrons, but guessed from contemporaneous types
 weight=14
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 Constraint[Prev][0]=MR-1
 

@@ -4,6 +4,9 @@ engine_type=electric
 speed=145
 gear=80
 power=370
+# Fuel: 1801 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1801
+calibration_speed=145
 tractive_effort=45
 copyright=Kieron
 intro_year=1983
@@ -18,10 +21,16 @@ rolling_resistance=13
 
 weight=45
 axles=4
-cost=1500000
-upgrade_price=600000
-runningcost=37
-fixed_cost=10781
+cost=10848046
+upgrade_cost=3525514
+upgrade_price=3525514
+runningcost=31
+fixed_cost=16447
+initial_overhaul_cost=917865
+max_overhaul_cost=1311293
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 way_constraint_permissive[0]=0
@@ -40,7 +49,11 @@ Constraint[Prev][7]=BR-Mk2a-SO
 Constraint[Prev][8]=BR-Mk1-SK
 Constraint[Prev][9]=BR-Mk1-TSO
 
-Constraint[Next][0]=none
+Constraint[Next][0]=BR-489[GLV]
+Constraint[Next][1]=none
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=IC-Executive
 liverytype[1]=IC-Swallow

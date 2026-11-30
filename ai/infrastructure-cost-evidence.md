@@ -1,6 +1,6 @@
 ---
 status: draft
-verified: New ex-15 @ f05e52352 (working tree)
+verified: New ex-15 @ 184d0d1d3 (working tree), 2026-11-24
 ---
 # Infrastructure cost evidence
 
@@ -42,7 +42,9 @@ blocks and sleepers £586/mile); Leicester 1877 £1,790 (47 lb, including labour
 65 lb to £1,040 at 90 lb. **Working anchor: £1,300-1,900/km, roughly flat 1830-1900.**
 
 **Formation and minor earthworks**: £110/km (Surrey Iron Railway, 1803), £253/km including fencing
-(L&M, 1830), £250-400/km typical (1855-1900).
+(L&M, 1830), £250-400/km typical (1855-1900). The Midland Counties 1840 heavy earthworks were about
+£3,200/km, independently confirming the L&M figure; the £250-400/km band is therefore **bed
+preparation**, not bulk earthworks. `[LITERATURE:research-pricing-report-3.md §4]`
 
 **Heavy earthworks**: L&M cuttings and embankments £3,284/km plus Chat Moss £456/km. Grand
 Junction contracts 1837-39: 4.4 million cubic yards at about 9d a yard with leads under a mile,
@@ -69,7 +71,11 @@ rates: £0.70 per square metre of face at 15 ft, £1.16 at 25 ft, £1.70 at 40 f
 
 **Renewal**: wrought iron 5-25 years depending on traffic, steel 15-25 years, modern 25-45.
 Relaying costs 50-60% of new permanent way, because the formation and ballast are reused. NER
-relaying 1878 was £661/km against new permanent way at £1,277/km.
+relaying 1878 was £661/km against new permanent way at £1,277/km. The 1859 ICE discussion gives
+£100 a mile-year with 37 per cent of the cost in rails and 63 per cent in the substructure. The
+modern component split (ORR CP5/CP6) is: rail-only renewal 18-22 per cent of a full renewal,
+re-ballast 42-46 per cent, rail plus sleeper 43-62 per cent, and full plain-line renewal
+£1.41-1.45m per track km in nominal prices. `[LITERATURE:network-rail-track-renewal-unit-costs.md]`
 
 ## 3. Roads
 
@@ -125,8 +131,11 @@ years of accounts for two North Eastern viaducts.
 | Hownes Gill, firebrick | £0.05 |
 | Plain line for comparison | £0.19 |
 
-Timber deck renewal is a further £0.52-0.55/m/year and is renewal, not maintenance. Relative to
-plain line, **brick is about 0.25-0.5 times, iron 1.2-1.5 times and timber 7-8 times**.
+Timber deck renewal is a further £0.52-0.55/m/year and is renewal, not maintenance. **Brick is
+about 0.25-0.5 times plain line upkeep, iron 1.2-1.5 times plain line, and timber 7-8 times the
+brick rate**; the Cudworth timber renewal itself is 2.7 times plain line, so the 7-8 multiplier
+is against brick, not against plain line. [LITERATURE: Cudworth, *Minutes of the Proceedings of
+the Institution of Civil Engineers* 85 (1886) 340-342; arithmetic check in research pass 19 §11]
 
 ## 5. Canals, docks and locks
 
@@ -191,17 +200,46 @@ domain, and it comes from track circuits, cables, interlocking and control rathe
 
 ## 8. Electrification
 
-**Capital**: Southern Railway third rail 1925 £833,000 for 67 track miles, about £3,825 per track
-km at 1900 prices; the 1955 programmes £40m for 390 route miles of overhead AC and £25m for 250
-route miles of third rail, about £13,600 per route km; modern overhead £6,100-8,100 per track km
-simple, rising to £16,300-20,300 on the troubled schemes.
+**Capital, third rail.** Four Southern schemes: LSWR 1913 estimate £4,833 per track km; Guildford
+and Dorking 1925 £7,713; Portsmouth No. 1 1937 £7,712; Reading and Camberley 1939 £7,042 (all
+nominal). The 1925 and 1937 figures are almost identical in money of the day twelve years apart, so
+the real fall came from the price level, not from cheaper work. The 1925 figure includes seven
+rotary-converter substations, conductor rail and platform lengthening, and excludes rolling stock.
+`[LITERATURE:br-electrification-costs-1955-1991.md]`
+
+**Capital, 25 kV.** The 1955 Modernisation Plan (Cmnd 9691) gives about £125m for main-line fixed
+installations: £94,722 per route km if the 820 trunk route miles are meant, £53,200 if all 1,460
+plan route miles are. The Southern Region extension is 250 route miles for about £25m (£62,137 per
+route km). BTC *Electrification* (1955) gives the only clean 25 kV figure: £38.6m for the
+Euston-Manchester-Liverpool power supply and overhead, including clearances, over 495 route miles
+(£48,454 per route km; about £24,200 per track km if two tracks). The 1966 West Coast scheme was
+£175m for 1,500 track miles including track, signalling and stations (£72,494 per track km, an
+upper bound); Hansard (27 May 1968) gives the net capital cost as about £90m including electric
+stock. The East Coast scheme was authorised at £306m in 1984 and cost £344.4m at 1983 prices; 60
+per cent was infrastructure and 1,400 track miles were electrified, about £91,700 per track km.
+`[LITERATURE:br-electrification-costs-1955-1991.md]`
+
+**The earlier £40m for 390 route miles is withdrawn.** 390 miles is the Plan's *suburban*
+programme, and the Plan's fixed-installation figure is £125m, not £40m. The suburban programme's
+own cost could not be recovered from the scanned table and is recorded as unverified.
+`[LITERATURE:br-electrification-costs-1955-1991.md]`
+
+**Fixed equipment.** A 25 kV feeder station is about £1m with about £2m more for the grid
+connection (2010). Crossrail's 2014 contract for eight auto-transformer substations plus a feeder
+station was £16m, about £1.78m a site. Overhead-line base rates (HS2 cost model, 2011) are £377
+per route metre single track, £544 two-track and £1,084 four-track; the Railway Industry
+Association's 2019 efficient-electrification figures are £750,000-1,000,000 per single track km,
+and the Great Western outturn was about £2m per single track km. Tramway 750 V DC overhead is
+£150,000-200,000 per single track km, or about £600,000 per route km with feeder substations and
+grid connection. `[LITERATURE:br-electrification-costs-1955-1991.md]`
 
 **Maintenance**: tramway line equipment, maintenance and renewal combined, £58/km a year in 1930-31.
+No British electrification maintenance series per track-km-year was found.
 
 **Renewal**: contact wire 35-40 years, catenary with it; registration assemblies 50-60 years;
 steelwork 80 years; foundations 120 years. Conductor rail 60-80 years, barely traffic-dependent.
 
-## 9. Airports, power lines and elevated ways
+## 9. Airports, power lines, substations and elevated ways
 
 **Runways**: grass £1-2/m²; concrete by strength, £69/m² at PCN 10 rising to £189 at PCN 93;
 maintenance 1.6-2.4% of capital a year, overlay every 20-35 years as renewal. Second World War:
@@ -210,8 +248,17 @@ maintenance 1.6-2.4% of capital a year, overlay every 20-35 years as renewal. Se
 **Terminals**: £10,000-21,000/m² modern; Stansted £1,600/m² in 1991. **Hangars** £250-750/m².
 **Control towers** £2.3m (Luton, 48 m) to £50m (Heathrow, 87 m).
 
-**Power lines**: 275 kV lattice £15,535/km in 1959, £1.6m/km in 2015; maintenance about £650/km a
-year, overwhelmingly tower painting and vegetation.
+**Power lines and grid substations.** The 1927-33 grid was 4,000 route miles (2,894 miles of 132 kV
+primary line, 1,106 of secondary) with 273 transforming and switching stations, for about £27m
+(Grace's Guide, *British Commerce and Industry* 1934); splitting the total on a line rate of about
+£4,000 a mile leaves about £40,000 a station, an inference. The 1953 supergrid estimate was £72m
+for about 1,200 route miles and 22 stations (HL Deb 31 July 1956 vol 199 cc487-513); at £30,000 a
+mile the lines are £36m, leaving about £1.6m a station, also an inference. Line rates: 132 kV
+£10,000 a mile and 275 kV £25,000 a mile in 1959 (HC Deb 4 February 1959 vol 599 c98W); 400 kV
+£65,800 a mile in 1965 (Goulty 1969); 400 kV £1.6m/km in 2012 (IET and Parsons Brinckerhoff).
+Maintenance about £650/km a year. Modelling choice, 2026-11-24: the game's substation is a 132 kV
+grid supply point, one per power station and one per town or industry; the 400/132 kV supergrid
+nodes (£67.6m-£158.45m modern) are not one per town.
 
 **Elevated ways**: DLR City Airport viaduct about £19-24m/km in 2005 prices; the 1978 Queen
 Elizabeth II bridge £499,024/km in 1900 prices.
@@ -222,9 +269,13 @@ Recorded from the forum, largely by the pakset owner, and the basis for every re
 
 - **Way and forge**: the way is the permanent way on a prepared bed; the forge is the difference
   between renewing on that bed and forging virgin terrain. Halved for a parallel way. Charged again
-  on a full rebuild. Charged on a new tunnel but not an upgrade.
+  on a full rebuild. Charged on a new tunnel but not an upgrade. Canals are the exception
+  (2026-11-24): for a canal the forging is the building and the formation differs by canal class,
+  so the canal way object carries the whole construction, the canal forge is 0, and canal ways
+  carry no wear and are not renewed. `[USER-DIRECTION:2026-11-24]`
 - **Way objects** (catenary and similar) are objects laid over a way, distinct from the way itself.
-- **Signal objects** represent one post with its arms or lamps, mechanism and share of the wires.
+- **Signal objects** represent one post with its arms or lamps, mechanism and share of the wires;
+  one signal object is one signal in reality (settled 2026-11-24).
 - **Signalboxes** represent the general signalling infrastructure: building, frame, locking, block
   instruments, interlocking, track circuits and control.
 - **Platforms**: timber should be cheap to build and dear to maintain, brick dear to build and
@@ -253,8 +304,10 @@ These are recorded so that they are resolved deliberately rather than rediscover
    every cost-to-revenue ratio used in the earlier calibration.
 6. **Depot maintenance** is too *low* (700c against 2,797c) where almost everything else is too
    high.
-7. **The canal way object** and the forge have their meanings reversed, as recorded in
-   [infrastructure-cost-synthesis](infrastructure-cost-synthesis.md).
+7. **Resolved 2026-11-24.** The canal way object carries the whole construction including the
+   formation and the canal forge is 0, by design: for a canal the forging is the building and it
+   differs by canal class (ship canal against tub-boat canal). Canal ways carry no wear and are
+   not renewed, so the folded formation is paid once. `[USER-DIRECTION:2026-11-24]`
 
 ## 12. Sources
 
@@ -265,7 +318,10 @@ Whishaw, *Railways of Great Britain and Ireland*; Humber, *Cast and Wrought Iron
 Construction*; Cudworth in ICE Minutes vol. 85 (1886); Greathead on the City and South London
 Railway; McAdam, *Remarks on the Present System of Road Making*; Telford's Holyhead estimates;
 Leeds & Liverpool and Stroudwater canal estimates; ICE Minutes throughout; the Railway Companies
-(Accounts and Returns) Act 1911 for the account headings; Hansard; and the Simutrans forum thread
+(Accounts and Returns) Act 1911 for the account headings; Hansard; Grace's Guide, "Central
+Electricity Board" (abridged from *British Commerce and Industry* 1934); Goulty, *The Transmission
+of Electricity in England and Wales* (Durham thesis, 1969); IET and Parsons Brinckerhoff,
+*Electricity Transmission Costing Study* (2012); and the Simutrans forum thread
 "A snippet of relative pricing information", whose tables are in
 [prices-forum-fragments](prices-forum-fragments.md).
 

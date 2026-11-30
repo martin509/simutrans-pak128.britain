@@ -5,6 +5,11 @@ smoke=Steam
 speed=145
 # Extrapolated
 power=318
+# Fuel: 9930 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LSWR T9 (s'heated); coal range at full bunker about 514 km.
+fuel_per_km=9930
+calibration_speed=145
+range=514
 tractive_effort=81
 copyright=James/JamesPetts
 intro_year=1912
@@ -18,15 +23,24 @@ length=5
 
 weight=49.6
 axle_load=18
-cost=6532500
-upgrade_price=1306500
-runningcost=137
-fixed_cost=29444
+cost=7021275
+upgrade_cost=2220680
+upgrade_price=2220680
+runningcost=18
+fixed_cost=5885
+initial_overhaul_cost=537154
+max_overhaul_cost=1612067
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 available_only_as_upgrade=1
 
 Constraint[Next][0]=lswr-watercart-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LSWR-sage
 liverytype[1]=SR-Olive-Green

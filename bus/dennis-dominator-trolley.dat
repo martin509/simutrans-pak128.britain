@@ -10,15 +10,24 @@ payload=76
 overcrowded_capacity=14
 speed=64
 power=132
+# Fuel: 1700 Wh per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=1700
+calibration_speed=64
 tractive_effort=70
 gear=80
 weight=10.4
 axles=2
-length=7
+length=6
 # Actual cost circa £100,000 (Trolleybus Database CD-ROM)
-cost=517000 
-runningcost=20
-fixed_cost=6539
+cost=3548728 
+upgrade_cost=1774364
+runningcost=15
+fixed_cost=1067
+initial_overhaul_cost=208119
+max_overhaul_cost=332870
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1977
 intro_month=10
 retire_year=1996
@@ -33,6 +42,8 @@ sound=androo4519-btu9613t.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Private
 liverytype[1]=SYPTE

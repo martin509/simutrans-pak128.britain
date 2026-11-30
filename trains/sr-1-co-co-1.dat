@@ -5,6 +5,9 @@ smoke=Diesel-heavy
 speed=140
 gear=50
 power=1300
+# Fuel: 2174 mL per km at 140 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2174
+calibration_speed=140
 tractive_effort=214
 copyright=James
 intro_year=1950
@@ -18,9 +21,15 @@ length=9
 
 weight=135
 axles=8
-cost=11500000
-runningcost=1303
-fixed_cost=21979
+cost=33151742
+upgrade_cost=11603009
+runningcost=22
+fixed_cost=9420
+initial_overhaul_cost=1686352
+max_overhaul_cost=1686352
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=17
 
@@ -30,6 +39,9 @@ bidirectional=1
 # Multiple working within type
 Constraint[Prev][0]=SR-1-Co-Co-1
 Constraint[Prev][1]=none
+
+driver[0]=1
+multiple_working_type=31
 
 liverytype[0]=BR-Early
 liverytype[1]=BR-Revised

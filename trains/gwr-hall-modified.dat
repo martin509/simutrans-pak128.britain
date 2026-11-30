@@ -5,6 +5,11 @@ smoke=Steam
 speed=137
 # Extrapolated
 power=376
+# Fuel: 12450 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR Modified Hall; coal range at full bunker about 490 km.
+fuel_per_km=12450
+calibration_speed=137
+range=490
 tractive_effort=121
 copyright=James
 intro_year=1944
@@ -18,16 +23,25 @@ length=7
 
 weight=77
 axle_load=19
-cost=9895000
-upgrade_price=81400
-runningcost=270
-fixed_cost=32246
+cost=10230349
+upgrade_cost=3324864
+upgrade_price=3324864
+runningcost=31
+fixed_cost=9942
+initial_overhaul_cost=366581
+max_overhaul_cost=1099742
+overhauls_before_max_cost=2
+max_distance_between_overhauls=141528
+overhaul_month_tenths=15
 sound=keithpeter-gwr-hall.wav
 available_only_as_upgrade=0
 increase_maintenance_after_years=9
 years_before_maintenance_max_reached=18
 
 Constraint[Next][0]=GWR-Modified-Hall-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-hawksworth
 liverytype[1]=WW2-Austerity
@@ -90,8 +104,14 @@ length=4
 weight=48.1
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=141528
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=9
 years_before_maintenance_max_reached=18

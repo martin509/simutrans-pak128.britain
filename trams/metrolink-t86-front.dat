@@ -8,6 +8,9 @@ gear=80
 # https://forum.simutrans.com/index.php/topic,19782.msg186269.html#msg186269
 # https://web.archive.org/web/20170411200128/http://www.lrta.org/Manchester/lrv_t68.html
 power=210
+# Fuel: 2983 Wh per km at 80 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2983
+calibration_speed=80
 tractive_effort=40
 copyright=James
 intro_year=1992
@@ -25,9 +28,15 @@ overcrowded_capacity=58
 weight=24.5
 brake_force=32
 axles=3
-cost=580000
-runningcost=21
-fixed_cost=6667
+cost=39873736
+upgrade_cost=19936868
+runningcost=118
+fixed_cost=46528
+initial_overhaul_cost=1782035
+max_overhaul_cost=1782035
+overhauls_before_max_cost=1
+max_distance_between_overhauls=1080000
+overhaul_month_tenths=8
 sound=zabuhailo-modern-tram.wav
 
 can_lead_from_rear=1
@@ -45,6 +54,10 @@ Constraint[Prev][1]=Metrolink-T68A(Rear)
 Constraint[Prev][2]=none
 
 Constraint[Next][0]=Metrolink-T86(Rear)
+
+driver[5]=1
+multiple_working_type=16
+
 
 EmptyImage[E]=./images/metrolink-t68-front.1.4
 EmptyImage[SE]=./images/metrolink-t68-front.1.5
@@ -67,6 +80,9 @@ gear=80
 # https://forum.simutrans.com/index.php/topic,19782.msg186269.html#msg186269
 # https://web.archive.org/web/20170411200128/http://www.lrta.org/Manchester/lrv_t68.html
 power=240
+# Fuel: 3409 Wh per km at 80 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=3409
+calibration_speed=80
 tractive_effort=40
 copyright=James
 intro_year=1999
@@ -84,9 +100,15 @@ overcrowded_capacity=58
 weight=24
 brake_force=32
 axles=3
-cost=580000
-runningcost=24
-fixed_cost=6577
+cost=48594160
+upgrade_cost=24297080
+runningcost=118
+fixed_cost=46528
+initial_overhaul_cost=1782035
+max_overhaul_cost=1782035
+overhauls_before_max_cost=1
+max_distance_between_overhauls=1080000
+overhaul_month_tenths=8
 sound=zabuhailo-modern-tram.wav
 
 can_lead_from_rear=1
@@ -104,6 +126,10 @@ Constraint[Prev][1]=Metrolink-T86(Rear)
 Constraint[Prev][2]=none
 
 Constraint[Next][0]=Metrolink-T68A(Rear)
+
+driver[5]=1
+multiple_working_type=16
+
 
 EmptyImage[E]=./images/metrolink-t68-front.1.4
 EmptyImage[SE]=./images/metrolink-t68-front.1.5

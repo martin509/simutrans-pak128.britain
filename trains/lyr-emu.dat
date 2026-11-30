@@ -4,6 +4,9 @@ name=L&YR-EMU-driving-motor
 engine_type=electric
 speed=89
 power=552
+# Fuel: 4652 Wh per km at 89 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4652
+calibration_speed=89
 gear=80
 tractive_effort=30
 copyright=Kieron/JamesPetts
@@ -20,9 +23,15 @@ length=10
 
 weight=55
 axles=4
-cost=13210000
-runningcost=333
-fixed_cost=17008
+cost=3700124
+upgrade_cost=1110037
+runningcost=8
+fixed_cost=3303
+initial_overhaul_cost=184300
+max_overhaul_cost=263228
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=17
 
@@ -39,6 +48,9 @@ Constraint[Prev][0]=L&YR-EMU-driving-trailer
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=L&YR-EMU-driving-trailer
+
+driver[0]=1
+multiple_working_type=25
 
 liverytype[0]=LYR-Black
 liverytype[1]=LMS-Standard
@@ -82,9 +94,15 @@ length=10
 
 weight=29
 axles=4
-cost=13210000
-runningcost=1
-fixed_cost=15726
+cost=2884603
+upgrade_cost=865381
+runningcost=8
+fixed_cost=3303
+initial_overhaul_cost=184300
+max_overhaul_cost=263228
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=17
 
@@ -101,6 +119,12 @@ Constraint[Prev][0]=L&YR-EMU-driving-motor
 
 Constraint[Next][0]=L&YR-EMU-driving-motor
 Constraint[Next][1]=none
+
+
+staff[2]=1
+
+driver[0]=1
+multiple_working_type=25
 
 liverytype[0]=LYR-Black
 liverytype[1]=LMS-Standard

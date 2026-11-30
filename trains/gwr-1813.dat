@@ -10,6 +10,10 @@ speed=85
 power=203
 # Calculated using data from: https://en.wikipedia.org/wiki/GWR_1813_Class
 # assuming boiler pressure of 140psi and loss factor of 0.8.
+# Fuel: 11940 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 1813 Class.
+fuel_per_km=11940
+calibration_speed=85
 tractive_effort=65
 copyright=Kieron/JamesPetts
 intro_year=1882
@@ -27,13 +31,22 @@ upgrade[0]=gwr-1813-rebuilt
 # Guessed to be similar to the 5700 class
 weight=48.1
 axle_load=17
-cost=2200000
-runningcost=136
-fixed_cost=25850
+cost=6039701
+upgrade_cost=2113895
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=265852
+max_overhaul_cost=797555
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=konakaboom-gwr-pannier.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

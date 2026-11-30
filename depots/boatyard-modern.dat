@@ -1,5 +1,12 @@
+# Building staff, added 2026-11-29. staff[N] is the headcount for the whole
+# building, not per tile; wages come from config/staff.tab. Type 4 general
+# labourer; 12 workshop and maintenance; 13 signalling; 14 station and office.
+# Evidence and the per-type table: New/ai/staff-wages/building-staff.md.
+
 Obj=building
 Name=ModernBoatyard
+cost=329035
+maintenance=206
 # must be 1*1
 type=depot
 waytype=water
@@ -9,7 +16,12 @@ noconstruction=1
 level=3
 # Guessed values for employment.
 population_and_visitor_demand_capacity=16
-employment_capacity=66
+employment_capacity=51
+staff[4]=8
+staff[12]=36
+staff[14]=5
+staff[17]=1
+staff[18]=1
 mail_demand=12
 class_proportion[0]=0
 class_proportion[1]=4

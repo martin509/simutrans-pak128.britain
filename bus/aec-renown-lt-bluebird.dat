@@ -13,16 +13,24 @@ speed=50
 # See the Flanders & Swann song for the power rating (97hp)
 # Confirmed here: http://webcache.googleusercontent.com/search?q=cache:zkrkIblLE7cJ:www.countrybus.org/LT/LT.html+&cd=8&hl=en&ct=clnk&gl=uk&client=firefox-b
 power=72
+# Fuel: 250 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=250
+calibration_speed=50
 tractive_effort=9
 gear=50
 # Guessed
 weight=7.7
 axles=3
-length=6
-cost=726000
-upgrade_cost=145200
-runningcost=72
-fixed_cost=8378
+length=5
+cost=3050130
+upgrade_cost=1525065
+runningcost=36
+fixed_cost=2644
+initial_overhaul_cost=243647
+max_overhaul_cost=487294
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=5
 retire_year=1942
@@ -37,6 +45,9 @@ max_loading_time=120
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT

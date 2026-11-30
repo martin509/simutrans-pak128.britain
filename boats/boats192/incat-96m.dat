@@ -7,15 +7,24 @@ waytype=water
 engine_type=diesel
 speed=80
 power=28337
+# Fuel: 65782 mL per km at 80 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=65782
+calibration_speed=80
 freight=Passagiere
 payload[0]=0
 payload[1]=900
 # 260 cars
 weight=500
 length=12
-cost=145000000
-runningcost=88
-fixed_cost=260417
+cost=410274759
+upgrade_cost=69410135
+runningcost=0
+fixed_cost=222232
+initial_overhaul_cost=8205475
+max_overhaul_cost=20513788
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1998
 intro_month=12
 
@@ -29,6 +38,10 @@ range=300
 
 Constraint[Next][0]=Incat96m(AddMail)
 Constraint[Prev][0]=none
+
+staff[7]=8
+staff[8]=4
+staff[9]=4
 
 EmptyImage[E]=../images/incat-96m.1.0,-31,-46
 EmptyImage[SE]=../images/incat-96m.1.1,-31,-46

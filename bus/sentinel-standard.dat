@@ -12,14 +12,23 @@ freight=Kohle
 mixed_load_prohibition=1
 payload=4
 power=30
+# Fuel: 3300 g per km at 18 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3300
+calibration_speed=18
 tractive_effort=3
 speed=18
 weight=5.0
 axle_load=4
-length=4
-cost=117500
-runningcost=16
-fixed_cost=8061
+length=3
+cost=1152630
+upgrade_cost=576315
+runningcost=10
+fixed_cost=602
+initial_overhaul_cost=57732
+max_overhaul_cost=172995
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1906
 intro_month=1
 # http://www.sentinelwaggons.co.uk/sentinelpage1.htm
@@ -31,6 +40,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-standard-tipper-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-standard-tipper-empty_SE.0.0,-13,0
@@ -101,14 +112,23 @@ waytype=road
 freight=Bretter
 payload=4
 power=30
+# Fuel: 3300 g per km at 18 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3300
+calibration_speed=18
 tractive_effort=3
 speed=18
 weight=5.0
 axle_load=4
-length=4
-cost=117500
-runningcost=16
-fixed_cost=8061
+length=3
+cost=1152630
+upgrade_cost=576315
+runningcost=10
+fixed_cost=602
+initial_overhaul_cost=57732
+max_overhaul_cost=172995
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1906
 intro_month=1
 retire_year=1923
@@ -119,6 +139,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-standard-flat-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-standard-flat-empty_SE.0.0,-13,0
@@ -159,14 +181,23 @@ waytype=road
 freight=Bucher
 payload=5
 power=30
+# Fuel: 3300 g per km at 18 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3300
+calibration_speed=18
 tractive_effort=3
 speed=18
 weight=5.0
 axle_load=4
-length=4
-cost=117500
-runningcost=16
-fixed_cost=8061
+length=3
+cost=438040
+upgrade_cost=219020
+runningcost=4
+fixed_cost=151
+initial_overhaul_cost=21801
+max_overhaul_cost=65605
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1906
 intro_month=1
 retire_year=1923
@@ -177,6 +208,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-standard-flat-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-standard-flat-empty_SE.0.0,-13,0
@@ -206,14 +239,23 @@ waytype=road
 freight=meat
 payload=10
 power=30
+# Fuel: 3300 g per km at 18 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3300
+calibration_speed=18
 tractive_effort=3
 speed=18
 weight=5.0
 axle_load=4
-length=4
-cost=117500
+length=3
+cost=1762252
+upgrade_cost=881126
 runningcost=16
-fixed_cost=8061
+fixed_cost=908
+initial_overhaul_cost=87204
+max_overhaul_cost=261613
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1906
 intro_month=1
 retire_year=1923
@@ -224,6 +266,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-standard-flat-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-standard-flat-empty_SE.0.0,-13,0
@@ -253,14 +297,23 @@ waytype=road
 freight=livestock
 payload=6
 power=30
+# Fuel: 3300 g per km at 18 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3300
+calibration_speed=18
 tractive_effort=3
 speed=18
 weight=5.0
 axle_load=4
-length=4
-cost=117500
-runningcost=16
-fixed_cost=8061
+length=3
+cost=1390827
+upgrade_cost=695413
+runningcost=12
+fixed_cost=723
+initial_overhaul_cost=69440
+max_overhaul_cost=208321
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1906
 intro_month=1
 retire_year=1923
@@ -271,6 +324,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-standard-livestock-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-standard-livestock-empty_SE.0.0,-13,0
@@ -302,14 +357,23 @@ freight=Oel
 mixed_load_prohibition=1
 payload=4
 power=30
+# Fuel: 3300 g per km at 18 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=3300
+calibration_speed=18
 tractive_effort=3
 speed=18
 weight=5.0
 axle_load=4
-length=4
-cost=117500
-runningcost=16
-fixed_cost=8061
+length=3
+cost=1152630
+upgrade_cost=576315
+runningcost=10
+fixed_cost=602
+initial_overhaul_cost=57732
+max_overhaul_cost=172995
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1906
 intro_month=1
 retire_year=1923
@@ -320,6 +384,8 @@ constraint[prev][0]=none
 
 min_loading_time=95
 max_loading_time=365
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-standard-tanker_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-standard-tanker_SE.0.0,-13,0

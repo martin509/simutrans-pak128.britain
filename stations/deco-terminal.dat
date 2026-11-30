@@ -1,3 +1,14 @@
+# Building staff, added 2026-11-29. staff[N] is the headcount for the whole
+# building, not per tile; wages come from config/staff.tab. Type 4 general
+# labourer; 12 workshop and maintenance; 13 signalling; 14 station and office.
+# Evidence and the per-type table: New/ai/staff-wages/building-staff.md.
+
+# Stop waiting comfort values added 2026-11-27.
+# Sources: Board of Trade Requirements 1892/1902; Hansard 1889-90, 1940;
+# Quick, Railway Passenger Stations (RCHS 2023); NR/GN/CIV/100/03 (2023);
+# NR/GN/CIV/200/03 (2022); DfT disruption handling (2021); CAA CAP 1258 (2015).
+# Method and full table: New/ai/comfort/stop-waiting.md.
+
 Obj=building
 Name=DecoTerminalBuildingEntrance
 copyright=James
@@ -15,7 +26,11 @@ Dims=1,1,4
 Level=3
 # Passenger data guessed
 population_and_visitor_demand_capacity=4
-employment_capacity=55
+employment_capacity=28
+staff[4]=12
+staff[14]=13
+staff[17]=2
+staff[18]=1
 mail_demand=5
 class_proportion[0]=0
 class_proportion[1]=4
@@ -28,9 +43,13 @@ class_proportion_jobs[2]=45
 class_proportion_jobs[3]=5
 class_proportion_jobs[4]=0
 
-maintenance=20400
-cost=2090000
+maintenance=1929
+cost=4027140
 capacity=95
+# Stop waiting comfort (see New/ai/comfort/stop-waiting.md)
+maximum_comfortable_wait_minutes=60
+maximum_tolerable_wait_minutes=720
+comfort_capacity=20
 
 layover_enable=1
 replenish_enable=0
@@ -69,7 +88,12 @@ Level=4
 is_control_tower=1
 # Passenger data guessed
 population_and_visitor_demand_capacity=6
-employment_capacity=75
+employment_capacity=41
+staff[4]=10
+staff[12]=5
+staff[14]=21
+staff[17]=4
+staff[18]=1
 mail_demand=7
 class_proportion[0]=0
 class_proportion[1]=4
@@ -82,9 +106,13 @@ class_proportion_jobs[2]=40
 class_proportion_jobs[3]=35
 class_proportion_jobs[4]=0
 
-maintenance=45000
-cost=4500000
+maintenance=188990
+cost=394415497
 capacity=95
+# Stop waiting comfort (see New/ai/comfort/stop-waiting.md)
+maximum_comfortable_wait_minutes=60
+maximum_tolerable_wait_minutes=720
+comfort_capacity=90
 
 layover_enable=1
 replenish_enable=0
@@ -118,7 +146,11 @@ Dims=1,1,4
 Level=3
 # Passenger data guessed
 population_and_visitor_demand_capacity=4
-employment_capacity=55
+employment_capacity=28
+staff[4]=14
+staff[14]=11
+staff[17]=2
+staff[18]=1
 mail_demand=5
 class_proportion[0]=0
 class_proportion[1]=4
@@ -131,9 +163,13 @@ class_proportion_jobs[2]=45
 class_proportion_jobs[3]=5
 class_proportion_jobs[4]=0
 
-maintenance=10200
-cost=1045000
+maintenance=1838
+cost=3835372
 capacity=95
+# Stop waiting comfort (see New/ai/comfort/stop-waiting.md)
+maximum_comfortable_wait_minutes=30
+maximum_tolerable_wait_minutes=480
+comfort_capacity=20
 
 layover_enable=1
 replenish_enable=0

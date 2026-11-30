@@ -5,6 +5,11 @@ smoke=Steam
 speed=90
 # Extrapolated
 power=384
+# Fuel: 19660 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for WD 2-8-0; coal range at full bunker about 463 km.
+fuel_per_km=19660
+calibration_speed=90
+range=463
 tractive_effort=152
 copyright=Kieron
 intro_year=1943
@@ -18,14 +23,23 @@ length=7
 
 weight=72
 axle_load=17
-cost=5060000
-runningcost=262
-fixed_cost=28217
+cost=8671977
+upgrade_cost=3035192
+runningcost=30
+fixed_cost=9793
+initial_overhaul_cost=259392
+max_overhaul_cost=777571
+overhauls_before_max_cost=2
+max_distance_between_overhauls=100783
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=9
 years_before_maintenance_max_reached=10
 
 Constraint[Next][0]=WD-Austerity-2-8-0-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=WW2-Austerity
 liverytype[1]=BR-Early
@@ -68,8 +82,14 @@ length=4
 weight=53
 axles=4
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=100783
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=9
 years_before_maintenance_max_reached=10

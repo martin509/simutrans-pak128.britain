@@ -4,6 +4,9 @@ engine_type=electric
 speed=121
 gear=80
 power=336
+# Fuel: 1960 Wh per km at 121 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1960
+calibration_speed=121
 tractive_effort=31
 copyright=Kieron
 intro_year=1937
@@ -19,9 +22,15 @@ length=11
 
 weight=47.2
 axles=4
-cost=1680000
-runningcost=135
-fixed_cost=7400
+cost=4747786
+upgrade_cost=1661725
+runningcost=14
+fixed_cost=6152
+initial_overhaul_cost=343165
+max_overhaul_cost=490322
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=24
 
@@ -55,6 +64,9 @@ Constraint[Next][0]=SR-404[COR]Middle1
 Constraint[Next][1]=SR-404[COR]Middle-Res
 Constraint[Next][2]=SR-404[COR]Middle-Buf
 #fixed_coupling[next]=1
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=SR-Olive-Green
 liverytype[1]=SR-Malachite-Green
@@ -129,9 +141,15 @@ length=11
 
 weight=33.2
 axles=4
-cost=1680000
-runningcost=0
-fixed_cost=2000
+cost=4156332
+upgrade_cost=1454615
+runningcost=14
+fixed_cost=6152
+initial_overhaul_cost=343165
+max_overhaul_cost=490322
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=24
 
@@ -148,6 +166,7 @@ comfort[3]=152
 Constraint[Prev][0]=SR-404[COR]Front
 
 Constraint[Next][0]=SR-404[COR]Middle2
+
 
 liverytype[0]=SR-Olive-Green
 liverytype[1]=SR-Malachite-Green
@@ -222,9 +241,15 @@ length=11
 
 weight=35.6
 axles=4
-cost=1880000
-runningcost=0
-fixed_cost=2238
+cost=6025571
+upgrade_cost=2109051
+runningcost=14
+fixed_cost=6152
+initial_overhaul_cost=343165
+max_overhaul_cost=490322
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=24
 
@@ -242,6 +267,7 @@ catering_level=4
 Constraint[Prev][0]=SR-404[COR]Front
 
 Constraint[Next][0]=SR-404[COR]Middle2
+
 
 liverytype[0]=SR-Olive-Green
 liverytype[1]=SR-Malachite-Green
@@ -318,9 +344,15 @@ length=11
 # Guessed
 weight=34.2
 axles=4
-cost=1790000
-runningcost=0
-fixed_cost=2131
+cost=4780084
+upgrade_cost=1673030
+runningcost=14
+fixed_cost=6152
+initial_overhaul_cost=343165
+max_overhaul_cost=490322
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=24
 
@@ -336,6 +368,7 @@ catering_level=3
 Constraint[Prev][0]=SR-404[COR]Front
 
 Constraint[Next][0]=SR-404[COR]Middle2
+
 
 liverytype[0]=SR-Olive-Green
 liverytype[1]=SR-Malachite-Green
@@ -410,9 +443,15 @@ length=11
 
 weight=33.1
 axles=4
-cost=1680000
-runningcost=0
-fixed_cost=2000
+cost=4156332
+upgrade_cost=1454615
+runningcost=14
+fixed_cost=6152
+initial_overhaul_cost=343165
+max_overhaul_cost=490322
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=24
 
@@ -432,6 +471,7 @@ Constraint[Prev][2]=SR-404[COR]Middle-Buf
 #fixed_coupling[prev]=1
 
 Constraint[Next][0]=SR-404[COR]Rear
+
 
 liverytype[0]=SR-Olive-Green
 liverytype[1]=SR-Malachite-Green
@@ -492,6 +532,9 @@ engine_type=electric
 speed=121
 gear=80
 power=336
+# Fuel: 1960 Wh per km at 121 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1960
+calibration_speed=121
 tractive_effort=31
 copyright=Kieron
 intro_year=1937
@@ -507,9 +550,15 @@ length=11
 
 weight=47.2
 axles=4
-cost=1680000
-runningcost=135
-fixed_cost=7400
+cost=4747786
+upgrade_cost=1661725
+runningcost=14
+fixed_cost=6152
+initial_overhaul_cost=343165
+max_overhaul_cost=490322
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=24
 
@@ -540,6 +589,10 @@ Constraint[Next][12]=lswr-48ft-augmentation-trailer-front
 Constraint[Next][13]=lswr-56ft-augmentation-trailer-front
 Constraint[Next][14]=SR-5-BEL-driving-motor-front
 Constraint[Next][15]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=8
 
 liverytype[0]=SR-Olive-Green
 liverytype[1]=SR-Malachite-Green

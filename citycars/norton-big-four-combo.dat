@@ -26,7 +26,7 @@
 # 1940s anchors. Provisional pending the central rebase.
 #
 # Speed 80 km/h (50 mph): a game-balance figure; the WD machine was geared low
-# for sidecar work. Comfort 25/190: rigid frame, girder fork, sprung saddle and
+# for sidecar work. Comfort 25/338: rigid frame, girder fork, sprung saddle and
 # an open military tub.
 #
 # Dates describe when the outfit was seen on British roads: wartime service from
@@ -38,6 +38,12 @@
 # reference only.
 # Stage B note: +0.3955 pak units applied after preparation so the motorcycle,
 # not the combined bounding box, sits at the tile centre.
+#
+# Rider and sidecar passenger added 2026-11-20 in Blender 4.5. One seated rider and
+# one adult in the Oxford chair, in khaki period clothing and a black helmet. The
+# passenger's crown sits about 0.24 m above the chair's front panel. Stylised
+# low-poly reconstruction fitted to the master. Object names, dates and colours
+# unchanged.
 
 obj=citycar
 name=NortonBigFourCombo(KhakiGreen)
@@ -49,9 +55,10 @@ intro_month=1
 retire_year=1948
 retire_month=6
 speed=80
+length=2
 class=0,1
 maximum_comfortable_journey_minutes=25
-maximum_tolerable_journey_minutes=190
+maximum_tolerable_journey_minutes=338
 
 Image[E]=./images/norton-big-four-combo-khaki_E.0.0,-33,14
 Image[SE]=./images/norton-big-four-combo-khaki_SE.0.0,-13,0

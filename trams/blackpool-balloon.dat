@@ -9,6 +9,9 @@ gear=80
 # http://en.wikipedia.org/wiki/English_Electric_Balloon_tram
 # http://blackpool-trams.yolasite.com/balloon-trams.php
 power=85
+# Fuel: 1538 Wh per km at 65 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1538
+calibration_speed=65
 tractive_effort=40
 copyright=James
 intro_year=1934
@@ -24,9 +27,15 @@ is_tall=1
 # Found in an unverified source.
 weight=17.5
 axles=4
-cost=600000
-runningcost=34
-fixed_cost=6500
+cost=4340833
+upgrade_cost=512931
+runningcost=7
+fixed_cost=1545
+initial_overhaul_cost=70046
+max_overhaul_cost=150387
+overhauls_before_max_cost=3
+max_distance_between_overhauls=96000
+overhaul_month_tenths=4
 sound=tom-tait-tram.wav
 
 can_lead_from_rear=1
@@ -45,6 +54,9 @@ upgrade[1]=Blackpool-Millenium
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Blackpool-green
 liverytype[1]=WW2-Austerity

@@ -5,6 +5,9 @@ engine_type=diesel
 smoke=Diesel
 speed=113
 power=224
+# Fuel: 460 mL per km at 113 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=460
+calibration_speed=113
 gear=50
 tractive_effort=32
 copyright=Kieron/JamesPetts
@@ -24,9 +27,15 @@ length=11
 
 weight=36.5
 axles=4
-cost=1290000
-runningcost=224
-fixed_cost=11344
+cost=6944041
+upgrade_cost=2430414
+runningcost=24
+fixed_cost=10574
+initial_overhaul_cost=590042
+max_overhaul_cost=842974
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=spompeytransportvideo-class-117.wav
 
 can_lead_from_rear=1
@@ -56,6 +65,9 @@ Constraint[Next][5]=BR-120-DMBC
 Constraint[Next][6]=BR-114-DMBS
 Constraint[Next][7]=BR-110-DMBC
 Constraint[Next][8]=none
+
+driver[0]=1
+multiple_working_type=9
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -133,9 +145,15 @@ length=11
 
 weight=30.5
 axles=4
-cost=605000
-runningcost=0
-fixed_cost=720
+cost=6403052
+upgrade_cost=2241068
+runningcost=24
+fixed_cost=10574
+initial_overhaul_cost=590042
+max_overhaul_cost=842974
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -151,6 +169,7 @@ comfort[3]=88
 Constraint[Prev][0]=BR-117-DMBS
 
 Constraint[Next][0]=BR-117-DMS
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -211,6 +230,9 @@ engine_type=diesel
 smoke=Diesel
 speed=113
 power=224
+# Fuel: 460 mL per km at 113 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=460
+calibration_speed=113
 gear=50
 tractive_effort=32
 copyright=Kieron/JamesPetts
@@ -230,9 +252,15 @@ length=11
 
 weight=36.5
 axles=4
-cost=1290000
-runningcost=224
-fixed_cost=11344
+cost=6944041
+upgrade_cost=2430414
+runningcost=24
+fixed_cost=10574
+initial_overhaul_cost=590042
+max_overhaul_cost=842974
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=video47-class-121.wav
 
 can_lead_from_rear=1
@@ -263,6 +291,10 @@ Constraint[Next][1]=BR-117-DMS
 Constraint[Next][2]=BR-117-TCL
 Constraint[Next][3]=BR-104Front
 Constraint[Next][4]=BR-128
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=9
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

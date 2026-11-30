@@ -5,6 +5,9 @@ waytype=air
 engine_type=turbine
 speed=828
 power=43200
+# Fuel: 3639 mL per km at 828 km/h (S: A320 at 1,900 km sector: 3.13 kg/km, x0.93, /0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3639
+calibration_speed=828
 tractive_effort=240
 #gear=1
 freight=Passagiere
@@ -14,11 +17,17 @@ payload[2]=0
 payload[3]=12
 weight=51
 #length=8
-cost=50000000
+cost=787514856
+upgrade_cost=23625486
 # Upgrade consists just of changing seats
-upgrade_price=5000
-runningcost=173
-fixed_cost=84722
+upgrade_price=23625486
+runningcost=0
+fixed_cost=5859595
+initial_overhaul_cost=19687770
+max_overhaul_cost=39375743
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1988
 intro_month=3
 comfort[0]=0
@@ -42,6 +51,9 @@ upgrade[0]=airbus-a320-high-density
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+staff[11]=3
+
 EmptyImage[E]=images/A320_ThomsonAirWays.0.2
 EmptyImage[SE]=images/A320_ThomsonAirWays.0.1
 EmptyImage[S]=images/A320_ThomsonAirWays.0.0
@@ -60,17 +72,26 @@ waytype=air
 engine_type=turbine
 speed=828
 power=43200
+# Fuel: 3639 mL per km at 828 km/h (S: A320 at 1,900 km sector: 3.13 kg/km, x0.93, /0.80). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3639
+calibration_speed=828
 tractive_effort=240
 #gear=1
 freight=Passagiere
 payload[0]=186
 weight=51
 #length=8
-cost=50000000
+cost=948975931
+upgrade_cost=28469359
 # Upgrade consists just of changing seats
-upgrade_price=5000
-runningcost=173
-fixed_cost=84722
+upgrade_price=28469359
+runningcost=0
+fixed_cost=7060966
+initial_overhaul_cost=23724398
+max_overhaul_cost=47448797
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1988
 intro_month=3
 comfort[0]=92
@@ -90,6 +111,9 @@ upgrade[0]=airbus-a320
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=4
 
 EmptyImage[E]=images/A320_ThomsonAirWays.0.2
 EmptyImage[SE]=images/A320_ThomsonAirWays.0.1

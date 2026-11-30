@@ -8,14 +8,23 @@ sound=ship-horn_a.wav
 # http://www.doverferryphotosforums.co.uk/wordpress/mv-horsa-past-and-present/
 speed=36
 power=8575
+# Fuel: 38707 mL per km at 36 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=38707
+calibration_speed=36
 weight=7500
 length=10
 freight=Passagiere
 payload[0]=0
 payload[1]=1400
-cost=85600000
-runningcost=863
-fixed_cost=235667
+cost=400424354
+upgrade_cost=122848975
+runningcost=0
+fixed_cost=216896
+initial_overhaul_cost=8008458
+max_overhaul_cost=20021246
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1972
 intro_month=4
 retire_year=1987
@@ -39,6 +48,10 @@ Constraint[Next][0]=SealinkHorsaAddMail
 Constraint[Next][1]=SealinkHorsaAddPiece
 Constraint[Next][2]=SealinkHorsaAddCool
 Constraint[Prev][0]=none
+
+staff[7]=12
+staff[8]=21
+staff[9]=47
 
 EmptyImage[E][0]=../images/sealink-horsa.1.0,-20,-30
 EmptyImage[SE][0]=../images/sealink-horsa.1.1,-20,-30

@@ -13,14 +13,23 @@ payload=76
 overcrowded_capacity=14
 speed=75
 power=160
+# Fuel: 330 mL per km at 75 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=330
+calibration_speed=75
 tractive_effort=25
 gear=50
 weight=13
 axles=2
-length=7
-cost=35500000
-runningcost=80
-fixed_cost=8271
+length=6
+cost=3641585
+upgrade_cost=1820792
+runningcost=15
+fixed_cost=1067
+initial_overhaul_cost=208119
+max_overhaul_cost=332870
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1977
 intro_month=10
 retire_year=1996
@@ -35,6 +44,8 @@ max_loading_time=228
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Private
 liverytype[1]=SYPTE

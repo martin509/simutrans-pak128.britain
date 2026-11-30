@@ -12,15 +12,24 @@ overcrowded_capacity=4
 speed=55
 # 100hp 6 cylinder engine (normally): see Baldwin p. 59
 power=75
+# Fuel: 400 mL per km at 55 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=400
+calibration_speed=55
 tractive_effort=10
 gear=50
 # Guessed
 weight=6.9
 axles=2
 length=5
-cost=700000
-runningcost=64
-fixed_cost=8300
+cost=2228553
+upgrade_cost=1114276
+runningcost=38
+fixed_cost=2802
+initial_overhaul_cost=258181
+max_overhaul_cost=516362
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 # See Baldwin p. 52
 intro_year=1930
 intro_month=2
@@ -36,6 +45,9 @@ max_loading_time=98
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=General
 liverytype[1]=LT

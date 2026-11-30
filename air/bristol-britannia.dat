@@ -8,6 +8,9 @@ waytype=air
 engine_type=turbine
 speed=575
 power=11952
+# Fuel: 5127 mL per km at 575 km/h (M: Bristol Britannia, 4x Proteus; long-range clean airframe). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=5127
+calibration_speed=575
 tractive_effort=56
 #gear=1
 freight=Passagiere
@@ -23,10 +26,16 @@ weight=57.1
 #length=8
 # £700,000 - £1,400,000 (1957) (according to Wikipedia)
 # £1.07m new (according to Flight magazine, as above)
-cost=13100000
+cost=492918030
+upgrade_cost=243154492
 # Specific fuel consumption: 0.585lb/bhp/hr
-runningcost=107
-fixed_cost=59097
+runningcost=0
+fixed_cost=4023714
+initial_overhaul_cost=12157725
+max_overhaul_cost=24315449
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1957
 intro_month=2
 retire_year=1960
@@ -54,6 +63,9 @@ range=6037
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
+staff[11]=3
 
 EmptyImage[E]=./images/bristol-britannia-boac_E.0.0
 EmptyImage[SE]=./images/bristol-britannia-boac_SE.0.0

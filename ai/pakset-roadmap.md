@@ -1,6 +1,6 @@
 ---
 status: draft
-verified: New ex-15 @ 0a4be8077 (working tree)
+verified: New ex-15 @ e01f6b504 (cost-pass-2026-11-29), 2026-11-29
 ---
 # Pakset roadmap
 
@@ -31,6 +31,51 @@ for new engine features.
   rail or engineering repair price series is found. Method and sources:
   [prices-config](prices-config.md), [vehicle-cost-evidence](vehicle-cost-evidence.md).
   `[USER-DIRECTION:2026-11-17]`
+
+- **Building staff: done, with a decision outstanding.** The engine now has a building staff field
+  and charge path, and the pakset declares it on 112 player-owned buildings: depots, stops, station
+  extensions, signalboxes, headquarters and harbours. `config/staff.tab` gained workshop and
+  maintenance (12), signalling (13) and station and office (14) grades. The outstanding decision is
+  whether the labour share already inside the measured vehicle maintenance figures should be
+  removed, because depot staff is charged again on the building. Evidence and the per-type table:
+  [staff-wages/building-staff](staff-wages/building-staff.md). `[OPEN:2026-11-29]`
+- **Vehicle crew complements: rail, road, tram, sea and air declared.** Every powered rail, air and
+  water vehicle now declares a crew complement, and `config/staff.tab` has nineteen grades: the
+  seven land grades, ship's officer (7), ship's rating (8), ship's catering (9), aircraft flight
+  deck (10) and cabin crew (11), and the seven building grades (12-18). 521 rail vehicles carry a
+  guard, 204 vessels carry sea crew and 230
+  aircraft carry flight-deck crew; 449 objects carry a multiple-working code, now the real coupling
+  code rather than a single shared number. The role map, the rules and the engine limitations are
+  in [staff-wages/crew-complements](staff-wages/crew-complements.md). The remaining item is that
+  the cost-balancing workbooks exclude crew, so the balanced vehicle targets sit below actual
+  running cost. `[OPEN:2026-11-23]`
+- **Vehicle fuel consumption: declared on every powered vehicle.** 1,924 objects carry `fuel_per_km`
+  and `calibration_speed`, so the engine charges fuel on top of maintenance: 390 steam rail, narrow
+  gauge and tram objects, 595 diesel and electric rail, 587 road, 230 air and 122 water. The unit
+  convention in `config/fuel.tab` is resolved and verified (192 × pence per unit; `fuel_per_km` in
+  thousandths of a unit), and the model, the researched figures and the calibration decision for each
+  sector are in [fuel-consumption](fuel-consumption.md). Open: `fuel[hydrogene]` is still commented
+  out, so hydrogen maglev is free; marine bunker fuel has no price series of its own; and the 1968
+  point of the coal series is about half what it should be. `[OPEN:2026-11-23]`
+- **Steam locomotive coal range applied.** `range` is set on 175 steam locomotives as the coal range
+  at full bunker, 144-924 km with a median of 360, now that the engine is gaining replenishment.
+  Recorded with the figures in [fuel/steam](fuel/steam.md#range). What is still wanted is a water
+  range, which no source in the pakset supplies. `[OPEN:2026-11-24]`
+- **15.x engine-feature data: maintenance, replenishment and depot capacity.** The 15.x engine
+  reads maintenance and overhaul fields, range and replenishment fields, depot maintenance
+  capacity and automatic-upgrade fields that the pakset does not yet populate across the fleet.
+  The field-by-field requirements, defaults and consequences are in
+  [engine-feature-gaps](engine-feature-gaps.md). The outstanding work is to set a per-class
+  maintenance and overhaul policy, review road and rail halt facilities outside depots, provide
+  aircraft and ship facilities at airports and ports, calibrate replenishment times, and set depot
+  maintenance capacity. `[OPEN:2026-11-29]`
+- **Steam tram fuel and power re-based on measured company accounts.** The six tram engines now carry
+  1,600-3,100 g of coke per km from Kinnear Clark's reproduction of the tramway companies' coal
+  returns, not the sheet's unsourced grate-area guess. The finding is that a tram engine's fire is
+  demand-limited rather than grate-limited, and that the true burn rate is about 5-7 kg/h per square
+  foot against the sheet's 2.5-3.0. Their `power` rose from 2-6 kW to 11-31 kW from the class duty
+  ratings, which is what the tractive efforts always implied. Coke still has no price series of its
+  own. Method, evidence and confidence: [fuel/steam-tram](fuel/steam-tram.md). `[OPEN:2026-11-24]`
 - Research each cost domain to the depth of the infrastructure study before deriving balance
   implications, and only then take the balancing decisions. Infrastructure and vehicles are
   complete: [infrastructure-cost-synthesis](infrastructure-cost-synthesis.md) and
@@ -38,21 +83,18 @@ for new engine features.
   [balance-synthesis](balance-synthesis.md) holds the cross-domain account against Acworth.
   Fuel evidence is in [fuel-evidence](fuel-evidence.md) and staff wages in
   [staff-wages](staff-wages.md); corporate overheads are recorded in the headquarters section of
-  the infrastructure synthesis. **Do not change `.dat` cost values until the conversion question
-  in [balance-synthesis](balance-synthesis.md) is settled**, because it scales every value in both
-  programmes by two orders of magnitude. `[USER-DIRECTION:2026-11-16]`
-- Add the missing citycar assets in the order set out in the Build order section of
-  [objects/citycar-asset-gaps](objects/citycar-asset-gaps.md#build-order) — the comprehensive
-  gap register and sequenced queue (P1: Very-high luxury cars for 1922–1947 and 1989–2025;
-  P2: entry cars including the motorcycle and sidecar; P3: Cavalier/Astra/Golf/Beetle; P4–P5:
-  luxury richness and texture). Produce them by the divided workflow in
-  [graphics/car-batch-production](graphics/car-batch-production.md): orchestrator research,
-  frontier-model geometry, orchestrator `.dat` and compile. Photograph-first per
-  [graphics/visual-asset-controls](graphics/visual-asset-controls.md).
-  `[USER-DIRECTION:2026-11-15]` A second tranche added 2026-11-16 covers the BMW, Datsun/Nissan,
-  Toyota, Renault, Citroën and Aston Martin generation families, the Metro/Rover/Jaguar British
-  block, and a pre-1920 audit; the generations are listed in section G of the same doc and the
-  sequence in the second tranche of its build order. `[USER-DIRECTION:2026-11-16]`
+  the infrastructure synthesis. The conversion is settled and the `.dat` pass is applied; the pass
+  record, field map, way-only rebase, infrastructure values and the applied engine settings are in
+  [dat-pass-2026-11-29](cost-balancing/dat-pass-2026-11-29.md).
+- **Citycar build programme: complete.** The 2026-11-15/16 register ran to order 51 and closed on
+  2026-11-20 at 436 models / 1,767 objects: 425 cars, 7 outfits and 4 horse-drawn vehicles. All
+  named P1, P2 and P3 gaps are closed; the pre-1920 audit is closed; the outfits are built. The
+  current coverage audit and the remaining segment, marque, body-style and luxury-richness gaps
+  are in [objects/citycar-asset-gaps](objects/citycar-asset-gaps.md). Produce any new car by the
+  divided workflow in [graphics/car-batch-production](graphics/car-batch-production.md):
+  orchestrator research, frontier-model geometry, orchestrator `.dat` and compile.
+  Photograph-first per [graphics/visual-asset-controls](graphics/visual-asset-controls.md).
+  `[USER-DIRECTION:2026-11-15]` `[EXECUTION-VERIFIED:2026-11-21]`
 - Re-do citycar geometry that was built from text descriptions (dimension tables) using
   direct photographic reference, per the hard rule and
   [graphics/visual-asset-controls](graphics/visual-asset-controls.md): Ford Fiesta Mk1–Mk7,
@@ -63,9 +105,10 @@ for new engine features.
 - Rebase all private-car `DistributionWeight` values to the anchor principle (most popular car
   on the road at a given time = 100, assuming 5 colourways; inverse scaling for fewer
   colourways), using the parc research in
-  [objects/citycar-parc-anchors](objects/citycar-parc-anchors.md), and decide whether to add
-  the missing anchor models the research identified (Ford Fiesta, BMC 1100/1300, possibly a
-  Morris Cowley). `[USER-DIRECTION:2026-11-15]`
+  [objects/citycar-parc-anchors](objects/citycar-parc-anchors.md). The anchor models the research
+  identified are now present: Ford Fiesta Mk1–Mk7, BMC 1100/1300, the Vauxhall Cavalier and
+  Astra, VW Beetle and VW Golf. The Morris Cowley is represented by the Oxford twins, pending
+  ratification. `[USER-DIRECTION:2026-11-15]` `[EXECUTION-VERIFIED:2026-11-21]`
 - Convert all remaining graphics from the old special-colour background to anti-aliased alpha
   transparency. Many graphics still use the old system, and the aim is to convert all of them. See
   [image-layout](graphics/image-layout.md) and [blender-rendering](graphics/blender-rendering.md).
@@ -127,7 +170,7 @@ for new engine features.
   factory colourways each and installed 2026-11-16. Mk1 180 total weight (Signal Yellow, Signal
   Red, Polar White, Regatta Blue); Mk2 300 (Helios Blue, Carmine Red, Astro Silver, White Gold);
   Mk3 320 (Star Silver, Satin Red, Diamond Black, Nautilus Blue). Comfort follows the register:
-  85/310, 100/330, 110/345.
+  85/458, 100/480, 110/495.
   `[USER-DIRECTION:2026-11-16]` `[EXECUTION-VERIFIED:2026-11-16]`
 
 - Ford Anglia 100E/105E photographic geometry rework: the user accepted the replacement
@@ -136,6 +179,13 @@ for new engine features.
   source files and maintenance procedure:
   [graphics/anglia-sources](graphics/anglia-sources.md).
   `[USER-DIRECTION:2026-11-15]` `[EXECUTION-VERIFIED:2026-11-15]`
+
+- Stop waiting comfort: the ex-15 fields `maximum_comfortable_wait_minutes`,
+  `maximum_tolerable_wait_minutes` and `comfort_capacity` added to the 51 passenger-enabled
+  buildings in `New/stations/`, calibrated to maximum tolerated waiting. Method, per-object
+  values and evidence: [comfort/stop-waiting](comfort/stop-waiting.md) and
+  [comfort/stop-waiting-evidence](comfort/stop-waiting-evidence.md).
+  `[CODE New ex-15, working tree 2026-11-27]` `[EXECUTION-VERIFIED:2026-11-27]`
 
 ## Open questions
 

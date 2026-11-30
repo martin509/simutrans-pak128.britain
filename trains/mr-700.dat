@@ -7,6 +7,10 @@ speed=86
 power=190
 # Calculated from data from Ahrons, p. 202
 # Loss factor set at 0.75 
+# Fuel: 12820 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for MR 700 Class.
+fuel_per_km=12820
+calibration_speed=86
 tractive_effort=53
 copyright=Kieron/JamesPetts
 intro_year=1869
@@ -23,14 +27,23 @@ way_wear_factor=56700
 # Weight given by Ahrons, p. 202
 weight=36
 axles=3
-cost=7015000
-runningcost=229
-fixed_cost=29846
+cost=4707414
+upgrade_cost=1647595
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=265852
+max_overhaul_cost=797555
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 increase_maintenance_after_years=40
 years_before_maintenance_max_reached=40
 
 Constraint[Next][0]=MR-Kirtley156Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=MR-Early
 liverytype[1]=MR-Standard

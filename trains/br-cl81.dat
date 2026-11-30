@@ -5,6 +5,9 @@ engine_type=electric
 speed=160
 gear=80
 power=2390
+# Fuel: 11491 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=11491
+calibration_speed=160
 tractive_effort=222
 copyright=Kieron/JamesPetts/Rollmaterial
 intro_year=1959
@@ -20,9 +23,15 @@ rolling_resistance=13
 
 weight=80.9
 axles=4
-cost=8785000
-runningcost=479
-fixed_cost=16101
+cost=56965363
+upgrade_cost=19937877
+runningcost=17
+fixed_cost=7289
+initial_overhaul_cost=1850870
+max_overhaul_cost=1850870
+overhauls_before_max_cost=0
+max_distance_between_overhauls=455000
+overhaul_month_tenths=8
 sound=spompeytransportvideo-class-85.wav
 increase_maintenance_after_years=20
 
@@ -32,6 +41,8 @@ way_constraint_permissive[2]=2
 
 # No multiple working fitted
 Constraint[Prev][0]=none
+
+driver[0]=1
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

@@ -5,6 +5,9 @@ smoke=Diesel
 speed=120
 gear=50
 power=2385
+# Fuel: 4147 mL per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4147
+calibration_speed=120
 tractive_effort=409
 length=12
 copyright=Kieron
@@ -20,9 +23,15 @@ rolling_resistance=13
 
 weight=126
 axles=6
-cost=5280000
-runningcost=716
-fixed_cost=12750
+cost=47932959
+upgrade_cost=19900331
+runningcost=30
+fixed_cost=29585
+initial_overhaul_cost=5296043
+max_overhaul_cost=5296043
+overhauls_before_max_cost=0
+max_distance_between_overhauls=1050000
+overhaul_month_tenths=8
 sound=treacher-rail-class-66.wav
 
 can_lead_from_rear=0
@@ -34,6 +43,9 @@ Constraint[Prev][1]=BR-Class67
 Constraint[Prev][2]=BR-Class70
 Constraint[Prev][3]=none
 # Also class 59
+
+driver[0]=1
+multiple_working_type=17
 
 EmptyImage[E]=./locomotives/br-cl66-ews_E.0.0
 EmptyImage[SE]=./locomotives/br-cl66-ews_SE.0.0

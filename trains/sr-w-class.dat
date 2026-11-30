@@ -5,6 +5,11 @@ smoke=Steam
 speed=95
 # Extrapolated
 power=363
+# Fuel: 16050 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for SR W Class; coal range at full bunker about 224 km.
+fuel_per_km=16050
+calibration_speed=95
+range=224
 tractive_effort=131
 copyright=James/JamesPetts
 intro_year=1930
@@ -18,10 +23,19 @@ length=8
 
 weight=92.2
 axle_load=19
-cost=3950000
-runningcost=212
-fixed_cost=27292
+cost=12416511
+upgrade_cost=4345678
+runningcost=25
+fixed_cost=7990
+initial_overhaul_cost=305215
+max_overhaul_cost=915039
+overhauls_before_max_cost=2
+max_distance_between_overhauls=130000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=SR-Olive-Green
 liverytype[1]=SR-Malachite-Green

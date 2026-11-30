@@ -12,15 +12,24 @@ overcrowded_capacity=3
 speed=42
 # 70hp - Baldwin p. 31
 power=52
+# Fuel: 450 mL per km at 42 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=450
+calibration_speed=42
 tractive_effort=7
 gear=50
 # Guessed
 weight=5.5
 axles=2
 length=4
-cost=492700
-runningcost=56
-fixed_cost=9010
+cost=1780420
+upgrade_cost=890210
+runningcost=40
+fixed_cost=2907
+initial_overhaul_cost=117282
+max_overhaul_cost=117282
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1925
 intro_month=12
 retire_year=1930
@@ -34,6 +43,9 @@ max_loading_time=70
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=General

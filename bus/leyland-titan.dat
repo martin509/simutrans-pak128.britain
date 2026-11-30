@@ -13,14 +13,23 @@ speed=64
 # TL11 engine (turbocharged)
 # http://middx.net/aec/board/viewtopic.php?f=1&t=403
 power=194
+# Fuel: 380 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=64
 tractive_effort=30
 gear=50
 weight=11
 axles=2
 length=6
-cost=2900000
-runningcost=97
-fixed_cost=9510
+cost=3449816
+upgrade_cost=1724908
+runningcost=15
+fixed_cost=1093
+initial_overhaul_cost=213166
+max_overhaul_cost=341146
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1978
 intro_month=8
 retire_year=1984
@@ -35,6 +44,8 @@ max_loading_time=204
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=LT-revised
 liverytype[1]=London-Buses
@@ -72,14 +83,23 @@ speed=64
 # TL11 engine (turbocharged)
 # http://middx.net/aec/board/viewtopic.php?f=1&t=403
 power=194
+# Fuel: 380 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=64
 tractive_effort=30
 gear=50
 weight=11
 axles=2
 length=6
-cost=2800000
-runningcost=97
-fixed_cost=8917
+cost=3617361
+upgrade_cost=1808681
+runningcost=15
+fixed_cost=1114
+initial_overhaul_cost=217203
+max_overhaul_cost=347606
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1978
 intro_month=8
 retire_year=1984
@@ -94,6 +114,8 @@ max_loading_time=292
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=LT-revised
 liverytype[1]=London-Buses

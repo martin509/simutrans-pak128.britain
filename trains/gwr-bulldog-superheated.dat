@@ -6,6 +6,11 @@ smoke=Steam
 speed=127
 power=325
 # https://en.wikipedia.org/wiki/GWR_3300_Class#cite_note-OSNa76-8
+# Fuel: 9800 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 3300 'Bulldog' (s'heated); coal range at full bunker about 726 km.
+fuel_per_km=9800
+calibration_speed=127
+range=726
 tractive_effort=94
 copyright=James/JamesPetts
 intro_year=1910
@@ -21,10 +26,16 @@ available_only_as_upgrade=1
 # http://en.wikipedia.org/wiki/GWR_3300_Class
 weight=52.6
 axle_load=18
-cost=9273600
-upgrade_price=2156655
-runningcost=115
-fixed_cost=31728
+cost=7212517
+upgrade_cost=2344018
+upgrade_price=2344018
+runningcost=17
+fixed_cost=5677
+initial_overhaul_cost=529887
+max_overhaul_cost=1589257
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=nick-parry-gwr-city-class.wav
 increase_maintenance_after_years=36
 years_before_maintenance_max_reached=20
@@ -47,6 +58,9 @@ Constraint[Next][0]=gwr-churchward-tender
 # some contexts, such as in scripting, the numbers are reported as -1 the
 # above numbers, so that the lowest layer number is 0, not 1. The above 
 # numbers assume that the lowest numbered layer is 1.
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

@@ -5,6 +5,9 @@ smoke=Diesel-heavy
 speed=153
 gear=50
 power=1922
+# Fuel: 2916 mL per km at 153 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2916
+calibration_speed=153
 tractive_effort=255
 copyright=Kieron/Rollmaterial
 intro_year=1962
@@ -20,9 +23,15 @@ rolling_resistance=13
 # https://en.wikipedia.org/wiki/British_Rail_Class_47
 weight=127.0
 axles=6
-cost=6912000
-runningcost=962
-fixed_cost=14800
+cost=46932838
+upgrade_cost=16426493
+runningcost=23
+fixed_cost=17314
+initial_overhaul_cost=4682787
+max_overhaul_cost=4682787
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=8
 sound=video47-class-47.wav
 increase_maintenance_after_years=24
 
@@ -34,6 +43,9 @@ upgrade[0]=BR-Class57
 # Green circle
 Constraint[Prev][0]=BR-Class47
 Constraint[Prev][1]=none
+multiple_working_type=1
+
+driver[0]=1
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

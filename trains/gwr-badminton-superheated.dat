@@ -9,6 +9,11 @@ speed=140
 power=325
 # Calculated using figures from: http://orion.math.iastate.edu/jdhsmith/term/slgbgw.htm
 # Loss factor set to 0.85.
+# Fuel: 8890 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 4100 'Badminton' (s'htd); coal range at full bunker about 800 km.
+fuel_per_km=8890
+calibration_speed=140
+range=800
 tractive_effort=86
 copyright=James/JamesPetts
 intro_year=1911
@@ -29,10 +34,16 @@ upgrade[0]=gwr-city-superheated
 # http://orion.math.iastate.edu/jdhsmith/term/slgbgw.htm
 weight=54
 axle_load=18
-cost=9273200
-upgrade_price=2003099
-runningcost=108
-fixed_cost=31695
+cost=7376025
+upgrade_cost=2397107
+upgrade_price=2397107
+runningcost=18
+fixed_cost=5780
+initial_overhaul_cost=533520
+max_overhaul_cost=1600561
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=nick-parry-gwr-city-class.wav
 
 Constraint[Next][0]=gwr-churchward-tender
@@ -53,6 +64,9 @@ Constraint[Next][0]=gwr-churchward-tender
 # some contexts, such as in scripting, the numbers are reported as -1 the
 # above numbers, so that the lowest layer number is 0, not 1. The above 
 # numbers assume that the lowest numbered layer is 1.
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

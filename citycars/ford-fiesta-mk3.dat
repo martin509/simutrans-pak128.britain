@@ -26,9 +26,10 @@ intro_month=4
 retire_year=2003
 retire_month=6
 speed=120
+length=3
 class=0,1
 maximum_comfortable_journey_minutes=65
-maximum_tolerable_journey_minutes=280
+maximum_tolerable_journey_minutes=428
 
 Image[E]=./images/ford-fiesta-mk3-blue_E.0.0,-33,14
 Image[SE]=./images/ford-fiesta-mk3-blue_SE.0.0,-13,0
@@ -49,9 +50,10 @@ intro_month=4
 retire_year=2002
 retire_month=12
 speed=120
+length=3
 class=0,1
 maximum_comfortable_journey_minutes=65
-maximum_tolerable_journey_minutes=280
+maximum_tolerable_journey_minutes=428
 
 Image[E]=./images/ford-fiesta-mk3-red_E.0.0,-33,14
 Image[SE]=./images/ford-fiesta-mk3-red_SE.0.0,-13,0
@@ -72,9 +74,10 @@ intro_month=10
 retire_year=2004
 retire_month=12
 speed=120
+length=3
 class=0,1
 maximum_comfortable_journey_minutes=65
-maximum_tolerable_journey_minutes=280
+maximum_tolerable_journey_minutes=428
 
 Image[E]=./images/ford-fiesta-mk3-silver_E.0.0,-33,14
 Image[SE]=./images/ford-fiesta-mk3-silver_SE.0.0,-13,0
@@ -95,9 +98,10 @@ intro_month=4
 retire_year=2003
 retire_month=12
 speed=120
+length=3
 class=0,1
 maximum_comfortable_journey_minutes=65
-maximum_tolerable_journey_minutes=280
+maximum_tolerable_journey_minutes=428
 
 Image[E]=./images/ford-fiesta-mk3-black_E.0.0,-33,14
 Image[SE]=./images/ford-fiesta-mk3-black_SE.0.0,-13,0

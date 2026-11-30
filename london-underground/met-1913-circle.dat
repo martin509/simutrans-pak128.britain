@@ -7,6 +7,9 @@ engine_type=electric
 speed=65
 gear=80
 power=600
+# Fuel: 6923 Wh per km at 65 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=6923
+calibration_speed=65
 tractive_effort=40
 length=8
 copyright=James
@@ -23,9 +26,15 @@ overcrowded_capacity=74
 
 weight=34
 axles=4
-cost=8000000
-runningcost=361
-fixed_cost=12667
+cost=5329148
+upgrade_cost=1865202
+runningcost=8
+fixed_cost=3303
+initial_overhaul_cost=184300
+max_overhaul_cost=263228
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=10
 sound=lul-1938-stock-ff3170.wav
 
 can_lead_from_rear=1
@@ -47,6 +56,9 @@ Constraint[Next][1]=Metropolitan1913CircleMiddle
 Constraint[Next][2]=Metropolitan1921CircleMiddle
 
 # The later livery should be red/cream, but, in fact, it is currently red.
+driver[0]=1
+multiple_working_type=21
+
 liverytype[0]=Metropolitan-Red
 liverytype[1]=LT
 
@@ -87,9 +99,15 @@ overcrowded_capacity=82
 
 weight=29
 axles=4
-cost=1400000
-runningcost=0
-fixed_cost=1667
+cost=2353707
+upgrade_cost=823797
+runningcost=8
+fixed_cost=3303
+initial_overhaul_cost=184300
+max_overhaul_cost=263228
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -114,6 +132,7 @@ Constraint[Next][2]=Metropolitan1921CircleMiddle
 Constraint[Next][3]=Metropolitan1905GateRear
 Constraint[Next][4]=Metropolitan1913CircleRear
 Constraint[Next][5]=Metropolitan1921CircleRear
+
 
 liverytype[0]=Metropolitan-Red
 liverytype[1]=LT
@@ -144,6 +163,9 @@ engine_type=electric
 speed=65
 gear=80
 power=600
+# Fuel: 6923 Wh per km at 65 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=6923
+calibration_speed=65
 tractive_effort=40
 length=8
 copyright=James
@@ -159,9 +181,15 @@ overcrowded_capacity=74
 
 weight=34
 axles=4
-cost=8000000
-runningcost=361
-fixed_cost=12667
+cost=5329148
+upgrade_cost=1865202
+runningcost=8
+fixed_cost=3303
+initial_overhaul_cost=184300
+max_overhaul_cost=263228
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 can_lead_from_rear=1
 way_constraint_permissive[3]=3
@@ -180,6 +208,10 @@ Constraint[Next][0]=Metropolitan1905GateFront
 Constraint[Next][1]=Metropolitan1913CircleFront
 Constraint[Next][2]=Metropolitan1921CircleFront
 Constraint[Next][3]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=21
 
 liverytype[0]=Metropolitan-Red
 liverytype[1]=LT

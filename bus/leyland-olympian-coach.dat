@@ -13,14 +13,23 @@ speed=96
 # TL11 engine (turbocharged)
 # http://middx.net/aec/board/viewtopic.php?f=1&t=403
 power=194
+# Fuel: 330 mL per km at 96 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=330
+calibration_speed=96
 tractive_effort=22
 gear=50
 weight=11.1
 axles=2
 length=7
-cost=3250000 
-runningcost=58
-fixed_cost=9693
+cost=3583045 
+upgrade_cost=1791522
+runningcost=15
+fixed_cost=1109
+initial_overhaul_cost=216194
+max_overhaul_cost=345991
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1984
 intro_month=4
 retire_year=1993
@@ -37,6 +46,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add multiple liveries
+driver[5]=1
+
 EmptyImage[E]=./images/leyland-olympian-coach-greenline_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-olympian-coach-greenline_SE.0.0,-13,0
 EmptyImage[S]=./images/leyland-olympian-coach-greenline_S.0.0,4,0

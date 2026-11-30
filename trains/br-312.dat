@@ -21,9 +21,15 @@ length=11
 
 weight=34.9
 axles=4
-cost=1272000
-runningcost=0
-fixed_cost=1514
+cost=8250086
+upgrade_cost=2887429
+runningcost=28
+fixed_cost=14838
+initial_overhaul_cost=828238
+max_overhaul_cost=1183111
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=13
 
@@ -48,6 +54,10 @@ Constraint[Prev][4]=BR-310-DTCOL
 Constraint[Prev][5]=none
 
 Constraint[Next][0]=BR-312-MBSO
+
+
+driver[0]=1
+multiple_working_type=32
 
 liverytype[0]=BR-Blue
 liverytype[1]=BR-Large-Logo
@@ -97,6 +107,9 @@ name=BR-312-MBSO
 engine_type=electric
 speed=145
 power=806
+# Fuel: 4276 Wh per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=4276
+calibration_speed=145
 tractive_effort=75
 gear=80
 copyright=Junna/Cake/Rollmaterial
@@ -116,9 +129,15 @@ length=11
 
 weight=56.0
 axles=4
-cost=1272000
-runningcost=121
-fixed_cost=11060
+cost=21673887
+upgrade_cost=7585760
+runningcost=28
+fixed_cost=14838
+initial_overhaul_cost=828238
+max_overhaul_cost=1183111
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 increase_maintenance_after_years=13
 
 can_lead_from_rear=0
@@ -136,6 +155,8 @@ Constraint[Prev][0]=BR-312-BDTSOL
 
 Constraint[Next][0]=BR-312-TSO
 Constraint[Next][1]=BR-312-DTCOL
+
+staff[2]=1
 
 liverytype[0]=BR-Blue
 liverytype[1]=BR-Large-Logo
@@ -202,9 +223,15 @@ length=11
 
 weight=30.5
 axles=4
-cost=1272000
-runningcost=0
-fixed_cost=1514
+cost=8250086
+upgrade_cost=2887429
+runningcost=28
+fixed_cost=14838
+initial_overhaul_cost=828238
+max_overhaul_cost=1183111
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=13
 
@@ -222,6 +249,7 @@ comfort[3]=130
 Constraint[Prev][0]=BR-312-MBSO
 
 Constraint[Next][0]=BR-312-DTCOL
+
 
 liverytype[0]=BR-Blue
 liverytype[1]=BR-Large-Logo
@@ -288,9 +316,15 @@ length=11
 
 weight=35.2
 axles=4
-cost=1272000
-runningcost=0
-fixed_cost=1514
+cost=8250086
+upgrade_cost=2887429
+runningcost=28
+fixed_cost=14838
+initial_overhaul_cost=828238
+max_overhaul_cost=1183111
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=13
 
@@ -315,6 +349,10 @@ Constraint[Next][2]=BR-303Front
 Constraint[Next][3]=BR-302(front)
 Constraint[Next][4]=BR-310-BDTSOL
 Constraint[Next][5]=none
+
+
+driver[0]=1
+multiple_working_type=32
 
 liverytype[0]=BR-Blue
 liverytype[1]=BR-Large-Logo

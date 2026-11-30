@@ -7,6 +7,10 @@ speed=76
 # Extrapolated 
 power=93
 # Calculated from data obtained from http://www.steamindex.com/locotype/lbscrloc.htm
+# Fuel: 11460 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR Kemp Town tank.
+fuel_per_km=11460
+calibration_speed=76
 tractive_effort=25
 copyright=Kieron/JamesPetts
 intro_year=1869
@@ -26,10 +30,19 @@ years_before_maintenance_max_reached=26
 # Not available; guessed from contemporaneous types
 weight=25
 axles=3
-cost=3970000
-runningcost=112
-fixed_cost=19308
+cost=3613324
+upgrade_cost=1264663
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Craven
 liverytype[1]=LBSCR-Stroudley

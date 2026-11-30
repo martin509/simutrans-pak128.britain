@@ -7,14 +7,23 @@ smoke=Diesel
 sound=ship-horn_a.wav
 speed=40
 power=30400
+# Fuel: 102917 mL per km at 40 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=102917
+calibration_speed=40
 freight=Passagiere
 payload[0]=0
 payload[1]=2000
 weight=15000
 length=14
-cost=94000000
-runningcost=914
-fixed_cost=239167
+cost=2751885867
+upgrade_cost=179212790
+runningcost=0
+fixed_cost=1490605
+initial_overhaul_cost=55037786
+max_overhaul_cost=137594364
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=2011
 intro_month=7
 is_tall=1
@@ -31,6 +40,10 @@ Constraint[Next][0]=POSpiritAddMail
 Constraint[Next][1]=POSpiritAddPiece
 Constraint[Next][2]=POSpiritAddCool
 Constraint[Prev][0]=none
+
+staff[7]=13
+staff[8]=20
+staff[9]=69
 
 EmptyImage[E]=../images/po-spirit.1.0,-31,-46
 EmptyImage[SE]=../images/po-spirit.1.1,-31,-46

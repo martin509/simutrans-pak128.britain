@@ -14,15 +14,24 @@ freight=Passagiere
 payload=27
 overcrowded_capacity=12
 power=110
+# Fuel: 250 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=250
+calibration_speed=70
 tractive_effort=22
 gear=50
 length=5
 
 weight=8
 axles=2
-cost=4500000
-runningcost=33
-fixed_cost=10344
+cost=2143771
+upgrade_cost=1071885
+runningcost=12
+fixed_cost=867
+initial_overhaul_cost=169160
+max_overhaul_cost=270495
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 
 comfort=38
 # Single entrance pay driver (low floor): 3.8 seconds per passenger
@@ -34,6 +43,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more length varients of this.
+
+driver[5]=1
 
 liverytype[0]=Arriva-original
 

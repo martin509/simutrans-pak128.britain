@@ -9,6 +9,9 @@ freight=Passagiere
 payload[0]=21
 # 12hp (Baldwin, p. 8)
 power=9
+# Fuel: 245 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=245
+calibration_speed=20
 tractive_effort=2
 gear=50
 speed=20
@@ -16,11 +19,17 @@ speed=20
 weight=2.2
 axles=2
 way_wear_factor=9
-length=4
+length=3
 # These cost £715 + lettering: see Baldwin pp. 8-9
-cost=85500
-runningcost=11
-fixed_cost=8044
+cost=1263654
+upgrade_cost=631827
+runningcost=35
+fixed_cost=2555
+initial_overhaul_cost=102949
+max_overhaul_cost=102949
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1904
 intro_month=5
 retire_year=1916
@@ -35,6 +44,9 @@ max_loading_time=42
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 EmptyImage[E]=./images/dennis-15cwt-omnibus_E.0.0,-33,14
 EmptyImage[SE]=./images/dennis-15cwt-omnibus_SE.0.0,-13,0

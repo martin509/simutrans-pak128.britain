@@ -9,6 +9,9 @@ engine_type=turbine
 # LRC (TAS)
 speed=839
 power=42879
+# Fuel: 3814 mL per km at 839 km/h (S: 737 MAX 7 at 1,100 km sector: 3.39 kg/km, x0.90, /0.80; L). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3814
+calibration_speed=839
 tractive_effort=238
 freight=Passagiere
 payload[0]=0
@@ -18,10 +21,16 @@ payload[3]=8
 payload[4]=0
 weight=41.1
 #length=8
-cost=55000000
-upgrade_price=5000
-runningcost=150
-fixed_cost=88194
+cost=1009001516
+upgrade_cost=30269965
+upgrade_price=30269965
+runningcost=0
+fixed_cost=7507594
+initial_overhaul_cost=25225038
+max_overhaul_cost=50450076
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=2017
 intro_month=5
 
@@ -45,6 +54,9 @@ upgrade[0]=boeing-737-max-7-high-density
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+staff[11]=3
+
 EmptyImage[E]=./images/boeing-737-max-7_E.0.0
 EmptyImage[SE]=./images/boeing-737-max-7_SE.0.0
 EmptyImage[S]=./images/boeing-737-max-7_S.0.0
@@ -63,15 +75,24 @@ engine_type=turbine
 # LRC (TAS)
 speed=839
 power=42879
+# Fuel: 3814 mL per km at 839 km/h (S: 737 MAX 7 at 1,100 km sector: 3.39 kg/km, x0.90, /0.80; L). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3814
+calibration_speed=839
 tractive_effort=238
 freight=Passagiere
 payload[0]=172
 weight=41.1
 #length=8
-cost=55000000
-upgrade_price=5000
-runningcost=150
-fixed_cost=88194
+cost=1221291360
+upgrade_cost=36638700
+upgrade_price=36638700
+runningcost=0
+fixed_cost=9087170
+initial_overhaul_cost=30532385
+max_overhaul_cost=61064568
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=2017
 intro_month=5
 
@@ -91,6 +112,9 @@ upgrade[0]=boeing-737-max-7
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
+staff[11]=4
 
 EmptyImage[E]=./images/boeing-737-max-7_E.0.0
 EmptyImage[SE]=./images/boeing-737-max-7_SE.0.0

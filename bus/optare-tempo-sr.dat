@@ -11,15 +11,24 @@ payload=42
 overcrowded_capacity=40
 
 power=210
+# Fuel: 370 mL per km at 74 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=370
+calibration_speed=74
 tractive_effort=40
 gear=50
-length=5
+length=6
 weight=10
 axles=2
 
-cost=5000000
-runningcost=63
-fixed_cost=10604
+cost=3867670
+upgrade_cost=1933835
+runningcost=13
+fixed_cost=967
+initial_overhaul_cost=188539
+max_overhaul_cost=301783
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 
 comfort=40
 # Single entrance pay driver (low floor): 3.8 seconds per passenger
@@ -29,6 +38,8 @@ sound=hkmtrhah-volvo-bm10.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Non-London
 

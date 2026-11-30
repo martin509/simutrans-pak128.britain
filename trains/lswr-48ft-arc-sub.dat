@@ -20,9 +20,15 @@ length=8
 # Estimated
 weight=19.6
 axles=4
-cost=700000
-runningcost=0
-fixed_cost=5633
+cost=2434452
+upgrade_cost=852058
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -88,6 +94,8 @@ Constraint[Next][47]=lswr-48ft-lav-tricomposite
 Constraint[Next][48]=lswr-48ft-lav-composite
 Constraint[Next][49]=none
 
+staff[2]=1
+
 liverytype[0]=LSWR-pea-green
 liverytype[1]=LSWR-sage
 liverytype[2]=SR-Olive-Green
@@ -151,9 +159,15 @@ length=8
 # Estimated
 weight=19.6
 axles=4
-cost=700000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5633
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -217,6 +231,8 @@ Constraint[Prev][45]=lswr-6-wheel-29ft-6-first
 Constraint[Prev][46]=lswr-48ft-arc-lav-composite
 Constraint[Prev][47]=lswr-48ft-lav-tricomposite
 Constraint[Prev][48]=lswr-48ft-lav-composite
+
+staff[2]=1
 
 liverytype[0]=LSWR-pea-green
 liverytype[1]=LSWR-sage
@@ -283,9 +299,15 @@ length=8
 # Estimated
 weight=20.0
 axles=4
-cost=709000
-runningcost=0
-fixed_cost=844
+cost=2434452
+upgrade_cost=852058
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1

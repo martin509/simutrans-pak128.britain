@@ -11,14 +11,23 @@ freight=Passagiere
 payload=49
 speed=96
 power=320
+# Fuel: 320 mL per km at 96 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=320
+calibration_speed=96
 tractive_effort=27
 gear=50
 weight=15
 axles=2
-length=6
-cost=5600000
-runningcost=96
-fixed_cost=10917
+length=7
+cost=4132108
+upgrade_cost=2066054
+runningcost=14
+fixed_cost=1009
+initial_overhaul_cost=196815
+max_overhaul_cost=314904
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=2002
 intro_month=5
 retire_year=2010
@@ -36,6 +45,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+
+driver[5]=1
 
 liverytype[0]=NE-Circles
 

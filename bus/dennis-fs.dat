@@ -12,15 +12,24 @@ speed=75
 # Guessed to be the same as the Arrow at 100hp.
 power=75
 # Lower as assumed geared for high speed
+# Fuel: 360 mL per km at 75 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=75
 tractive_effort=6
 gear=50
 # Guessed
 weight=5.5
 axles=2
 length=4
-cost=5103200
-runningcost=75
-fixed_cost=9200
+cost=1421106
+upgrade_cost=710553
+runningcost=33
+fixed_cost=2397
+initial_overhaul_cost=213166
+max_overhaul_cost=426332
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1930
 intro_month=2
 retire_year=1932
@@ -34,6 +43,9 @@ max_loading_time=188
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Private

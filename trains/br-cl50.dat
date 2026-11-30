@@ -5,6 +5,9 @@ smoke=Diesel
 speed=160
 gear=50
 power=2010
+# Fuel: 2916 mL per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2916
+calibration_speed=160
 tractive_effort=216
 copyright=Kieron/JamesPetts/Rollmaterial
 intro_year=1967
@@ -20,9 +23,15 @@ rolling_resistance=13
 # https://en.wikipedia.org/wiki/British_Rail_Class_50
 weight=117.0
 axles=6
-cost=7221000
-runningcost=1006
-fixed_cost=15015
+cost=48838412
+upgrade_cost=17093444
+runningcost=37
+fixed_cost=27394
+initial_overhaul_cost=6331189
+max_overhaul_cost=6331189
+overhauls_before_max_cost=0
+max_distance_between_overhauls=791000
+overhaul_month_tenths=8
 sound=video47-class-50.wav
 increase_maintenance_after_years=20
 
@@ -32,6 +41,9 @@ bidirectional=1
 # Orange square
 Constraint[Prev][0]=BR-Class50
 Constraint[Prev][1]=none
+
+driver[0]=1
+multiple_working_type=4
 
 liverytype[0]=BR-Blue
 liverytype[1]=BR-Large-Logo

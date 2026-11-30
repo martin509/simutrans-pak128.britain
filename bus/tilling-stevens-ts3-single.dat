@@ -12,6 +12,9 @@ overcrowded_capacity=2
 speed=20
 # Guessed
 power=36
+# Fuel: 430 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=430
+calibration_speed=20
 tractive_effort=5
 # Petrol electric has more transmission losses
 gear=40
@@ -19,9 +22,15 @@ weight=3.8
 axles=2
 way_wear_factor=14
 length=4
-cost=96000
-runningcost=42
-fixed_cost=8050
+cost=1622968
+upgrade_cost=811484
+runningcost=36
+fixed_cost=2644
+initial_overhaul_cost=106583
+max_overhaul_cost=106583
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1914
 intro_month=5
 retire_year=1917
@@ -36,6 +45,9 @@ max_loading_time=60
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=E-Surrey-Blue
 liverytype[1]=E-Surrey-Red

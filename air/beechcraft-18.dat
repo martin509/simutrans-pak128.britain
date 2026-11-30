@@ -7,6 +7,9 @@ waytype=air
 engine_type=petrol
 speed=298
 power=604
+# Fuel: 558 mL per km at 298 km/h (M: Beech 18, 2x450 hp; also D18C). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=558
+calibration_speed=298
 tractive_effort=5
 freight=Passagiere
 payload[0]=0
@@ -15,9 +18,15 @@ payload[2]=0
 payload[3]=8
 weight=3.2
 #length=8
-cost=1000000
-runningcost=30
-fixed_cost=50694
+cost=12844458
+upgrade_cost=6422229
+runningcost=0
+fixed_cost=95577
+initial_overhaul_cost=321162
+max_overhaul_cost=642324
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1937
 intro_month=1
 retire_year=1969
@@ -42,6 +51,8 @@ sound=x705547-lockheed-electra-10a.wav
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=2
+
 EmptyImage[E]=./images/beech-18_E.0.0
 EmptyImage[SE]=./images/beech-18_SE.0.0
 EmptyImage[S]=./images/beech-18_S.0.0
@@ -61,6 +72,9 @@ waytype=air
 engine_type=petrol
 speed=298
 power=604
+# Fuel: 558 mL per km at 298 km/h (M: Beech 18, 2x450 hp; also D18C). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=558
+calibration_speed=298
 tractive_effort=5
 freight=Post
 # payload: 750kg
@@ -68,9 +82,15 @@ payload[0]=0
 payload[1]=1250
 weight=3.2
 #length=8
-cost=1000000
-runningcost=30
-fixed_cost=10694
+cost=18914438
+upgrade_cost=9457219
+runningcost=0
+fixed_cost=140728
+initial_overhaul_cost=472760
+max_overhaul_cost=945722
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1937
 intro_month=1
 retire_year=1969
@@ -89,6 +109,8 @@ sound=x705547-lockheed-electra-10a.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/beech-18-mail_E.0.0
 EmptyImage[SE]=./images/beech-18-mail_SE.0.0

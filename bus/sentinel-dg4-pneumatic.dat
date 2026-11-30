@@ -13,16 +13,25 @@ freight=Kohle
 mixed_load_prohibition=1
 payload=6
 power=72
+# Fuel: 2400 g per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=2400
+calibration_speed=50
 tractive_effort=5
 speed=50
 weight=6.6
 axle_load=6
 way_wear_factor=7692
 length=4
-cost=160000
-upgrade_price=50000
-runningcost=48
-fixed_cost=8083
+cost=1390827
+upgrade_cost=695413
+upgrade_price=695413
+runningcost=12
+fixed_cost=722
+initial_overhaul_cost=69642
+max_overhaul_cost=208725
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1937
@@ -32,6 +41,8 @@ constraint[prev][0]=none
 
 min_loading_time=120
 max_loading_time=560
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-dg4-pneumatic-tipper-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-dg4-pneumatic-tipper-empty_SE.0.0,-13,0
@@ -102,16 +113,25 @@ waytype=road
 freight=Bretter
 payload=6
 power=72
+# Fuel: 2400 g per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=2400
+calibration_speed=50
 tractive_effort=5
 speed=50
 weight=6.6
 axle_load=6
 way_wear_factor=7692
 length=4
-cost=160000
-upgrade_price=50000
-runningcost=48
-fixed_cost=8083
+cost=1390827
+upgrade_cost=695413
+upgrade_price=695413
+runningcost=12
+fixed_cost=722
+initial_overhaul_cost=69642
+max_overhaul_cost=208725
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1937
@@ -121,6 +141,8 @@ constraint[prev][0]=none
 
 min_loading_time=120
 max_loading_time=560
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-dg4-pneumatic-flat-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-dg4-pneumatic-flat-empty_SE.0.0,-13,0
@@ -161,16 +183,25 @@ waytype=road
 freight=Bucher
 payload=8
 power=72
+# Fuel: 2400 g per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=2400
+calibration_speed=50
 tractive_effort=5
 speed=50
 weight=6
 axle_load=5
 way_wear_factor=3052
 length=4
-cost=160000
-upgrade_price=50000
-runningcost=48
-fixed_cost=8083
+cost=545027
+upgrade_cost=272513
+upgrade_price=272513
+runningcost=5
+fixed_cost=184
+initial_overhaul_cost=27251
+max_overhaul_cost=81754
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1937
@@ -180,6 +211,8 @@ constraint[prev][0]=none
 
 min_loading_time=120
 max_loading_time=560
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-dg4-pneumatic-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-dg4-pneumatic-piece_SE.0.0,-13,0
@@ -200,16 +233,25 @@ waytype=road
 freight=meat
 payload=15
 power=72
+# Fuel: 2400 g per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=2400
+calibration_speed=50
 tractive_effort=5
 speed=50
 weight=6
 axle_load=5
 way_wear_factor=3052
 length=4
-cost=160000
-upgrade_price=50000
-runningcost=48
-fixed_cost=8083
+cost=2127622
+upgrade_cost=1063811
+upgrade_price=1063811
+runningcost=18
+fixed_cost=1079
+initial_overhaul_cost=106381
+max_overhaul_cost=319143
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1937
@@ -219,6 +261,8 @@ constraint[prev][0]=none
 
 min_loading_time=120
 max_loading_time=560
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-dg4-pneumatic-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-dg4-pneumatic-cool_SE.0.0,-13,0
@@ -239,16 +283,25 @@ waytype=road
 freight=livestock
 payload=12
 power=72
+# Fuel: 2400 g per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=2400
+calibration_speed=50
 tractive_effort=5
 speed=50
 weight=6
 axle_load=5
 way_wear_factor=3052
 length=4
-cost=160000
-upgrade_price=50000
-runningcost=48
-fixed_cost=8083
+cost=1917686
+upgrade_cost=958843
+upgrade_price=958843
+runningcost=17
+fixed_cost=977
+initial_overhaul_cost=95884
+max_overhaul_cost=287653
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1937
@@ -258,6 +311,8 @@ constraint[prev][0]=none
 
 min_loading_time=120
 max_loading_time=560
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-dg4-pneumatic-livestock_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-dg4-pneumatic-livestock_SE.0.0,-13,0
@@ -279,16 +334,25 @@ freight=Oel
 mixed_load_prohibition=1
 payload=6
 power=72
+# Fuel: 2400 g per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=2400
+calibration_speed=50
 tractive_effort=5
 speed=50
 weight=6
 axle_load=5
 way_wear_factor=3052
 length=4
-cost=160000
-upgrade_price=50000
-runningcost=48
-fixed_cost=8083
+cost=1390827
+upgrade_cost=695413
+upgrade_price=695413
+runningcost=12
+fixed_cost=722
+initial_overhaul_cost=69642
+max_overhaul_cost=208725
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1931
 intro_month=1
 retire_year=1937
@@ -298,6 +362,8 @@ constraint[prev][0]=none
 
 min_loading_time=120
 max_loading_time=560
+
+driver[5]=1
 
 EmptyImage[E]=./images/sentinel-dg4-pneumatic-tanker_E.0.0,-33,14
 EmptyImage[SE]=./images/sentinel-dg4-pneumatic-tanker_SE.0.0,-13,0

@@ -7,6 +7,9 @@ speed=75
 gear=50
 # TL11 engine
 power=194
+# Fuel: 330 mL per km at 75 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=330
+calibration_speed=75
 tractive_effort=30
 copyright=Kieron
 intro_year=1980
@@ -20,9 +23,15 @@ overcrowded_capacity=46
 length=6
 
 weight=8.7
-cost=7505000
-runningcost=59
-fixed_cost=11909
+cost=2700966
+upgrade_cost=857912
+runningcost=13
+fixed_cost=925
+initial_overhaul_cost=180464
+max_overhaul_cost=288662
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 sound=leyland-atlantean-an68-ff3170.wav
 
 comfort=43
@@ -34,6 +43,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+driver[5]=1
+
 liverytype[0]=LT-revised
 
 EmptyImage[E][0]=./images/leyland-national-2-short-lt-revised_E.0.0,-33,14

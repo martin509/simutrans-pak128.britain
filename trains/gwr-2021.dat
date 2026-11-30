@@ -9,6 +9,11 @@ speed=82
 power=197
 # Calculated using data from: https://en.wikipedia.org/wiki/GWR_2021_Class
 # assuming boiler pressure of 150psi and loss factor of 0.8.
+# Fuel: 11740 g of Welsh steam coal per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GWR 2021 Class; coal range at full bunker about 239 km.
+fuel_per_km=11740
+calibration_speed=82
+range=239
 tractive_effort=72
 copyright=Kieron/JamesPetts
 intro_year=1897
@@ -26,13 +31,22 @@ upgrade[0]=gwr-2021-rebuilt
 # https://en.wikipedia.org/wiki/GWR_2021_Class
 weight=41.3
 axle_load=14
-cost=2620000
-runningcost=130
-fixed_cost=21300
+cost=5298869
+upgrade_cost=1854503
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=265650
+max_overhaul_cost=797757
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=konakaboom-gwr-pannier.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GWR-standard-green
 liverytype[1]=GWR-overall-brown

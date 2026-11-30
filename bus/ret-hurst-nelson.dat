@@ -9,15 +9,25 @@ payload=28
 overcrowded_capacity=2
 speed=32
 power=30
+# Fuel: 1000 Wh per km at 32 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=1000
+calibration_speed=32
 tractive_effort=6
 gear=80
 weight=3.7
 axles=2
+length=4
 way_wear_factor=166
 # Cost £725 in 1911
-cost=66500
-runningcost=10
-fixed_cost=3520
+cost=1608239
+upgrade_cost=891219
+runningcost=38
+fixed_cost=2750
+initial_overhaul_cost=110822
+max_overhaul_cost=110822
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1911
 intro_month=6
 retire_year=1915
@@ -32,6 +42,9 @@ max_loading_time=56
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Bradford-standard
 liverytype[1]=Teesside-standard

@@ -8,25 +8,36 @@ payload=10
 engine_type=diesel
 smoke=Diesel-light
 power=54
+# Fuel: 110 mL per km at 86 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=110
+calibration_speed=86
 tractive_effort=8
 gear=50
 speed=86
 weight=2
 axles=2
-cost=97500
-runningcost=27
-fixed_cost=8051
+cost=294718
+upgrade_cost=147359
+runningcost=4
+fixed_cost=148
+initial_overhaul_cost=24425
+max_overhaul_cost=73276
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1976
 intro_month=2
 retire_year=1989
 retire_month=9
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=300
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-sherpa-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-sherpa-piece_SE.0.0,-13,0
@@ -47,25 +58,36 @@ payload=10
 engine_type=diesel
 smoke=Diesel-light
 power=54
+# Fuel: 110 mL per km at 86 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=110
+calibration_speed=86
 tractive_effort=8
 gear=50
 speed=86
 weight=2
 axles=2
-cost=97500
-runningcost=27
-fixed_cost=8051
+cost=690367
+upgrade_cost=345183
+runningcost=12
+fixed_cost=683
+initial_overhaul_cost=69037
+max_overhaul_cost=207110
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1976
 intro_month=1
 retire_year=1989
 retire_month=9
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=300
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-sherpa-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-sherpa-cool_SE.0.0,-13,0
@@ -85,25 +107,36 @@ payload=280
 engine_type=diesel
 smoke=Diesel-light
 power=54
+# Fuel: 110 mL per km at 86 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=110
+calibration_speed=86
 tractive_effort=8
 gear=50
 speed=86
 weight=2
 axles=2
-cost=97500
-runningcost=27
-fixed_cost=8051
+cost=401705
+upgrade_cost=200852
+runningcost=7
+fixed_cost=383
+initial_overhaul_cost=39565
+max_overhaul_cost=118695
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1976
 intro_month=1
 retire_year=1989
 retire_month=9
-length=4
+length=3
 
 constraint[next][0]=none
 constraint[prev][0]=none
 
 min_loading_time=30
 max_loading_time=200
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-sherpa-post_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-sherpa-post_SE.0.0,-13,0

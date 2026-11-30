@@ -11,15 +11,24 @@ overcrowded_capacity=0
 speed=64
 power=36
 # Better TE owing to epicyclic gearbox (assuming that drivers can change gear faster; but geared for higher top speed)
+# Fuel: 260 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=260
+calibration_speed=64
 tractive_effort=5
 gear=50
 # Guessed
 weight=6.6
 axles=2
-length=6
-cost=412100
-runningcost=39
-fixed_cost=8200
+length=5
+cost=1760234
+upgrade_cost=880117
+runningcost=34
+fixed_cost=2518
+initial_overhaul_cost=232141
+max_overhaul_cost=464080
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1930
 intro_month=12
 retire_year=1933
@@ -33,6 +42,10 @@ max_loading_time=240
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Private

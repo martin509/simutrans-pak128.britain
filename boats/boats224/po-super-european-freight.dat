@@ -7,11 +7,20 @@ smoke=Diesel
 sound=ship-horn_a.wav
 speed=40
 power=27000
+# Fuel: 96629 mL per km at 40 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=96629
+calibration_speed=40
 weight=13000
 length=14
-cost=91000000
-runningcost=812
-fixed_cost=237917
+cost=1714801113
+upgrade_cost=194162665
+runningcost=0
+fixed_cost=928847
+initial_overhaul_cost=34295692
+max_overhaul_cost=85740138
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1991
 intro_month=9
 is_tall=1
@@ -34,6 +43,10 @@ Constraint[Next][7]=POSuperEuropeanFreightAddCar
 Constraint[Next][8]=none
 
 Constraint[Prev][0]=none
+
+staff[7]=9
+staff[8]=12
+staff[9]=4
 
 EmptyImage[E]=../images/po-super-european-freight.1.0,-31,-46
 EmptyImage[SE]=../images/po-super-european-freight.1.1,-31,-46

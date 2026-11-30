@@ -5,6 +5,9 @@ waytype=air
 engine_type=petrol
 speed=80
 power=100
+# Fuel: 214 mL per km at 80 km/h (E: 1910 mail monoplane, 100 hp; low-aspect-ratio contemporar). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=214
+calibration_speed=80
 tractive_effort=3
 freight=Post
 #payload=100kg
@@ -15,9 +18,15 @@ payload[1]=100
 #payload=2
 weight=0.7
 #length=8
-cost=600000
-runningcost=8
-fixed_cost=10417
+cost=922508
+upgrade_cost=461254
+runningcost=0
+fixed_cost=6863
+initial_overhaul_cost=23012
+max_overhaul_cost=46226
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1910
 intro_month=1
 retire_year=1919
@@ -38,6 +47,8 @@ sound=planelow.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=1
 
 EmptyImage[E]=./images/MailMonoPlane.0.2
 EmptyImage[SE]=./images/MailMonoPlane.0.1

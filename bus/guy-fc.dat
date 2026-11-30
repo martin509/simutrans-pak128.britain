@@ -10,15 +10,24 @@ overcrowded_capacity=3
 speed=32
 # Assume 38hp: this source regards that as the "standard" Guy engine: http://historywebsite.co.uk/Museum/Transport/Buses/Guy/guy6w.htm
 power=30
+# Fuel: 510 mL per km at 32 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=510
+calibration_speed=32
 tractive_effort=4
 gear=50
 # Guessed
 weight=7.2
 axles=2
 length=4
-cost=255000
-runningcost=30
-fixed_cost=7512
+cost=2178087
+upgrade_cost=1089044
+runningcost=42
+fixed_cost=3070
+initial_overhaul_cost=123741
+max_overhaul_cost=123741
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1926
 intro_month=6
 retire_year=1931
@@ -33,6 +42,9 @@ max_loading_time=96
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=General

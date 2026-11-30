@@ -17,9 +17,15 @@ length=8
 # See Hamilton Ellis p. 74/5
 weight=18
 axles=4
-cost=510000
-runningcost=0
-fixed_cost=607
+cost=2188180
+upgrade_cost=765863
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 upgrade[0]=MR-clayton-8wheel-arc-roof-third-lav
 
@@ -218,9 +224,15 @@ length=8
 # See Hamilton Ellis p. 74/5
 weight=18
 axles=4
-cost=516000
-runningcost=0
-fixed_cost=607
+cost=2188180
+upgrade_cost=765863
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 upgrade[0]=MR-clayton-8wheel-arc-roof-composite-lav
 
@@ -419,10 +431,16 @@ length=8
 # See Hamilton Ellis p. 74/5
 weight=18
 axles=4
-cost=514500
-upgrade_price=40195
-runningcost=0
-fixed_cost=607
+cost=2581811
+upgrade_cost=839139
+upgrade_price=839139
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 # Only arc roof carriages built after 1879.
 available_only_as_upgrade=0
@@ -610,10 +628,16 @@ length=8
 # See Hamilton Ellis p. 74/5
 weight=18
 axles=4
-cost=517500
-upgrade_price=40195
-runningcost=0
-fixed_cost=607
+cost=2581811
+upgrade_cost=839139
+upgrade_price=839139
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 # Only arc roof carriages built after 1879.
 available_only_as_upgrade=0
@@ -801,9 +825,15 @@ length=8
 # See Hamilton Ellis p. 74/5
 weight=18
 axles=4
-cost=510000
-runningcost=0
-fixed_cost=5407
+cost=2188180
+upgrade_cost=765863
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 upgrade[0]=MR-clayton-8wheel-arc-roof-brake-lav-front
 
@@ -887,6 +917,8 @@ Constraint[Next][69]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Next][70]=pullman-vestibule-kitchen
 Constraint[Next][71]=none
 
+staff[2]=1
+
 liverytype[0]=MR-Early
 liverytype[1]=MR-Standard
 
@@ -929,9 +961,15 @@ length=8
 # See Hamilton Ellis p. 74/5
 weight=18
 axles=4
-cost=510000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5407
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=10
 
 upgrade[0]=MR-clayton-8wheel-arc-roof-brake-lav-rear
 
@@ -1014,6 +1052,8 @@ Constraint[Prev][68]=pullman-vestibule-12-wheel-kitchen
 Constraint[Prev][69]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Prev][70]=pullman-vestibule-kitchen
 
+staff[2]=1
+
 liverytype[0]=MR-Early
 liverytype[1]=MR-Standard
 
@@ -1056,10 +1096,16 @@ length=8
 # See Hamilton Ellis p. 74/5
 weight=18
 axles=4
-cost=510000
-upgrade_price=40195
-runningcost=0
-fixed_cost=5407
+cost=2581811
+upgrade_cost=839139
+upgrade_price=839139
+runningcost=2
+fixed_cost=719
+initial_overhaul_cost=92251
+max_overhaul_cost=131614
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 # Only arc roof carriages built after 1879.
 available_only_as_upgrade=0
@@ -1144,6 +1190,8 @@ Constraint[Next][69]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Next][70]=pullman-vestibule-kitchen
 Constraint[Next][71]=none
 
+staff[2]=1
+
 EmptyImage[E]=./carriages/mr-clayton-8wheel-arc-roof-brake-lav-front_E.0.0
 EmptyImage[SE]=./carriages/mr-clayton-8wheel-arc-roof-brake-lav-front_SE.0.0
 EmptyImage[S]=./carriages/mr-clayton-8wheel-arc-roof-brake-lav-front_S.0.0
@@ -1174,9 +1222,15 @@ length=8
 # See Hamilton Ellis p. 74/5
 weight=18
 axles=4
-cost=510000
+cost=0
+upgrade_cost=0
 runningcost=0
-fixed_cost=5407
+fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=10
 
 # Only arc roof carriages built after 1879.
 available_only_as_upgrade=0
@@ -1260,6 +1314,8 @@ Constraint[Prev][68]=pullman-vestibule-12-wheel-kitchen
 Constraint[Prev][69]=pullman-elliptical-8-wheel-parlour-first
 Constraint[Prev][70]=pullman-vestibule-kitchen
 
+staff[2]=1
+
 EmptyImage[E]=./carriages/mr-clayton-8wheel-arc-roof-brake-lav-rear_E.0.0
 EmptyImage[SE]=./carriages/mr-clayton-8wheel-arc-roof-brake-lav-rear_SE.0.0
 EmptyImage[S]=./carriages/mr-clayton-8wheel-arc-roof-brake-lav-rear_S.0.0
@@ -1289,9 +1345,15 @@ length=8
 # See Hamilton Ellis p. 74/5
 weight=18
 axles=4
-cost=500000
-runningcost=0
-fixed_cost=208
+cost=1624986
+upgrade_cost=568846
+runningcost=2
+fixed_cost=539
+initial_overhaul_cost=69037
+max_overhaul_cost=98710
+overhauls_before_max_cost=3
+max_distance_between_overhauls=210000
+overhaul_month_tenths=5
 
 upgrade[0]=MR-clayton-8wheel-arc-roof-third-lav
 

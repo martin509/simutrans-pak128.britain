@@ -8,6 +8,9 @@ waytype=air
 engine_type=turbine
 speed=805
 power=28189
+# Fuel: 4878 mL per km at 805 km/h (M: Avon RA.29 turbojet). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=4878
+calibration_speed=805
 tractive_effort=187
 #gear=1
 freight=Passagiere
@@ -22,12 +25,18 @@ weight=34.2
 #length=8
 # £1.16m
 # http://www.oocities.org/capecanaveral/lab/8803/fcomette.htm
-cost=14000000
-upgrade_price=5000
+cost=369616791
+upgrade_cost=11088463
+upgrade_price=11088463
 # 5,450lb/h per engine: 
 # http://www.oocities.org/capecanaveral/lab/8803/fcomette.htm
-runningcost=226
-fixed_cost=59722
+runningcost=0
+fixed_cost=2750189
+initial_overhaul_cost=9240420
+max_overhaul_cost=18480840
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1958
 intro_month=9
 retire_year=1963
@@ -54,6 +63,9 @@ upgrade[0]=dh-comet-4-high-density
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
+staff[11]=2
 
 liverytype[0]=BOAC-speedbird
 liverytype[1]=Private-operator
@@ -86,6 +98,9 @@ waytype=air
 engine_type=turbine
 speed=805
 power=28189
+# Fuel: 4878 mL per km at 805 km/h (M: Avon RA.29 turbojet). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=4878
+calibration_speed=805
 tractive_effort=187
 #gear=1
 freight=Passagiere
@@ -98,12 +113,18 @@ weight=34.2
 #length=8
 # £1.16m
 # http://www.oocities.org/capecanaveral/lab/8803/fcomette.htm
-cost=14000000
-upgrade_price=5000
+cost=658450560
+upgrade_cost=19753577
+upgrade_price=19753577
 # 5,450lb/h per engine: 
 # http://www.oocities.org/capecanaveral/lab/8803/fcomette.htm
-runningcost=226
-fixed_cost=59722
+runningcost=0
+fixed_cost=4899274
+initial_overhaul_cost=16461214
+max_overhaul_cost=32922629
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1958
 intro_month=9
 retire_year=1963
@@ -128,6 +149,9 @@ upgrade[0]=dh-comet-4
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=4
+staff[11]=3
 
 liverytype[0]=BOAC-speedbird
 liverytype[1]=Private-operator

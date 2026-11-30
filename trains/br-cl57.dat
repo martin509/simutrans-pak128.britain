@@ -5,6 +5,9 @@ smoke=Diesel
 speed=153
 gear=50
 power=2050
+# Fuel: 2728 mL per km at 153 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2728
+calibration_speed=153
 tractive_effort=245
 copyright=Kieron/JamesPetts
 intro_year=1997
@@ -19,10 +22,16 @@ rolling_resistance=13
 
 weight=121
 axles=6
-cost=6912000
-runningcost=615
-fixed_cost=13600
-upgrade_price=1974857
+cost=15977653
+upgrade_cost=16152567
+runningcost=31
+fixed_cost=30422
+initial_overhaul_cost=5446026
+max_overhaul_cost=5446026
+overhauls_before_max_cost=0
+max_distance_between_overhauls=1050000
+overhaul_month_tenths=8
+upgrade_price=16152567
 sound=video47-class-57.wav
 
 can_lead_from_rear=0
@@ -32,6 +41,9 @@ available_only_as_upgrade=1
 # Within type only
 Constraint[Prev][0]=BR-Class57
 Constraint[Prev][1]=none
+multiple_working_type=74
+
+driver[0]=1
 
 EmptyImage[E]=./locomotives/br-cl57-fgw_E.0.0
 EmptyImage[SE]=./locomotives/br-cl57-fgw_SE.0.0

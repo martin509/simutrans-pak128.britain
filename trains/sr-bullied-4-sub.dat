@@ -6,6 +6,9 @@ name=SR-4SUB(front)
 engine_type=electric
 speed=120
 power=412
+# Fuel: 2423 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2423
+calibration_speed=120
 gear=80
 tractive_effort=45
 copyright=Kieron/JamesPetts
@@ -22,9 +25,15 @@ length=10
 
 weight=41
 axles=4
-cost=1850000
-runningcost=83
-fixed_cost=7542
+cost=5821691
+upgrade_cost=2037592
+runningcost=16
+fixed_cost=6824
+initial_overhaul_cost=380913
+max_overhaul_cost=544219
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -54,6 +63,9 @@ Constraint[Prev][14]=SR-5-BEL-driving-motor-rear
 Constraint[Prev][15]=none
 
 Constraint[Next][0]=SR-4SUB(centre1)
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=SR-Malachite-Green
 liverytype[1]=BR-Early
@@ -103,6 +115,9 @@ name=SR-4SUB(rear)
 engine_type=electric
 speed=120
 power=412
+# Fuel: 2423 Wh per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2423
+calibration_speed=120
 gear=80
 tractive_effort=45
 copyright=Kieron/JamesPetts
@@ -119,9 +134,15 @@ length=10
 
 weight=41
 axles=4
-cost=1850000
-runningcost=83
-fixed_cost=7542
+cost=5821691
+upgrade_cost=2037592
+runningcost=16
+fixed_cost=6824
+initial_overhaul_cost=380913
+max_overhaul_cost=544219
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 
 can_lead_from_rear=1
@@ -151,6 +172,10 @@ Constraint[Next][12]=lswr-48ft-augmentation-trailer-front
 Constraint[Next][13]=lswr-56ft-augmentation-trailer-front
 Constraint[Next][14]=SR-5-BEL-driving-motor-front
 Constraint[Next][15]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=8
 
 liverytype[0]=SR-Malachite-Green
 liverytype[1]=BR-Early
@@ -215,9 +240,15 @@ length=10
 
 weight=28
 axles=4
-cost=872000
-runningcost=0
-fixed_cost=1038
+cost=4576204
+upgrade_cost=1601570
+runningcost=16
+fixed_cost=6824
+initial_overhaul_cost=380913
+max_overhaul_cost=544219
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -231,6 +262,7 @@ comfort[1]=70
 Constraint[Prev][0]=SR-4SUB(front)
 
 Constraint[Next][0]=SR-4SUB(centre2)
+
 
 liverytype[0]=SR-Malachite-Green
 liverytype[1]=BR-Early
@@ -295,9 +327,15 @@ length=10
 
 weight=28
 axles=4
-cost=872000
-runningcost=0
-fixed_cost=1038
+cost=4576204
+upgrade_cost=1601570
+runningcost=16
+fixed_cost=6824
+initial_overhaul_cost=380913
+max_overhaul_cost=544219
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=10
 
 can_lead_from_rear=0
 bidirectional=1
@@ -317,6 +355,7 @@ Constraint[Prev][0]=SR-4SUB(centre1)
 Constraint[Prev][1]=SR-3SUB(centre)
 Constraint[Prev][2]=LSWR-EMU(centre)
 #fixed_coupling[prev]=1
+
 
 liverytype[0]=SR-Malachite-Green
 liverytype[1]=BR-Early

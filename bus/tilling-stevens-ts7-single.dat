@@ -11,16 +11,25 @@ overcrowded_capacity=2
 speed=20
 # Guessed
 power=36
+# Fuel: 420 mL per km at 20 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=420
+calibration_speed=20
 tractive_effort=5
 # Petrol electric has more transmission losses
 gear=40
 weight=4.6
 way_wear_factor=125
 axles=2
-length=4
-cost=101000
-runningcost=36
-fixed_cost=8053
+length=5
+cost=1885388
+upgrade_cost=942694
+runningcost=38
+fixed_cost=2797
+initial_overhaul_cost=112841
+max_overhaul_cost=112841
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1923
 intro_month=1
 retire_year=1927
@@ -37,6 +46,9 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 upgrade[0]=tilling-stevens-ts7-single-pneumatic
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=E-Surrey-Blue
 liverytype[1]=E-Surrey-Red

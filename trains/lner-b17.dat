@@ -5,6 +5,11 @@ smoke=Steam
 speed=150
 # Extrapolated
 power=492
+# Fuel: 15340 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNER B17 Class; coal range at full bunker about 267 km.
+fuel_per_km=15340
+calibration_speed=150
+range=267
 tractive_effort=100
 copyright=James
 intro_year=1928
@@ -21,14 +26,23 @@ weight=77
 axle_load=18
 # Three cylinder
 way_wear_factor=105875
-cost=8467200
-runningcost=245
-fixed_cost=31056
+cost=11130652
+upgrade_cost=3895728
+runningcost=24
+fixed_cost=7735
+initial_overhaul_cost=291892
+max_overhaul_cost=875878
+overhauls_before_max_cost=2
+max_distance_between_overhauls=126165
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 increase_maintenance_after_years=18
 years_before_maintenance_max_reached=14
 
 Constraint[Next][0]=LNER-B17-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNER-Standard
 liverytype[1]=WW2-Austerity

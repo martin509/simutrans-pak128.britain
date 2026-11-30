@@ -12,15 +12,24 @@ payload=40
 overcrowded_capacity=18
 # Cummins ISB4.5 engine
 power=147
+# Fuel: 300 mL per km at 76 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=76
 tractive_effort=30
 gear=50
 length=6
 
 weight=13.2
 axles=2
-cost=4900000
-runningcost=45
-fixed_cost=11104
+cost=3801055
+upgrade_cost=1900528
+runningcost=13
+fixed_cost=957
+initial_overhaul_cost=186520
+max_overhaul_cost=298352
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 sound=the-bloke33-dennis-dart-modern.wav
 
 comfort=45
@@ -32,6 +41,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+
+driver[5]=1
 
 liverytype[0]=Metroline-plain-red
 
@@ -60,15 +71,24 @@ payload=36
 overcrowded_capacity=23
 # Cummins ISB4.5 engine
 power=147
+# Fuel: 300 mL per km at 76 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=76
 tractive_effort=30
 gear=50
 length=6
 
 weight=13.2
 axles=2
-cost=4960000
-runningcost=45
-fixed_cost=11167
+cost=3540654
+upgrade_cost=1770327
+runningcost=13
+fixed_cost=935
+initial_overhaul_cost=182483
+max_overhaul_cost=291892
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 sound=the-bloke33-dennis-dart-modern.wav
 
 comfort=45
@@ -80,6 +100,8 @@ Constraint[Prev][0]=none
 Constraint[Next][0]=none
 
 # TODO: Add more liveries
+
+driver[5]=1
 
 liverytype[0]=Metroline-plain-red
 

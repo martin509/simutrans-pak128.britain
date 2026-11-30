@@ -18,11 +18,17 @@ rolling_resistance=13
 
 weight=33.2
 axles=4
-cost=644000
-upgrade_price=202400
+cost=8992937
+upgrade_cost=2922755
+upgrade_price=2922755
 available_only_as_upgrade=1
-runningcost=0
-fixed_cost=1342
+runningcost=12
+fixed_cost=14828
+initial_overhaul_cost=101536
+max_overhaul_cost=145139
+overhauls_before_max_cost=3
+max_distance_between_overhauls=240000
+overhaul_month_tenths=5
 
 can_lead_from_rear=1
 bidirectional=0
@@ -74,6 +80,8 @@ Constraint[Prev][36]=BR-Mk1-PFK
 Constraint[Prev][37]=BR-Mk1-PSP
 Constraint[Prev][38]=BR-Mk1-PFP
 Constraint[Prev][39]=pullman-1951-kitchen-first
+
+staff[2]=1
 
 liverytype[0]=BR-Blue
 liverytype[1]=IC-Executive

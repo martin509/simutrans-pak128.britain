@@ -1,6 +1,7 @@
 ﻿---
 status: draft
-verified: New ex-15 @ 96cff9eed (working tree); simutrans-extended ex-15 @ 22cc3af
+verified: New ex-15 @ fcd40c0bc + KB corrections (working tree), 2026-11-25; simutrans-extended ex-15 @ 22cc3af;
+  gap classes and tram forge updated for pass 74, 2026-11-27
 ---
 # Infrastructure cost synthesis
 
@@ -15,11 +16,14 @@ Companions: [infrastructure-base-costs](infrastructure-base-costs.md) (the conve
 
 **Figures recomputed 2026-11-17** for the interface's division of engine money by 100 before display:
 a raw `.dat` unit is £0.00396311, not £0.396311. Factors: `.dat` × **0.00396311** for way, bridge,
-tunnel, way-object and forge capital per kilometre and way maintenance per kilometre per month (× 12
-for the year); `.dat` × **0.00049539** for a scaled one-tile object and **0.00396311** for an
-unscaled one. Derivation: [infrastructure-base-costs](infrastructure-base-costs.md), confirmed in
+tunnel, way-object and forge capital per kilometre, and `.dat` × **0.00792622** for way maintenance
+per kilometre per month (× 12 for the year), which is twice the capital factor because
+`calc_adjusted_monthly_figure` applies to the maintenance charge; `.dat` × **0.00049539** for a
+scaled one-tile object and **0.00396311** for an unscaled one. Derivation and the code path:
+[infrastructure-base-costs](infrastructure-base-costs.md), confirmed in
 [balance-conversion-check](balance-conversion-check.md). Ratios stand; levels moved, and the
-conclusions with them: infrastructure is too cheap, not too dear.
+conclusions with them: infrastructure capital is too cheap, while maintenance is close to the
+measured range.
 
 ## 1. The scaling map
 
@@ -49,8 +53,16 @@ which Simutrans charges separately through `weg_t::renew()` when wear runs out.
 | Canal routine upkeep, 1938 | £62/km/year |
 
 The rule is **single, not object by object**: strip renewal out of every maintenance value. At the
-corrected rate `wssr` is **£218 a km**, six to nine times below the measured £1,300-1,900, and **£26
-a km a year**, two to thirteen times below the £44-334 range; `wssri_intermediate` is **£416**.
+corrected rate `wssr` capital is **£218 a km**, six to nine times below the measured £1,300-1,900,
+while its maintenance is **£52 a km a year** (550 × 0.00792622 × 12), which sits just inside the
+measured £44-334 range rather than below it; `wssri_intermediate` capital is **£416**.
+
+**Caution on the BR 1966 £44/km-year anchor** `[UNVERIFIED]`: its provenance is not traced. The
+measured BR working-expense heads (1958 "Maintenance of Way and Structures" £80.3m; 1961 £85.4m
+over 34,150 running track-miles = £1,553 a track-km-year nominal) imply roughly £300-350 a
+track-km-year at 1900 prices on the combined head, so the £44 anchor is low by close to an order
+of magnitude unless its scope is routine length-gang upkeep alone. Re-derive it before the
+post-1945 series is built on it (research pass 39, permanent way).
 
 ## 3. Decision tables
 
@@ -127,7 +139,9 @@ Rows near-unchanged in the old draft now rise: `cobblestone-road` 100 times, `ci
 | SubSurfaceRailTunnelBrick | 2,000,000 → **30,000,000** | 4,000 → **7,500** |
 | LT_Tunnel | 775,000 → **15,000,000** | 1,375 → **9,500** |
 
-Timber runs 7-8 times plain line upkeep, brick about half, iron 1.2-1.5 times.
+Timber runs 7-8 times the brick rate (the Cudworth renewal is 2.7 times plain line); brick about
+half plain line, iron 1.2-1.5 times. [LITERATURE: Cudworth 1886; arithmetic check in research
+pass 19 §11]
 
 ### 3.4 Canals, aqueducts, piers
 
@@ -144,8 +158,22 @@ Timber runs 7-8 times plain line upkeep, brick about half, iron 1.2-1.5 times.
 | concrete-aqueduct tub/narrow/barge | 1,456,000 → **11,400,000 / 15,600,000 / 21,400,000** | 149 → **9,500 / 13,000 / 17,900** |
 | piers, timber / iron / brick-stone / concrete | → **5,000,000 / 8,800,000 / 27,800,000 / 13,900,000** | → **14,700 / 14,700 / 18,500 / 11,600** |
 
-`forge_cost_water`: **25,000 → 100,000** (or 50,000 if `way + forge` must equal the anchor exactly).
-At 25,000 it charges £99/km, more than a narrow canal's way cost (£59/km).
+**Piers.** The 111 `pier-*` objects are support structures on which normal ways are built, not
+elevated ways: an elevated way is a whole structure (deck and supports) and is retained in the
+pakset for compatibility as the old solution, while a pier is the newer solution. The four
+standalone pier archetypes in the row above are a different class. Pass 68 charges the 111 rows at
+19 per cent, the midpoint of the measured 13-25 per cent low-bridge substructure share, against the
+matching bridge family's measured rate, with the band stated on every row; the normal way built on
+top carries its own cost. The share was measured on bridges and is a proxy for the support
+structure: it is 16-82 per cent of bridge cost and depends on pier height and span (Tower Bridge
+15.8%, the Humber worked example 25%, Maynard's 200 ft viaduct 66-82%), so the tall-viaduct shares
+are not applied to objects whose height the pakset does not record. Capital only: no substructure
+maintenance rate is measured. [LITERATURE: research pass 13 §6; Tower Bridge contract list, Humber
+worked example, Maynard 1868]
+
+**Canal forge, decided 2026-11-24: `forge_cost_water` → 0, formation folded into the way cost
+(§4.5).** The canal rows above already come from measured whole-channel construction, so they
+stand unchanged; the earlier 100,000-or-50,000 choice is superseded.
 
 ### 3.5 Stations, platforms, shelters, depots
 
@@ -166,8 +194,19 @@ These are scaled as buildings, so the `.dat` values carry the ×2,019 factor.
 The evidence gives timber 4-8% of capital a year in maintenance, brick 0.8-1.5%, concrete 1.5-2.5%; the recommendations meet that, the present values, with concrete below brick, do not.
 
 Bus shelters, loading bays, bus terminals and every depot have **no cost line**: `cost_depot_rail` =
-2,000 implies **£7.93**, against £3,973 for the Tilbury shed and £20,390 for Plaistow. Suggested
-1,000,000 rail and 500,000 road.
+2,000 implies **£7.93**, against £3,973 for the Tilbury shed and £20,390 for Plaistow. The engine
+charges `cost_depot_<waytype> × level` and ignores the building cost, so a depot's own price cannot
+be set. The measured per-unit rates and the proposed settings are in
+[research-pricing-report-59](cost-balancing/research-pricing-report-59.md) §4: £750 a rail road,
+£187 a bus, £1,304 a slip and £18,745 a hangar stand, with the required `level` per object in
+§9. Depot maintenance is 1.5 per cent of capital a year and is charged through the depot `.dat`
+`maintenance` field, which is unscaled.
+
+The eight goods and mail **station extension buildings** were priced as passenger concourses in
+the workbook, treating a 250-unit goods capacity as 250 passenger places. They are now priced as
+buildings: floor area times a measured £/m² ladder, GBP225-1,800 each, with maintenance at 1.5-5
+per cent a year. The passenger station buildings and terminals are unchanged.
+[research-pricing-report-59](cost-balancing/research-pricing-report-59.md) §5
 
 ### 3.6 Signals, signalboxes, electrification
 
@@ -197,7 +236,7 @@ and the pakset has the reverse order (750 V DC 69,000, AC 105,000), which the re
 Only the two third-rail-plus-catenary values reach the £4,600-10,000 band; the 750 V DC catenary at
 £991 is ten times below the 1925 anchor.
 
-### 3.7 Airports, power lines, elevated ways
+### 3.7 Airports, power lines, substations, elevated ways
 
 | Object | Cost now → recommended | Maintenance now → recommended |
 |---|---|---|
@@ -207,8 +246,20 @@ Only the two third-rail-plus-catenary values reach the £4,600-10,000 band; the 
 | terminal | 2,500,000-2,700,000 → **272,000,000** | ~9,000 → **681,000** |
 | hangar | — → **30,300,000** | — → **75,700** |
 | control tower | — → **70,700,000** | — → **177,000** |
-| power line | 35,000 → **6,800,000** | 25 → **200** |
+| power line | 35,000 → **742,405** | 25 → **100** |
+| grid substation (`cost_transformer`) | 2,500 → **6,308,177** | 100 → **2,628** |
 | elevated way (concrete) | 1,456,000 → **50,500,000** | 149 → **42,000** |
+
+The power row has two corrections. It now uses the 1959 275 kV anchor (£2,942/km at 1900), not
+the 2012 400 kV anchor (£26,949/km) behind 6,800,000; the 1959 value is within about 1.6 times the
+1933 132 kV line and exact for 1959, but undercharges a 2012 400 kV line by about eight times,
+which needs a second, 400 kV way object. The substation is a new row, treated as a 132 kV grid
+supply point at each power station and town, not a 400 kV supergrid node: 273 stations in the 1933
+grid at about £40,000 each, £25,000 at 1900. The earlier 200 maintenance figure divided an annual
+value by the monthly factor; 100 .dat is about £610/km-year at 2015 prices against the measured
+£650. The `PowerBridge` row is not usable: its class price is £280,000 a metre, giving 70.65m .dat
+a tile, so it is held for its own research as a long-span tower section rather than a steel road
+bridge.
 
 Runways were called the family already close to history, but that compared the raw `.dat` 182,500 with
 a recommendation 100 times too small: at the corrected rate the runway is £723 a km against £59,843.
@@ -226,6 +277,22 @@ Nothing has been applied to any `.dat` file.
   formation are in the forge, and the second road of a dual carriageway takes the 50% discount.
 - **4.4 Renewals belong in the revenue account**, not in capital; the game books them as capital,
   which needs an engine change and affects every earlier cost-to-revenue ratio. `[CODE 96cff9eed]`
+- **4.5 Canals: zero forge, zero renewal (2026-11-24).** For canals and canals alone the forge is
+  0: for a canal there is no way surface — the forging is the building — and the formation differs
+  dramatically by canal class (ship canal against tub-boat canal), so one `forge_cost_water`
+  setting cannot carry it. What would otherwise be the forge cost is folded into the per-class way
+  cost, which already comes from measured whole-channel construction (the Leeds & Liverpool 1776
+  estimate puts cutting, puddling and banks inside construction), so the §3.4 rows stand
+  unchanged. Canal ways carry no wear and are not renewed, so the folded formation is paid once;
+  the 75% parallel-ways forge discount therefore no longer applies to canals. `forge_cost_water`
+  goes to 0 at the costing pass, superseding the 125,000 applied on 2026-11-22.
+  `[USER-DIRECTION:2026-11-24]`
+- **4.6 One signal object is one signal (2026-11-24).** A signal object represents one signal in
+  reality — one post with its arms or lamps, mechanism and share of the wires — and the general
+  signalling infrastructure (block instruments, interlocking, track circuits, control) is
+  represented by the signalbox cost. The 168 signal objects, whose costs differ 178x within one
+  era and method (§6), are to be calibrated to the per-post ladder (1912 prices by height) at the
+  costing pass. `[USER-DIRECTION:2026-11-24]`
 
 ## 5. Forge costs by way type
 
@@ -236,17 +303,33 @@ Values are 1900 pounds per **route** kilometre; the setting is the pound figure 
 | track | 15,000 | **76,000-101,000** | £110/km flat (1803), £253/km with fencing (1830), £250-400/km typical (1855-1900), up to £4,600/km in heavy terrain |
 | narrow gauge | 10,000 | **76,000-114,000** | £250-450/km typical, £500-620/km for a Festiniog-type mountain line; terrain-dominated, not gauge-dominated |
 | road | 7,500 | **250,000-380,000** | turnpike and macadam formation £50-250/km, modern asphalt roadbed £2,000-8,000/km. One value cannot fit both eras; the recommendation favours the early road |
-| tram | 5,000 | **150,000-300,000** | £600-1,200/km, a street reservation sharing the road formation, so trench and concrete bed only |
-| water | 25,000 | **300,000-450,000**, or 125,000 | see the definitional note below |
+| tram | 5,000 | **89,000** | £600 a mile (1911) deflated to 1900 = £352.70/km, the trench and concrete bed only; corrected in pass 74, superseding the 150,000-300,000 derived from a misread of the same figure |
+| water | 25,000 | **0** | canals: formation folded into the way cost (§4.5, 2026-11-24) |
 | air | 22,500 | **1,500,000-2,250,000** | £6,000-9,000/km formation, 30-40% of the pavement cost; the present value is 67 to 100 times below the range |
 | monorail | 20,000 | **90,000-125,000** if a ground formation | no British historical basis |
 | maglev | 20,000 | **90,000-125,000** if a ground formation | if these are elevated guideways the forge belongs with pier foundations instead |
 
-**The canal definitional flag.** The formation — cut, drainage, fencing, land clearance — is large at
-£1,200-2,200/km; re-puddling is small. Section 4.1 puts the formation in the forge, yet the pakset puts
-the whole channel in the way object: either the water forge rises to 300,000-450,000, or stays at 125,000.
+**Canal formation, resolved 2026-11-24.** The formation — cut, drainage, fencing, land clearance —
+is large at £1,200-2,200/km; re-puddling is small. Section 4.1 put the formation in the forge
+while the pakset put the whole channel in the way object; §4.5 resolves it the second way for
+canals: the formation is in the way cost and the canal forge is 0.
 
-**Parallel ways.** Track 35%, road 50%, water 75% and air 85% hold on the marginal cost of a second way; tram does not, at nearer 40% than 85%.
+**Parallel ways.** Track 35%, road 50%, water 75% and air 85% hold on the marginal cost of a second way; tram does not, at nearer 40% than 85%. The water percentage is moot for canals now that the canal forge is 0 (§4.5).
+
+**Definitional choice, 2026-11-22.** Heavy earthworks are **excluded** from the forge by user
+direction: cuttings and embankments are made with the raise/lower land tool, not the forge. The
+forge is bed preparation only, which is the £250-400/km band behind the track recommendation (the
+1840 Midland Counties heavy earthworks were about £3,200/km, matching the L&M figure, and are not
+in the forge). The recommended settings were applied on 2026-11-22 as the midpoints of the ranges
+above: track 88,000, narrow gauge 95,000, road 315,000, tram 225,000, water 125,000 (superseded
+2026-11-24 by §4.5: water → 0), air 1,875,000, monorail and maglev 108,000. `[USER-DIRECTION:2026-11-22]`
+`[LITERATURE:research-pricing-report-3.md §4.5]`
+
+**Tram forge correction, 2026-11-27.** The 1911 £600 a mile figure is £352.70 a kilometre at 1900
+money, which is 89,000 raw. The recommendation of 150,000-300,000 read the same figure at £600-1,200
+a kilometre, which is a mile-to-kilometre slip. The applied simuconf value of 225,000 was 2.54 times
+its own source. The workbook and Params sheet carry 89,000; the live setting is still 225,000.
+[research-pricing-report-59](cost-balancing/research-pricing-report-59.md) §2.4
 
 ## 6. Defects found in passing
 
@@ -264,11 +347,16 @@ the whole channel in the way object: either the water forge rises to 300,000-450
 
 | Gap | Suggested heuristic |
 |---|---|
-| Permanent-way cost 1900-1930 and after 1945 | Interpolate between the measured 1898, 1966 and 2000 anchors; treat the 1922 rail contract as a component check |
+| Permanent-way cost 1900-1930 | Research if possible; if nothing is found, interpolate on general inflation (user direction 2026-11-24). The 1922 rail contract is a component check |
+| Permanent-way cost after 1945 | Priority gap (user direction 2026-11-24): must track inflation and the technology change (concrete sleepers, welded rail) realistically; research in progress |
 | Earthworks per km for a stated cross-section | Use the measured 9d-1s 3d per cubic yard and a stated depth; the L&M's £3,284/km is the heavy-grading check |
 | Straight-sided retaining walls, modern | Use the Victorian £0.70-1.70/m² of wall face and scale by wall height |
-| Structure maintenance by type where no account exists | Apply the measured relativities: brick 0.5× plain line, iron 1.2-1.5×, timber 7-8×, tunnel 1.5-2.5× |
+| Structure maintenance by type where no account exists | Apply the measured relativities: brick 0.5× plain line, iron 1.2-1.5× plain line, timber 7-8× the brick rate, tunnel 1.5-2.5× plain line |
 | Dock and pier maintenance | Use 2-4% a year for timber and 0.8-1% for masonry and concrete |
+| Tram way maintenance | Routine only: 4.568% of the class capital less the way object's annualised renewal (30-year life), raw 446-526 a km-year, band 297-767. [research-pricing-report-59](cost-balancing/research-pricing-report-59.md) §2 |
+| Maglev guideway maintenance | Routine only: 1.2% of the row's own capital a year, band 0.75-2.0%, raw 15,743 at grade and 19,207 elevated. ESTIMATE; no operator account. [research-pricing-report-59](cost-balancing/research-pricing-report-59.md) §3 |
+| Depot capital | Measured per-unit rate × size, but the engine cannot take a per-object depot price: set `cost_depot_*` to £750 (rail), £187 (road), £1,304 (water) and £18,745 (air) a level and each depot `level` to its size, in one operation. [research-pricing-report-59](cost-balancing/research-pricing-report-59.md) §4, §9 |
+| Goods and mail station extensions | Floor area times a measured £/m² ladder (minimal brick store 1.24-2.00, goods shed 2.50-3.25, station building about 6.00), not a passenger-place rate. [research-pricing-report-59](cost-balancing/research-pricing-report-59.md) §5 |
 | Hangars, terminals and towers before 1950 | Deflate modern £/m² on the `buildings` index; there is no measured pre-war figure |
 | Total signalling cost per route km before 1909 | Use Rapier's 1874 model: 10 levers a mile, one box per 1.5 miles, 4.2 posts a km, about £315/route km |
 | Contact-wire and conductor-rail renewal | 35-45% of new build for wire every 35-40 years, 25-35% for conductor rail every 60-80 years |
@@ -329,6 +417,32 @@ currently charge, and it may account for part of the balance gap in section 8.
 ## 10. What I would do first
 
 1. **The maintenance rule**, across every family.
-2. **`forge_cost_track` and `forge_cost_water`**, both an order of magnitude too **low** now.
+2. **`forge_cost_track`** (water is settled: 0 for canals, §4.5).
 3. **The masonry and brick structures**, five times too low, then the free shelters and depots.
-4. **Signals**, once a signal object's meaning is settled.
+4. **Signals**, the meaning now settled (§4.6): calibrate the 168 objects to the per-post ladder.
+
+## 11. The four gap classes, filled 2026-11-27
+
+Tram permanent-way maintenance, depot capital and maintenance, maglev guideway maintenance and the
+goods and mail station extension buildings had no usable target before this pass. The evidence, the
+method and the value entered for each are in
+[research-pricing-report-59](cost-balancing/research-pricing-report-59.md). Three results change the
+earlier recommendations in this document:
+
+- **Tram way maintenance is measured, and the existing `.dat` values are about right.** The
+  1930-31 Ministry of Transport return gives permanent-way maintenance and renewals at 4.568 per
+  cent of permanent-way capital a year. The routine component after a 30-year renewal is GBP42-50
+  a km-year. The `.dat` values of 450-700 raw (GBP43-67) sit inside the band.
+- **The maglev maintenance recommendation of 42,000 raw is replaced, twice.** It was 2 per cent of
+  elevated capital, a combined rate. The routine-only rule took it to 1.2 per cent, raw 19,207. The
+  labour-adjusted guideway research of 2026-11-27 then found that 0.15 per cent of the structure is
+  the measured and modelled rate, so the elevated row is raw 2,492 and the at-grade row raw 2,019.
+  The maglev capital rises slightly to GBP128,000 and GBP158,000 a track-km, and the two German
+  estimates behind it now agree within 4-7 per cent.
+- **The depot suggestion of 1,000,000 rail and 500,000 road is withdrawn.** It could not be
+  reached: the engine charges `cost_depot_* x level` and ignores the building cost. The
+  replacement is a measured per-unit setting plus a required level per object, in
+  [research-pricing-report-59](cost-balancing/research-pricing-report-59.md) §4 and §9.
+
+The live `forge_cost_tram` is still 225,000 raw; the workbook carries 89,000 and the config change
+is outstanding. No `.dat` value and no `cost_depot_*` setting was changed.

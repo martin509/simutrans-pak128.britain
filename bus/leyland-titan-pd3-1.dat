@@ -13,14 +13,23 @@ overcrowded_capacity=5
 speed=55
 # 150BHP - https://en.wikipedia.org/wiki/Leyland_Titan_(front-engined_double-decker)#PD3
 power=112
+# Fuel: 300 mL per km at 55 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=55
 tractive_effort=14
 gear=50
 # Guessed
 weight=8.2
-length=6
-cost=1500000
-runningcost=100
-fixed_cost=8100
+length=5
+cost=3649659
+upgrade_cost=1824829
+runningcost=15
+fixed_cost=1061
+initial_overhaul_cost=97903
+max_overhaul_cost=195806
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1956
 intro_month=10
 retire_year=1968
@@ -35,6 +44,9 @@ max_loading_time=137
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Ribble-standard

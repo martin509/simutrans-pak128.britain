@@ -7,6 +7,10 @@ smoke=Steam
 speed=44
 # Estimated
 power=35
+# Fuel: 12310 g of coke per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for Stephenson Goods.
+fuel_per_km=12310
+calibration_speed=44
 tractive_effort=8
 copyright=Kieron/JamesPetts
 intro_year=1833
@@ -24,12 +28,21 @@ way_wear_factor=27365
 # See p. 24 Ahrons
 weight=14.2
 axle_load=5
-cost=4220000
-runningcost=89
-fixed_cost=21861
+cost=2115510
+upgrade_cost=740429
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=265852
+max_overhaul_cost=797555
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=LMR-Planet-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/stevenson-goods_E.0.0
 EmptyImage[SE]=./locomotives/stevenson-goods_SE.0.0

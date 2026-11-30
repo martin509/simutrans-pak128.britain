@@ -9,6 +9,9 @@ engine_type=petrol
 speed=214
 # https://en.wikipedia.org/wiki/De_Havilland_Dragon_Rapide#Specifications_(Dragon_Rapide)
 power=300
+# Fuel: 292 mL per km at 214 km/h (M: DH.89 Dragon Rapide, 2x200 hp Gipsy Six). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=292
+calibration_speed=214
 tractive_effort=4
 freight=Passagiere
 payload[0]=0
@@ -18,9 +21,15 @@ payload[3]=0
 payload[4]=8
 weight=1.6
 #length=8
-cost=2000000
-runningcost=15
-fixed_cost=51389
+cost=12426604
+upgrade_cost=6213302
+runningcost=0
+fixed_cost=92462
+initial_overhaul_cost=310665
+max_overhaul_cost=621330
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1934
 intro_month=4
 retire_year=1939
@@ -46,6 +55,8 @@ sound=andysvideo-vickers-vimy.wav
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=1
+
 EmptyImage[E]=./images/dragon-rapide_E.0.0
 EmptyImage[SE]=./images/dragon-rapide_SE.0.0
 EmptyImage[S]=./images/dragon-rapide_S.0.0
@@ -65,6 +76,9 @@ speed=214
 engine_type=petrol
 speed=214
 power=268
+# Fuel: 292 mL per km at 214 km/h (M: DH.89 Dragon Rapide, 2x200 hp Gipsy Six). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=292
+calibration_speed=214
 tractive_effort=3
 freight=Post
 # 860kg
@@ -72,9 +86,15 @@ payload[0]=0
 payload[1]=2500
 weight=1.5
 #length=8
-cost=2000000
-runningcost=15
-fixed_cost=11389
+cost=33371771
+upgrade_cost=16685886
+runningcost=0
+fixed_cost=248315
+initial_overhaul_cost=834294
+max_overhaul_cost=1668589
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1934
 intro_month=4
 retire_year=1939
@@ -93,6 +113,8 @@ sound=andysvideo-vickers-vimy.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=1
 
 EmptyImage[E]=./images/dragon-rapide_E.0.0
 EmptyImage[SE]=./images/dragon-rapide_SE.0.0

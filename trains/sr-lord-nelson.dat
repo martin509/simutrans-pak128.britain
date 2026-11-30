@@ -5,6 +5,11 @@ smoke=Steam
 speed=145
 # Extrapolated
 power=500
+# Fuel: 14170 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for SR 'Lord Nelson'; coal range at full bunker about 360 km.
+fuel_per_km=14170
+calibration_speed=145
+range=360
 tractive_effort=149
 copyright=James
 intro_year=1926
@@ -23,14 +28,23 @@ way_wear_factor=108938
 weight=83
 # http://orion.math.iastate.edu/jdhsmith/term/slgbsr.htm
 axle_load=21
-cost=8250000
-runningcost=249
-fixed_cost=46875
+cost=12378158
+upgrade_cost=4332355
+runningcost=23
+fixed_cost=7485
+initial_overhaul_cost=299563
+max_overhaul_cost=898890
+overhauls_before_max_cost=2
+max_distance_between_overhauls=131339
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 increase_maintenance_after_years=17
 years_before_maintenance_max_reached=12
 
 Constraint[Next][0]=SR-Lord-Nelson-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=SR-Olive-Green
 liverytype[1]=SR-Malachite-Green
@@ -91,8 +105,14 @@ length=5
 weight=47
 axles=4
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=131339
+overhaul_month_tenths=15
 
 increase_maintenance_after_years=17
 years_before_maintenance_max_reached=12

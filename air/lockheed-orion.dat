@@ -8,6 +8,9 @@ waytype=air
 engine_type=petrol
 speed=282
 power=386
+# Fuel: 347 mL per km at 282 km/h (M: Lockheed Orion, 1x550 hp Wasp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=347
+calibration_speed=282
 tractive_effort=4
 freight=Passagiere
 payload[0]=0
@@ -18,9 +21,15 @@ payload[4]=6
 weight=1.9
 air_resistance=50
 #length=8
-cost=2300000
-runningcost=22
-fixed_cost=51597
+cost=5500730
+upgrade_cost=2750365
+runningcost=0
+fixed_cost=40931
+initial_overhaul_cost=137468
+max_overhaul_cost=274936
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1931
 intro_month=5
 retire_year=1934
@@ -47,6 +56,8 @@ sound=planelow.wav
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=1
+
 EmptyImage[E]=./images/lockheed-orion_E.0.0
 EmptyImage[SE]=./images/lockheed-orion_SE.0.0
 EmptyImage[S]=./images/lockheed-orion_S.0.0
@@ -66,6 +77,9 @@ waytype=air
 engine_type=petrol
 speed=282
 power=386
+# Fuel: 347 mL per km at 282 km/h (M: Lockheed Orion, 1x550 hp Wasp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=347
+calibration_speed=282
 tractive_effort=4
 freight=Post
 # 500kg
@@ -74,9 +88,15 @@ payload[1]=1500
 weight=1.9
 air_resistance=50
 #length=8
-cost=2300000
-runningcost=22
-fixed_cost=11597
+cost=12174277
+upgrade_cost=6087139
+runningcost=0
+fixed_cost=90590
+initial_overhaul_cost=304407
+max_overhaul_cost=608815
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1931
 intro_month=5
 retire_year=1934
@@ -96,6 +116,8 @@ sound=planelow.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=1
 
 EmptyImage[E]=./images/lockheed-orion-mail_E.0.0
 EmptyImage[SE]=./images/lockheed-orion-mail_SE.0.0

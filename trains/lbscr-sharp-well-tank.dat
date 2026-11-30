@@ -7,6 +7,10 @@ speed=80
 power=85
 # Calculated from data in http://www.steamindex.com/locotype/lbscrloc.htm  
 # with loss factor of 0.7
+# Fuel: 8380 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LBSCR Sharp well tank.
+fuel_per_km=8380
+calibration_speed=80
 tractive_effort=27
 copyright=James/jamespetts
 intro_year=1847
@@ -25,13 +29,22 @@ way_wear_factor=36158
 # Weight not available, but guessed based on contemporaneous types.
 weight=20.1
 axle_load=9
-cost=5000000
-runningcost=115
-fixed_cost=30944
+cost=2995627
+upgrade_cost=1048470
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493754
+max_overhaul_cost=1481059
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 can_lead_from_rear=0
 bidirectional=1
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LBSCR-Craven
 liverytype[1]=LBSCR-Craven

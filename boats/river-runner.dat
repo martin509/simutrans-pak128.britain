@@ -6,14 +6,23 @@ engine_type=diesel
 smoke=Diesel
 speed=46
 power=1000
+# Fuel: 4141 mL per km at 46 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=4141
+calibration_speed=46
 freight=Passagiere
 payload[0]=0
 payload[1]=138
 weight=50
 length=10
-cost=52000000
-runningcost=41
-fixed_cost=221667
+cost=6763718
+upgrade_cost=2674667
+runningcost=0
+fixed_cost=3664
+initial_overhaul_cost=135247
+max_overhaul_cost=338118
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=2001
 intro_month=1
 
@@ -29,6 +38,9 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=2
+staff[9]=1
 
 EmptyImage[E]=./images/river-runner-150.1.0
 EmptyImage[SE]=./images/river-runner-150.1.1
@@ -47,14 +59,23 @@ engine_type=diesel
 smoke=Diesel
 speed=52
 power=1200
+# Fuel: 4396 mL per km at 52 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=4396
+calibration_speed=52
 freight=Passagiere
 payload[0]=0
 payload[1]=220
 weight=70
 length=10
-cost=59000000
-runningcost=49
-fixed_cost=224583
+cost=10228250
+upgrade_cost=4264328
+runningcost=0
+fixed_cost=5541
+initial_overhaul_cost=204486
+max_overhaul_cost=511316
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=2001
 intro_month=3
 
@@ -71,6 +92,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+staff[7]=2
+staff[8]=1
+staff[9]=1
 
 EmptyImage[E]=./images/river-runner-200.1.0
 EmptyImage[SE]=./images/river-runner-200.1.1

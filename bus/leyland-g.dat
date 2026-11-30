@@ -8,15 +8,25 @@ payload=6
 engine_type=diesel
 smoke=Diesel-light
 power=83
+# Fuel: 245 mL per km at 95 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=245
+calibration_speed=95
 tractive_effort=19
 gear=50
 speed=95
 weight=6
 axle_load=6
+length=4
 way_wear_factor=6238
-cost=100000
-runningcost=42
-fixed_cost=8052
+cost=504654
+upgrade_cost=252327
+runningcost=10
+fixed_cost=570
+initial_overhaul_cost=50465
+max_overhaul_cost=151396
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1975
 intro_month=3
 retire_year=1984
@@ -27,6 +37,8 @@ max_loading_time=450
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-g-bulk-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-g-bulk-empty_SE.0.0,-13,0
@@ -96,15 +108,25 @@ payload=6
 engine_type=diesel
 smoke=Diesel-light
 power=83
+# Fuel: 245 mL per km at 95 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=245
+calibration_speed=95
 tractive_effort=19
 gear=50
 speed=95
 weight=6
 axle_load=6
+length=4
 way_wear_factor=6238
-cost=100000
-runningcost=42
-fixed_cost=8052
+cost=504654
+upgrade_cost=252327
+runningcost=10
+fixed_cost=570
+initial_overhaul_cost=50465
+max_overhaul_cost=151396
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1975
 intro_month=3
 retire_year=1984
@@ -115,6 +137,8 @@ max_loading_time=450
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-g-long-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-g-long-empty_SE.0.0,-13,0
@@ -155,15 +179,25 @@ payload=10
 engine_type=diesel
 smoke=Diesel-light
 power=40
+# Fuel: 120 mL per km at 95 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=120
+calibration_speed=95
 tractive_effort=19
 gear=50
 speed=95
 weight=6
 axle_load=6
+length=4
 way_wear_factor=6238
-cost=100000
-runningcost=20
-fixed_cost=8052
+cost=294718
+upgrade_cost=147359
+runningcost=4
+fixed_cost=148
+initial_overhaul_cost=24425
+max_overhaul_cost=73276
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1975
 intro_month=3
 retire_year=1984
@@ -174,6 +208,8 @@ max_loading_time=450
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-g-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-g-piece_SE.0.0,-13,0
@@ -195,15 +231,25 @@ payload=10
 engine_type=diesel
 smoke=Diesel-light
 power=83
+# Fuel: 245 mL per km at 95 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=245
+calibration_speed=95
 tractive_effort=19
 gear=50
 speed=95
 weight=6
 axle_load=6
+length=4
 way_wear_factor=6238
-cost=100000
-runningcost=42
-fixed_cost=8052
+cost=690367
+upgrade_cost=345183
+runningcost=12
+fixed_cost=683
+initial_overhaul_cost=69037
+max_overhaul_cost=207110
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1975
 intro_month=3
 retire_year=1984
@@ -214,6 +260,8 @@ max_loading_time=450
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-g-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-g-cool_SE.0.0,-13,0
@@ -234,15 +282,25 @@ payload=10
 engine_type=diesel
 smoke=Diesel-light
 power=83
+# Fuel: 245 mL per km at 95 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=245
+calibration_speed=95
 tractive_effort=19
 gear=50
 speed=95
 weight=6
 axle_load=5
+length=4
 way_wear_factor=3052
-cost=100000
-runningcost=42
-fixed_cost=8052
+cost=690367
+upgrade_cost=345183
+runningcost=12
+fixed_cost=683
+initial_overhaul_cost=69037
+max_overhaul_cost=207110
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1975
 intro_month=3
 retire_year=1984
@@ -253,6 +311,8 @@ max_loading_time=450
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-g-livestock_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-g-livestock_SE.0.0,-13,0
@@ -274,14 +334,24 @@ payload=360
 engine_type=diesel
 smoke=Diesel-light
 power=83
+# Fuel: 245 mL per km at 95 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=245
+calibration_speed=95
 tractive_effort=19
 gear=50
 speed=95
 weight=6
 axles=2
-cost=100000
-runningcost=42
-fixed_cost=8052
+length=4
+cost=431984
+upgrade_cost=215992
+runningcost=7
+fixed_cost=431
+initial_overhaul_cost=43198
+max_overhaul_cost=129595
+overhauls_before_max_cost=2
+max_distance_between_overhauls=160000
+overhaul_month_tenths=5
 intro_year=1975
 intro_month=3
 retire_year=1984
@@ -292,6 +362,8 @@ max_loading_time=240
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/leyland-g-post_E.0.0,-33,14
 EmptyImage[SE]=./images/leyland-g-post_SE.0.0,-13,0

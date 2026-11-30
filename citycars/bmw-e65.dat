@@ -10,7 +10,7 @@
 # Weight: 15 in total (black 5, silver 5, blue 3, grey 2), a smaller parc than
 # the E38.
 #
-# Speed 220 km/h; comfort 170/435 (line).
+# Speed 220 km/h; comfort 170/585 (line).
 # Dates: 2001-2008 with a road tail to about 2018.
 #
 # Metres master: citycars/4.5/bmw-e65.blend. References:
@@ -26,9 +26,10 @@ intro_month=9
 retire_year=2018
 retire_month=6
 speed=220
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=170
-maximum_tolerable_journey_minutes=435
+maximum_tolerable_journey_minutes=585
 
 Image[E]=./images/bmw-e65-black_E.0.0,-33,14
 Image[SE]=./images/bmw-e65-black_SE.0.0,-13,0
@@ -49,9 +50,10 @@ intro_month=9
 retire_year=2017
 retire_month=6
 speed=220
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=170
-maximum_tolerable_journey_minutes=435
+maximum_tolerable_journey_minutes=585
 
 Image[E]=./images/bmw-e65-silver_E.0.0,-33,14
 Image[SE]=./images/bmw-e65-silver_SE.0.0,-13,0
@@ -72,9 +74,10 @@ intro_month=3
 retire_year=2016
 retire_month=6
 speed=220
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=170
-maximum_tolerable_journey_minutes=435
+maximum_tolerable_journey_minutes=585
 
 Image[E]=./images/bmw-e65-blue_E.0.0,-33,14
 Image[SE]=./images/bmw-e65-blue_SE.0.0,-13,0
@@ -95,9 +98,10 @@ intro_month=3
 retire_year=2015
 retire_month=6
 speed=220
+length=3
 class=3,4
 maximum_comfortable_journey_minutes=170
-maximum_tolerable_journey_minutes=435
+maximum_tolerable_journey_minutes=585
 
 Image[E]=./images/bmw-e65-grey_E.0.0,-33,14
 Image[SE]=./images/bmw-e65-grey_SE.0.0,-13,0

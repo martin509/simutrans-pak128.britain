@@ -14,14 +14,23 @@ speed=50
 # and http://www.classicbuses.co.uk/T.html showing the power rating of this
 # engine.
 power=70
+# Fuel: 250 mL per km at 50 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=250
+calibration_speed=50
 tractive_effort=9
 gear=50
 # Townsin p. 63 - 6cwt heavier than the COG5
 weight=6.1
-length=6
-cost=949000
-runningcost=68
-fixed_cost=8200
+length=5
+cost=3140968
+upgrade_cost=1570484
+runningcost=28
+fixed_cost=2040
+initial_overhaul_cost=187933
+max_overhaul_cost=375866
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1942
 intro_month=12
 retire_year=1948
@@ -37,6 +46,9 @@ max_loading_time=120
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Glasgow-Corporation-standard
 liverytype[1]=Bradford-standard

@@ -8,6 +8,9 @@ waytype=air
 engine_type=petrol
 speed=555
 power=10144
+# Fuel: 3571 mL per km at 555 km/h (M: DC-7C, 4x3,400 hp, long-span wing). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3571
+calibration_speed=555
 tractive_effort=73
 freight=Passagiere
 payload[0]=0
@@ -18,9 +21,15 @@ payload[4]=70
 weight=33.0
 #length=8
 # £800,000 in 1956; £930,000 in 1958
-cost=15000000
-runningcost=406
-fixed_cost=60417
+cost=390070858
+upgrade_cost=88450737
+runningcost=0
+fixed_cost=1316264
+initial_overhaul_cost=4422587
+max_overhaul_cost=8845175
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1956
 intro_month=4
 retire_year=1958
@@ -46,6 +55,9 @@ range=9012
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
 
+staff[10]=5
+staff[11]=2
+
 EmptyImage[E]=./images/douglas-dc-7c_E.0.0
 EmptyImage[SE]=./images/douglas-dc-7c_SE.0.0
 EmptyImage[S]=./images/douglas-dc-7c_S.0.0
@@ -65,6 +77,9 @@ waytype=air
 engine_type=petrol
 speed=555
 power=10144
+# Fuel: 3571 mL per km at 555 km/h (M: DC-7C, 4x3,400 hp, long-span wing). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3571
+calibration_speed=555
 tractive_effort=73
 freight=Passagiere
 payload[0]=0
@@ -75,9 +90,15 @@ payload[4]=0
 weight=33.0
 #length=8
 # £800,000 in 1956; £930,000 in 1958
-cost=15000000
-runningcost=406
-fixed_cost=60417
+cost=390070858
+upgrade_cost=125711373
+runningcost=0
+fixed_cost=1870742
+initial_overhaul_cost=6285569
+max_overhaul_cost=12571137
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1956
 intro_month=4
 retire_year=1958
@@ -102,6 +123,9 @@ range=9012
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=5
+staff[11]=3
 
 EmptyImage[E]=./images/douglas-dc-7c_E.0.0
 EmptyImage[SE]=./images/douglas-dc-7c_SE.0.0

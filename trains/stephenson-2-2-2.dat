@@ -13,6 +13,10 @@ speed=85
 power=45
 # Calculated from data from Ahrons, p. 35
 # Loss factor set at 0.5
+# Fuel: 6560 g of coke per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for Stephenson 2-2-2.
+fuel_per_km=6560
+calibration_speed=85
 tractive_effort=6
 copyright=James/JamesPetts
 intro_year=1838
@@ -31,12 +35,21 @@ way_wear_factor=22713
 weight=12.5
 # http://www.steamlocomotive.com/locobase.php?country=Great_Britain&wheel=2-2-2&railroad=lm
 axle_load=5
-cost=7400500
-runningcost=102
-fixed_cost=26278
+cost=1895481
+upgrade_cost=663317
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=399081
+max_overhaul_cost=1195829
+overhauls_before_max_cost=2
+max_distance_between_overhauls=210000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=LMR-Patentee-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/stephenson-2-2-2_E.0.0
 EmptyImage[SE]=./locomotives/stephenson-2-2-2_SE.0.0

@@ -6,6 +6,11 @@ smoke=Steam
 speed=153
 # Extrapolated
 power=525
+# Fuel: 14460 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for SR Class V 'Schools'; coal range at full bunker about 353 km.
+fuel_per_km=14460
+calibration_speed=153
+range=353
 tractive_effort=112
 copyright=James
 intro_year=1930
@@ -23,14 +28,23 @@ way_wear_factor=93500
 weight=68
 # http://en.wikipedia.org/wiki/SR_V_Schools_class
 axle_load=21
-cost=8064000
-runningcost=231
-fixed_cost=30720
+cost=10099139
+upgrade_cost=3534598
+runningcost=25
+fixed_cost=7990
+initial_overhaul_cost=263833
+max_overhaul_cost=791298
+overhauls_before_max_cost=2
+max_distance_between_overhauls=112414
+overhaul_month_tenths=15
 sound=konakaboom-black-five.wav
 increase_maintenance_after_years=18
 years_before_maintenance_max_reached=11
 
 Constraint[Next][0]=SR-Schools-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=SR-Olive-Green
 liverytype[1]=SR-Malachite-Green

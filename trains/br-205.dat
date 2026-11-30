@@ -6,6 +6,9 @@ speed=120
 gear=50
 power=750
 # http://en.wikipedia.org/wiki/British_Rail_Class_205
+# Fuel: 1451 mL per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1451
+calibration_speed=120
 tractive_effort=56
 copyright=Kieron
 intro_year=1957
@@ -23,9 +26,15 @@ length=11
 
 weight=56
 axles=4
-cost=3500000
-runningcost=751
-fixed_cost=9646
+cost=20329489
+upgrade_cost=7115220
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=7
 sound=spompeytransportvideo-class-205.wav
 
 can_lead_from_rear=1
@@ -44,6 +53,9 @@ Constraint[Prev][2]=none
 
 Constraint[Next][0]=BR-205Rear
 Constraint[Next][1]=BR-205Middle
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -109,9 +121,15 @@ length=11
 
 weight=32
 axles=4
-cost=3500000
-runningcost=0
-fixed_cost=4167
+cost=6195135
+upgrade_cost=2168196
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=7
 sound=spompeytransportvideo-class-205.wav
 
 can_lead_from_rear=1
@@ -130,6 +148,12 @@ Constraint[Prev][1]=BR-205Middle
 Constraint[Next][0]=BR-205Front
 Constraint[Next][1]=BR-202-front
 Constraint[Next][2]=none
+
+
+staff[2]=1
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -195,9 +219,15 @@ length=11
 
 weight=31
 axles=4
-cost=1300000
-runningcost=0
-fixed_cost=1548
+cost=6195135
+upgrade_cost=2168196
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=7
 
 
 can_lead_from_rear=0
@@ -215,6 +245,7 @@ Constraint[Prev][1]=BR-205Middle
 
 Constraint[Next][0]=BR-205Rear
 Constraint[Next][1]=BR-205Middle
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

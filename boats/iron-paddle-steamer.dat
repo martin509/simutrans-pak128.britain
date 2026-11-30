@@ -7,6 +7,9 @@ smoke=Steam
 sound=ship-horn_b.wav
 speed=22
 power=90
+# Fuel: 7017 g per km at 22 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=7017
+calibration_speed=22
 freight=Passagiere
 payload[0]=0
 payload[1]=200
@@ -14,9 +17,15 @@ payload[2]=0
 payload[3]=120
 weight=45
 length=8
-cost=15676416
-runningcost=18
-fixed_cost=206532
+cost=14965156
+upgrade_cost=5401818
+runningcost=0
+fixed_cost=8105
+initial_overhaul_cost=299159
+max_overhaul_cost=748301
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1844
 intro_month=2
 retire_year=1873
@@ -37,6 +46,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=IronPaddleSteamerMail
 Constraint[Prev][0]=none
+
+staff[7]=4
+staff[8]=4
+staff[9]=2
 
 EmptyImage[E]=./images/iron-paddle-steamer_E.0.0
 EmptyImage[SE]=./images/iron-paddle-steamer_SE.0.0

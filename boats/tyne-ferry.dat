@@ -9,14 +9,23 @@ smoke=Diesel
 sound=ship-horn_b.wav
 speed=25
 power=100
+# Fuel: 686 mL per km at 25 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=686
+calibration_speed=25
 freight=Passagiere
 payload[0]=0
 payload[1]=313
 weight=50
 length=12
-cost=32000000
-runningcost=22
-fixed_cost=213333
+cost=12133905
+upgrade_cost=6066952
+runningcost=0
+fixed_cost=6571
+initial_overhaul_cost=242638
+max_overhaul_cost=606796
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1940
 intro_month=2
 retire_year=1992
@@ -33,6 +42,10 @@ way_constraint_prohibitive[6]=6 # Large ship
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[7]=2
+staff[8]=2
+staff[9]=1
 
 EmptyImage[E]=./images/tyne-ferry_E.0.0
 EmptyImage[SE]=./images/tyne-ferry_SE.0.0

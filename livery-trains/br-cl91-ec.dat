@@ -4,6 +4,9 @@ engine_type=electric
 speed=225
 gear=350
 power=4700
+# Fuel: 16069 Wh per km at 225 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=16069
+calibration_speed=225
 copyright=Kieron
 intro_year=1988
 intro_month=1
@@ -19,6 +22,9 @@ cost=14800000
 runningcost=471
 fixed_cost=18333
 sound=-1
+
+driver[0]=1
+multiple_working_type=15
 
 EmptyImage[E]=./images/br-cl91-ec.0.0
 EmptyImage[SE]=./images/br-cl91-ec.0.1

@@ -13,14 +13,23 @@ overcrowded_capacity=12
 speed=64
 # Leyland O.680
 power=112
+# Fuel: 310 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=310
+calibration_speed=64
 tractive_effort=14
 gear=50
 weight=10.0
 axles=2
 length=6
-cost=3980000
-runningcost=112
-fixed_cost=9953
+cost=2743751
+upgrade_cost=2002468
+runningcost=16
+fixed_cost=1156
+initial_overhaul_cost=225479
+max_overhaul_cost=360727
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1966
 intro_month=10
 retire_year=1974
@@ -37,6 +46,9 @@ max_loading_time=340
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Ribble-standard
 liverytype[1]=SYPTE
@@ -223,14 +235,23 @@ overcrowded_capacity=13
 speed=64
 # Leyland O.680
 power=112
+# Fuel: 310 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=310
+calibration_speed=64
 tractive_effort=14
 gear=50
 weight=10.0
 axles=2
 length=6
-cost=3990000
-runningcost=112
-fixed_cost=9973
+cost=2743751
+upgrade_cost=1938881
+runningcost=16
+fixed_cost=1141
+initial_overhaul_cost=222452
+max_overhaul_cost=355882
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1966
 intro_month=10
 retire_year=1974
@@ -245,6 +266,9 @@ max_loading_time=246
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Ribble-standard
 liverytype[1]=SYPTE

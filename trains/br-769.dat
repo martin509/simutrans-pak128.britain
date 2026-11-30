@@ -20,10 +20,16 @@ rolling_resistance=13
 
 weight=36
 axles=4
-cost=2560000
-runningcost=0
-fixed_cost=8133
-upgrade_price=853248
+cost=8879895
+upgrade_cost=2220075
+runningcost=40
+fixed_cost=27882
+initial_overhaul_cost=1555950
+max_overhaul_cost=2222901
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=2220075
 sound=konakaboom-class-159.wav
 
 can_lead_from_rear=1
@@ -41,6 +47,10 @@ Constraint[Prev][1]=none
 #Constraint[Prev][2]=BR-319Rear
 
 Constraint[Next][0]=BR-769Pantograph
+
+
+driver[0]=1
+multiple_working_type=34
 
 liverytype[0]=Northern
 
@@ -78,10 +88,16 @@ rolling_resistance=13
 
 weight=32
 axles=4
-cost=2688000
-runningcost=0
-fixed_cost=8240
-upgrade_price=895104
+cost=8879895
+upgrade_cost=2220075
+runningcost=40
+fixed_cost=27882
+initial_overhaul_cost=1555950
+max_overhaul_cost=2222901
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=2220075
 sound=konakaboom-class-159.wav
 
 can_lead_from_rear=1
@@ -100,6 +116,10 @@ Constraint[Prev][1]=none
 #Constraint[Prev][2]=BR-319Rear
 
 Constraint[Next][0]=BR-769Pantograph
+
+
+driver[0]=1
+multiple_working_type=34
 
 liverytype[0]=Northern
 
@@ -134,10 +154,16 @@ rolling_resistance=13
 
 weight=31
 axles=4
-cost=2400000
-runningcost=0
-fixed_cost=2000
-upgrade_price=799200
+cost=8879895
+upgrade_cost=2220075
+runningcost=40
+fixed_cost=27882
+initial_overhaul_cost=1555950
+max_overhaul_cost=2222901
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=2220075
 increase_maintenance_after_years=24
 
 can_lead_from_rear=0
@@ -153,6 +179,7 @@ Constraint[Prev][0]=BR-769Front
 Constraint[Prev][1]=BR-769FrontComposite
 
 Constraint[Next][0]=BR-769Motor
+
 
 liverytype[0]=Northern
 
@@ -171,6 +198,9 @@ name=BR-769Motor
 engine_type=diesel
 speed=145
 power=780
+# Fuel: 1095 mL per km at 145 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1095
+calibration_speed=145
 gear=58
 tractive_effort=130
 copyright=Kieron/jonbridg
@@ -189,10 +219,16 @@ rolling_resistance=13
 
 weight=50.6
 axles=4
-cost=2500000
-runningcost=312
-fixed_cost=1302
-upgrade_price=832500
+cost=21052153
+upgrade_cost=5262937
+runningcost=40
+fixed_cost=27882
+initial_overhaul_cost=1555950
+max_overhaul_cost=2222901
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=5262937
 increase_maintenance_after_years=24
 
 can_lead_from_rear=0
@@ -207,6 +243,7 @@ comfort[1]=82
 Constraint[Prev][0]=BR-769Pantograph
 
 Constraint[Next][0]=BR-769Rear
+
 
 liverytype[0]=Northern
 
@@ -242,10 +279,16 @@ brake_force=27
 rolling_resistance=13
 
 weight=36
-cost=2560000
-runningcost=0
-fixed_cost=8133
-upgrade_price=853248
+cost=7460807
+upgrade_cost=1865202
+runningcost=40
+fixed_cost=27882
+initial_overhaul_cost=1555950
+max_overhaul_cost=2222901
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
+upgrade_price=1865202
 sound=konakaboom-class-159.wav
 
 increase_maintenance_after_years=24
@@ -266,6 +309,10 @@ Constraint[Next][1]=none
 Constraint[Next][2]=BR-769FrontComposite
 #Constraint[Next][3]=BR-319Front
 #Constraint[Next][4]=BR-319FrontComposite
+
+
+driver[0]=1
+multiple_working_type=34
 
 liverytype[0]=Northern
 

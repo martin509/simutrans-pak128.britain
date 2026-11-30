@@ -3,6 +3,9 @@ name=Mersey-EMU(front)
 engine_type=electric
 speed=70
 power=175
+# Fuel: 1875 Wh per km at 70 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1875
+calibration_speed=70
 gear=80
 tractive_effort=16
 copyright=Junna/Cake
@@ -22,9 +25,15 @@ length=10
 
 weight=30
 axles=4
-cost=1461000
-runningcost=105
-fixed_cost=7218
+cost=2785691
+upgrade_cost=835707
+runningcost=6
+fixed_cost=2549
+initial_overhaul_cost=142111
+max_overhaul_cost=203073
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=30
 
@@ -51,6 +60,9 @@ Constraint[Next][2]=Mersey-EMU(trailer)
 Constraint[Next][3]=Mersey-EMU(trailer-first)
 Constraint[Next][4]=Mersey-EMU-1923(trailer-first)
 Constraint[Next][5]=Mersey-EMU(rear)
+
+driver[0]=1
+multiple_working_type=27
 
 liverytype[0]=Mersey-Railway-Standard
 liverytype[1]=BR-Early
@@ -95,9 +107,15 @@ length=10
 
 weight=30
 axles=4
-cost=1461000
-runningcost=0
-fixed_cost=1739
+cost=3397332
+upgrade_cost=1019200
+runningcost=6
+fixed_cost=2549
+initial_overhaul_cost=142111
+max_overhaul_cost=203073
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=30
 
@@ -125,6 +143,7 @@ Constraint[Next][2]=Mersey-EMU(trailer)
 Constraint[Next][3]=Mersey-EMU(trailer-first)
 Constraint[Next][4]=Mersey-EMU-1923(trailer-first)
 Constraint[Next][5]=Mersey-EMU(rear)
+
 
 liverytype[0]=Mersey-Railway-Standard
 liverytype[1]=BR-Early
@@ -170,9 +189,15 @@ length=10
 
 weight=30
 axles=4
-cost=1461000
-runningcost=0
-fixed_cost=1739
+cost=3397332
+upgrade_cost=1019200
+runningcost=6
+fixed_cost=2549
+initial_overhaul_cost=142111
+max_overhaul_cost=203073
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 
 increase_maintenance_after_years=30
 
@@ -200,6 +225,7 @@ Constraint[Next][2]=Mersey-EMU(trailer)
 Constraint[Next][3]=Mersey-EMU(trailer-first)
 Constraint[Next][4]=Mersey-EMU-1923(trailer-first)
 Constraint[Next][5]=Mersey-EMU(rear)
+
 
 liverytype[0]=Mersey-Railway-Standard
 liverytype[1]=BR-Early
@@ -229,6 +255,9 @@ name=Mersey-EMU(rear)
 engine_type=electric
 speed=70
 power=175
+# Fuel: 1875 Wh per km at 70 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1875
+calibration_speed=70
 gear=80
 tractive_effort=16
 copyright=Junna/Cake
@@ -247,9 +276,15 @@ length=10
 
 weight=30
 axles=4
-cost=1461000
-runningcost=105
-fixed_cost=7218
+cost=2729170
+upgrade_cost=818751
+runningcost=6
+fixed_cost=2549
+initial_overhaul_cost=142111
+max_overhaul_cost=203073
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=5
 sound=x24tohayes-epb.wav
 increase_maintenance_after_years=30
 
@@ -274,6 +309,10 @@ Constraint[Prev][5]=Mersey-EMU-1923(trailer-first)
 Constraint[Next][0]=Mersey-EMU-1923(front)
 Constraint[Next][1]=Mersey-EMU(front)
 Constraint[Next][2]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=27
 
 liverytype[0]=Mersey-Railway-Standard
 liverytype[1]=BR-Early

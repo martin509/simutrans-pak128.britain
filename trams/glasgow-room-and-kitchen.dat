@@ -5,6 +5,9 @@ engine_type=electric
 speed=32
 gear=80
 power=52
+# Fuel: 2031 Wh per km at 32 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2031
+calibration_speed=32
 tractive_effort=32
 copyright=James/jamespetts
 intro_year=1898
@@ -20,9 +23,15 @@ length=5
 
 weight=8.9
 axles=4
-cost=300000
-runningcost=31
-fixed_cost=6250
+cost=1352473
+upgrade_cost=297544
+runningcost=6
+fixed_cost=1307
+initial_overhaul_cost=59347
+max_overhaul_cost=127173
+overhauls_before_max_cost=3
+max_distance_between_overhauls=96000
+overhaul_month_tenths=4
 sound=tom-tait-tram.wav
 
 can_lead_from_rear=1
@@ -38,6 +47,9 @@ max_loading_time=42
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Glasgow-Corporation-early
 

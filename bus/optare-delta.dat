@@ -12,14 +12,23 @@ speed=64
 # DAF DKTL 1160 (11.6 litres) 
 # http://portal.enginedesk.net/engine/daf/1160_dktl/technical/data/471/0/KOP
 power=185
+# Fuel: 380 mL per km at 64 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=380
+calibration_speed=64
 tractive_effort=28
 gear=50
 weight=9.1
 axles=2
 length=6
-cost=2590000
-runningcost=56
-fixed_cost=9349
+cost=2935069
+upgrade_cost=1467534
+runningcost=14
+fixed_cost=1009
+initial_overhaul_cost=196815
+max_overhaul_cost=314904
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1988
 intro_month=5
 retire_year=1999
@@ -34,6 +43,8 @@ max_loading_time=196
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Non-London
 liverytype[1]=London-Buses

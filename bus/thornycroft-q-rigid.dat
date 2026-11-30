@@ -7,15 +7,25 @@ mixed_load_prohibition=1
 payload=6
 engine_type=petrol
 power=37
+# Fuel: 300 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=34
 tractive_effort=13
 gear=50
 speed=34
 weight=4
 axle_load=5
+length=4
 way_wear_factor=3052
-cost=125000
-runningcost=37
-fixed_cost=8065
+cost=823596
+upgrade_cost=411798
+runningcost=16
+fixed_cost=940
+initial_overhaul_cost=48649
+max_overhaul_cost=145744
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1924
 intro_month=2
 retire_year=1934
@@ -26,6 +36,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-q-rigid-bulk-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-q-rigid-bulk-empty_SE.0.0,-13,0
@@ -94,15 +106,25 @@ freight=Bretter
 payload=6
 engine_type=petrol
 power=37
+# Fuel: 300 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=34
 tractive_effort=13
 gear=50
 speed=34
 weight=4
 axle_load=5
+length=4
 way_wear_factor=3052
-cost=125000
-runningcost=37
-fixed_cost=8065
+cost=823596
+upgrade_cost=411798
+runningcost=16
+fixed_cost=940
+initial_overhaul_cost=48649
+max_overhaul_cost=145744
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1924
 intro_month=2
 retire_year=1934
@@ -113,6 +135,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-q-rigid-long-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-q-rigid-long-empty_SE.0.0,-13,0
@@ -152,15 +176,25 @@ freight=Bucher
 payload=10
 engine_type=petrol
 power=37
+# Fuel: 300 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=34
 tractive_effort=13
 gear=50
 speed=34
 weight=4
 axle_load=5
+length=4
 way_wear_factor=3052
-cost=125000
-runningcost=37
-fixed_cost=8065
+cost=480431
+upgrade_cost=240215
+runningcost=7
+fixed_cost=247
+initial_overhaul_cost=24022
+max_overhaul_cost=72065
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1924
 intro_month=2
 retire_year=1934
@@ -171,6 +205,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-q-rigid-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-q-rigid-piece_SE.0.0,-13,0
@@ -191,15 +227,25 @@ freight=meat
 payload=10
 engine_type=petrol
 power=37
+# Fuel: 300 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=34
 tractive_effort=13
 gear=50
 speed=34
 weight=4
 axle_load=5
+length=4
 way_wear_factor=3052
-cost=125000
-runningcost=37
-fixed_cost=8065
+cost=1128407
+upgrade_cost=564203
+runningcost=20
+fixed_cost=1181
+initial_overhaul_cost=60962
+max_overhaul_cost=183089
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1924
 intro_month=2
 retire_year=1934
@@ -210,6 +256,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-q-rigid-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-q-rigid-cool_SE.0.0,-13,0
@@ -229,15 +277,25 @@ freight=livestock
 payload=10
 engine_type=petrol
 power=37
+# Fuel: 300 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=34
 tractive_effort=13
 gear=50
 speed=34
 weight=4
 axle_load=5
+length=4
 way_wear_factor=3052
-cost=125000
-runningcost=37
-fixed_cost=8065
+cost=1128407
+upgrade_cost=564203
+runningcost=20
+fixed_cost=1181
+initial_overhaul_cost=60962
+max_overhaul_cost=183089
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1924
 intro_month=2
 retire_year=1934
@@ -248,6 +306,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-q-rigid-livestock_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-q-rigid-livestock_SE.0.0,-13,0
@@ -269,15 +329,25 @@ mixed_load_prohibition=1
 payload=10
 engine_type=petrol
 power=37
+# Fuel: 300 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=34
 tractive_effort=13
 gear=50
 speed=34
 weight=4
 axle_load=5
+length=4
 way_wear_factor=3052
-cost=125000
-runningcost=37
-fixed_cost=8065
+cost=1128407
+upgrade_cost=564203
+runningcost=20
+fixed_cost=1181
+initial_overhaul_cost=60962
+max_overhaul_cost=183089
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1924
 intro_month=2
 retire_year=1934
@@ -288,6 +358,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-q-rigid-tanker_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-q-rigid-tanker_SE.0.0,-13,0
@@ -307,15 +379,25 @@ freight=Autos
 payload=1
 engine_type=petrol
 power=37
+# Fuel: 300 mL per km at 34 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=300
+calibration_speed=34
 tractive_effort=13
 gear=50
 speed=34
 weight=4
 axle_load=5
+length=4
 way_wear_factor=3052
-cost=125000
-runningcost=37
-fixed_cost=8065
+cost=296737
+upgrade_cost=148368
+runningcost=3
+fixed_cost=97
+initial_overhaul_cost=14736
+max_overhaul_cost=44410
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1924
 intro_month=2
 retire_year=1934
@@ -326,6 +408,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-q-rigid-cars-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-q-rigid-cars-empty_SE.0.0,-13,0

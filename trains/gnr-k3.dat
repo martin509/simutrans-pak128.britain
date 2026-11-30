@@ -7,6 +7,10 @@ smoke=Steam
 speed=123
 # Extrapolated
 power=364
+# Fuel: 13340 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for GNR K3 Class.
+fuel_per_km=13340
+calibration_speed=123
 tractive_effort=104
 copyright=Kieron&jamespetts
 intro_year=1920
@@ -20,12 +24,21 @@ length=6
 
 weight=72.8
 axle_load=20
-cost=7715158
-runningcost=166
-fixed_cost=27004
+cost=9701472
+upgrade_cost=3395515
+runningcost=21
+fixed_cost=6768
+initial_overhaul_cost=306224
+max_overhaul_cost=918269
+overhauls_before_max_cost=2
+max_distance_between_overhauls=140000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=gnr-k3-tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=GNR-Standard
 liverytype[1]=LNER-Standard
@@ -77,8 +90,14 @@ length=4
 weight=43.8
 axles=3
 cost=0
+upgrade_cost=0
 runningcost=0
 fixed_cost=0
+initial_overhaul_cost=0
+max_overhaul_cost=0
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 
 Constraint[Prev][0]=gnr-k3
 

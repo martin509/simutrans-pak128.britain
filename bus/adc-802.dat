@@ -12,15 +12,24 @@ payload=58
 overcrowded_capacity=6
 speed=32
 power=36
+# Fuel: 560 mL per km at 32 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=560
+calibration_speed=32
 tractive_effort=6
 gear=50
 # Guessed
 weight=9.5
 axles=3
-length=6
-cost=451000
-runningcost=39
-fixed_cost=8557
+length=5
+cost=2547494
+upgrade_cost=1273747
+runningcost=43
+fixed_cost=3149
+initial_overhaul_cost=126971
+max_overhaul_cost=126971
+overhauls_before_max_cost=1
+max_distance_between_overhauls=35000
+overhaul_month_tenths=5
 intro_year=1927
 intro_month=6
 retire_year=1933
@@ -35,6 +44,9 @@ max_loading_time=136
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Tilling-early
 liverytype[1]=Tilling-standard

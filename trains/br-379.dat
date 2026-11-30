@@ -8,6 +8,9 @@ name=BR-379Front
 engine_type=electric
 speed=160
 power=600
+# Fuel: 2960 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2960
+calibration_speed=160
 tractive_effort=44
 gear=80
 copyright=Kieron/James
@@ -28,9 +31,15 @@ rolling_resistance=13
 
 weight=42.1
 axles=4
-cost=2116800
-runningcost=90
-fixed_cost=7512
+cost=16671755
+upgrade_cost=5835013
+runningcost=34
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=17
@@ -55,6 +64,9 @@ Constraint[Prev][6]=none
 Constraint[Next][0]=BR-379Middle
 Constraint[Next][1]=BR-379Panto
 
+driver[0]=1
+multiple_working_type=37
+
 EmptyImage[E]=./railcars/br-379-front-orig.1.4
 EmptyImage[SE]=./railcars/br-379-front-orig.1.5
 EmptyImage[S]=./railcars/br-379-front-orig.1.6
@@ -71,6 +83,9 @@ name=BR-379Middle
 engine_type=electric
 speed=160
 power=600
+# Fuel: 2960 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2960
+calibration_speed=160
 tractive_effort=44
 gear=80
 copyright=Kieron/James
@@ -91,9 +106,15 @@ rolling_resistance=13
 
 weight=36.65
 axles=4
-cost=2116800
-runningcost=90
-fixed_cost=5669
+cost=16671755
+upgrade_cost=5835013
+runningcost=34
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -109,6 +130,7 @@ way_constraint_permissive[2]=2
 Constraint[Prev][0]=BR-379Front
 
 Constraint[Next][0]=BR-379Panto
+
 
 EmptyImage[E]=./railcars/br-379-middle-orig.1.4
 EmptyImage[SE]=./railcars/br-379-middle-orig.1.5
@@ -126,6 +148,9 @@ name=BR-379Middle2
 engine_type=electric
 speed=160
 power=600
+# Fuel: 2960 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2960
+calibration_speed=160
 tractive_effort=44
 gear=80
 copyright=Kieron/James
@@ -146,9 +171,15 @@ rolling_resistance=13
 
 weight=36.65
 axles=4
-cost=2116800
-runningcost=90
-fixed_cost=5669
+cost=16671755
+upgrade_cost=5835013
+runningcost=34
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -164,6 +195,7 @@ way_constraint_permissive[2]=2
 Constraint[Prev][0]=BR-379Panto
 
 Constraint[Next][0]=BR-379Rear
+
 
 EmptyImage[E]=./railcars/br-379-middle-orig.1.4
 EmptyImage[SE]=./railcars/br-379-middle-orig.1.5
@@ -201,9 +233,15 @@ rolling_resistance=13
 
 weight=40.92
 axles=4
-cost=1008000
-runningcost=0
-fixed_cost=2268
+cost=8879895
+upgrade_cost=3107862
+runningcost=34
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -222,6 +260,7 @@ Constraint[Prev][1]=BR-379Front
 Constraint[Next][0]=BR-379Rear
 Constraint[Next][1]=BR-379Middle2
 
+
 EmptyImage[E]=./railcars/br-379-panto-orig.1.4
 EmptyImage[SE]=./railcars/br-379-panto-orig.1.5
 EmptyImage[S]=./railcars/br-379-panto-orig.1.6
@@ -238,6 +277,9 @@ name=BR-379Rear
 engine_type=electric
 speed=160
 power=600
+# Fuel: 2960 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2960
+calibration_speed=160
 tractive_effort=44
 gear=80
 copyright=Kieron/James
@@ -258,9 +300,15 @@ rolling_resistance=13
 
 weight=42.3
 axles=4
-cost=2116800
-runningcost=90
-fixed_cost=5668
+cost=16671755
+upgrade_cost=5835013
+runningcost=34
+fixed_cost=24201
+initial_overhaul_cost=1350656
+max_overhaul_cost=1929394
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=17
@@ -284,6 +332,9 @@ Constraint[Next][3]=BR-375Front
 Constraint[Next][4]=BR-376Front
 Constraint[Next][5]=BR-378Front
 Constraint[Next][6]=none
+
+driver[0]=1
+multiple_working_type=37
 
 EmptyImage[E]=./railcars/br-379-rear-orig.1.4
 EmptyImage[SE]=./railcars/br-379-rear-orig.1.5

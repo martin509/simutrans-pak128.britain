@@ -7,14 +7,23 @@ engine_type=diesel
 smoke=Diesel-light
 speed=54
 power=2869
+# Fuel: 10626 mL per km at 54 km/h. Basis and sources: New/ai/fuel/water.md
+fuel_per_km=10626
+calibration_speed=54
 freight=Passagiere
 payload[0]=0
 payload[1]=395
 weight=200
 length=10
-cost=86000000
-runningcost=174
-fixed_cost=235833
+cost=29825586
+upgrade_cost=7658632
+runningcost=0
+fixed_cost=16157
+initial_overhaul_cost=596703
+max_overhaul_cost=1491354
+overhauls_before_max_cost=6
+max_distance_between_overhauls=575000
+overhaul_month_tenths=4
 intro_year=1986
 intro_month=4
 retire_year=1996
@@ -34,6 +43,10 @@ Constraint[Prev][0]=none
 
 Constraint[Next][0]=ferry-mail
 Constraint[Next][1]=none
+
+staff[7]=4
+staff[8]=3
+staff[9]=3
 
 EmptyImage[E]=./images/hsc-our-lady.1.0
 EmptyImage[SE]=./images/hsc-our-lady.1.1

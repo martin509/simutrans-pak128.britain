@@ -11,6 +11,9 @@ engine_type=diesel
 # This is taken from the LZ-130, as the range is based on this.
 speed=135
 power=2940
+# Fuel: 3852 mL per km at 135 km/h (M: LZ 129: 4x1,050 hp diesel at ~55%, BSFC 0.42 lb/hp/h, die). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=3852
+calibration_speed=135
 tractive_effort=87
 freight=Passagiere
 payload[0]=0
@@ -24,9 +27,15 @@ payload[4]=50
 weight=5
 # For landing pads
 axle_load=1
-cost=25000000
-runningcost=148
-fixed_cost=193021
+cost=105963246
+upgrade_cost=52981623
+runningcost=0
+fixed_cost=788441
+initial_overhaul_cost=2649031
+max_overhaul_cost=5298263
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1936
 intro_month=3
 retire_year=1940
@@ -55,6 +64,9 @@ range=16500
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=5
+staff[11]=8
 
 EmptyImage[E]=../images/zeppelin-lz-129_E.0.0,-62,-92
 EmptyImage[SE]=../images/zeppelin-lz-129_SE.0.0,-62,-92

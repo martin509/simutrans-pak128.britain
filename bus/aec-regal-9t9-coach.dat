@@ -11,14 +11,23 @@ payload=30
 overcrowded_capacity=0
 speed=70
 power=71
+# Fuel: 230 mL per km at 70 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=230
+calibration_speed=70
 tractive_effort=4
 gear=50
 weight=5.1
 axles=2
 length=5
-cost=393450
-runningcost=71
-fixed_cost=8205
+cost=1917686
+upgrade_cost=958843
+runningcost=29
+fixed_cost=2098
+initial_overhaul_cost=193383
+max_overhaul_cost=386565
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1936
 intro_month=7
 retire_year=1939
@@ -32,6 +41,10 @@ max_loading_time=225
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+
+staff[6]=1
 
 liverytype[0]=Green-Line-Coaches
 liverytype[1]=LT-Green

@@ -13,6 +13,10 @@ speed=85
 power=47
 # Calculated from data from Ahrons, p. 35
 # Loss factor set at 0.5
+# Fuel: 7200 g of coke per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for Tayleur 2-2-2.
+fuel_per_km=7200
+calibration_speed=85
 tractive_effort=8
 copyright=James/JamesPetts
 intro_year=1840
@@ -31,12 +35,21 @@ way_wear_factor=29015
 weight=16.2
 # Guessed
 axle_load=7
-cost=8385500
-runningcost=86
-fixed_cost=27647
+cost=2369856
+upgrade_cost=829450
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=398677
+max_overhaul_cost=1196232
+overhauls_before_max_cost=2
+max_distance_between_overhauls=210000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=LMR-Patentee-Tender
+
+driver[0]=1
+staff[1]=1
 
 EmptyImage[E]=./locomotives/tayleur-2-2-2_E.0.0
 EmptyImage[SE]=./locomotives/tayleur-2-2-2_SE.0.0

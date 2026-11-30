@@ -10,6 +10,10 @@ speed=92
 power=83
 # Calculated from data from Ahrons, p. 52
 # Loss factor set at 0.7
+# Fuel: 7690 g of bituminous per km at calibration speed (maximum output).
+# Steam-physics-calcs.ods "Extrapolation", row for LNWR Crewe type.
+fuel_per_km=7690
+calibration_speed=92
 tractive_effort=12
 copyright=James/jamespetts
 intro_year=1845
@@ -28,12 +32,21 @@ way_wear_factor=33862
 weight=18.3
 # Ibid
 axle_load=9
-cost=14427000
-runningcost=152
-fixed_cost=44038
+cost=2630258
+upgrade_cost=920489
+runningcost=14
+fixed_cost=4702
+initial_overhaul_cost=493956
+max_overhaul_cost=1480655
+overhauls_before_max_cost=2
+max_distance_between_overhauls=260000
+overhaul_month_tenths=15
 sound=lwalker-br-4mt-tank.wav
 
 Constraint[Next][0]=LNWR-Bloomer-Tender
+
+driver[0]=1
+staff[1]=1
 
 liverytype[0]=LNWR-Early
 liverytype[1]=LNWR-Black

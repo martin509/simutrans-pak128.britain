@@ -14,15 +14,24 @@ speed=72
 # Cummins C8.3 (https://en.wikipedia.org/wiki/Dennis_Lance)
 # https://en.wikipedia.org/wiki/Cummins_C_Series_engine
 power=209
+# Fuel: 330 mL per km at 72 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=330
+calibration_speed=72
 tractive_effort=42
 gear=50
 # Guessed
 weight=9.2
 axles=2
 length=6
-cost=3372450
-runningcost=48
-fixed_cost=9500
+cost=2719077
+upgrade_cost=1359538
+runningcost=13
+fixed_cost=962
+initial_overhaul_cost=187529
+max_overhaul_cost=299966
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1993
 intro_month=3
 retire_year=2000
@@ -37,6 +46,8 @@ sound=the-bloke33-dennis-dart-modern.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Arriva-original
 
@@ -67,15 +78,24 @@ speed=72
 # Cummins C8.3 (https://en.wikipedia.org/wiki/Dennis_Lance)
 # https://en.wikipedia.org/wiki/Cummins_C_Series_engine
 power=209
+# Fuel: 330 mL per km at 72 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=330
+calibration_speed=72
 tractive_effort=42
 gear=50
 # Guessed
 weight=9.2
 axles=2
 length=6
-cost=3372450
-runningcost=48
-fixed_cost=9500
+cost=3019851
+upgrade_cost=1509925
+runningcost=14
+fixed_cost=1004
+initial_overhaul_cost=195806
+max_overhaul_cost=313289
+overhauls_before_max_cost=2
+max_distance_between_overhauls=220000
+overhaul_month_tenths=5
 intro_year=1993
 intro_month=3
 retire_year=2000
@@ -90,6 +110,8 @@ sound=the-bloke33-dennis-dart-modern.wav
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 liverytype[0]=Arriva-original
 

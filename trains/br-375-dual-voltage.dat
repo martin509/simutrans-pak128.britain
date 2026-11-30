@@ -6,6 +6,9 @@ name=BR-375-6Front
 engine_type=electric
 speed=160
 power=500
+# Fuel: 2131 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2131
+calibration_speed=160
 tractive_effort=44
 gear=80
 copyright=Kieron
@@ -26,10 +29,16 @@ rolling_resistance=13
 
 weight=46.2
 axles=4
-cost=1852000
-upgrade_price=89610
-runningcost=75
-fixed_cost=7260
+cost=14176745
+upgrade_cost=4607493
+upgrade_price=4607493
+runningcost=30
+fixed_cost=21305
+initial_overhaul_cost=1188965
+max_overhaul_cost=1698464
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=17
@@ -52,6 +61,9 @@ Constraint[Prev][6]=none
 
 Constraint[Next][0]=BR-375-6Middle
 Constraint[Next][1]=BR-375-6Panto
+
+driver[0]=1
+multiple_working_type=37
 
 liverytype[0]=South-Eastern-Trains
 liverytype[1]=southeastern
@@ -121,10 +133,16 @@ rolling_resistance=13
 
 weight=40.7
 axles=4
-cost=1008000
-upgrade_price=89610
-runningcost=0
-fixed_cost=1260
+cost=8879895
+upgrade_cost=2886016
+upgrade_price=2886016
+runningcost=30
+fixed_cost=21305
+initial_overhaul_cost=1188965
+max_overhaul_cost=1698464
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -141,6 +159,7 @@ Constraint[Prev][1]=BR-375-6Middle
 
 Constraint[Next][0]=BR-375-6Rear
 Constraint[Next][1]=BR-377-7Middle2
+
 
 liverytype[0]=South-Eastern-Trains
 liverytype[1]=southeastern
@@ -190,6 +209,9 @@ name=BR-375-6Middle
 engine_type=electric
 speed=160
 power=500
+# Fuel: 2131 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2131
+calibration_speed=160
 tractive_effort=44
 gear=80
 copyright=Kieron
@@ -210,10 +232,16 @@ rolling_resistance=13
 
 weight=40.5
 axles=4
-cost=1852000
-upgrade_price=89610
-runningcost=75
-fixed_cost=3150
+cost=14176745
+upgrade_cost=4607493
+upgrade_price=4607493
+runningcost=30
+fixed_cost=21305
+initial_overhaul_cost=1188965
+max_overhaul_cost=1698464
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -228,6 +256,7 @@ bidirectional=1
 Constraint[Prev][0]=BR-375-6Front
 
 Constraint[Next][0]=BR-375-6Panto
+
 
 liverytype[0]=South-Eastern-Trains
 liverytype[1]=southeastern
@@ -277,6 +306,9 @@ name=BR-377-7Middle2
 engine_type=electric
 speed=160
 power=500
+# Fuel: 2131 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2131
+calibration_speed=160
 tractive_effort=44
 gear=80
 copyright=Kieron
@@ -297,10 +329,16 @@ rolling_resistance=13
 
 weight=40.5
 axles=4
-cost=1852000
-upgrade_price=89610
-runningcost=75
-fixed_cost=3150
+cost=14176745
+upgrade_cost=4607493
+upgrade_price=4607493
+runningcost=30
+fixed_cost=21305
+initial_overhaul_cost=1188965
+max_overhaul_cost=1698464
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 
 min_loading_time=17
 max_loading_time=60
@@ -315,6 +353,7 @@ bidirectional=1
 Constraint[Prev][0]=BR-375-6Panto
 
 Constraint[Next][0]=BR-375-6Rear
+
 
 liverytype[0]=South-Eastern-Trains
 liverytype[1]=southeastern
@@ -364,6 +403,9 @@ name=BR-375-6Rear
 engine_type=electric
 speed=160
 power=500
+# Fuel: 2131 Wh per km at 160 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=2131
+calibration_speed=160
 tractive_effort=44
 gear=80
 copyright=Kieron
@@ -384,10 +426,16 @@ rolling_resistance=13
 
 weight=46.2
 axles=4
-cost=1852000
-upgrade_price=89610
-runningcost=75
-fixed_cost=3150
+cost=14176745
+upgrade_cost=4607493
+upgrade_price=4607493
+runningcost=30
+fixed_cost=21305
+initial_overhaul_cost=1188965
+max_overhaul_cost=1698464
+overhauls_before_max_cost=3
+max_distance_between_overhauls=1288000
+overhaul_month_tenths=5
 sound=panos-g-class-375.wav
 
 min_loading_time=17
@@ -410,6 +458,9 @@ Constraint[Next][3]=BR-387Front
 Constraint[Next][4]=BR-376Front
 Constraint[Next][5]=BR-378Front
 Constraint[Next][6]=none
+
+driver[0]=1
+multiple_working_type=37
 
 liverytype[0]=South-Eastern-Trains
 liverytype[1]=southeastern

@@ -15,15 +15,24 @@ speed=85
 # 100BHP - Phillips p. 75
 power=74
 # Assume lower gearing for coach version
+# Fuel: 270 mL per km at 85 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=270
+calibration_speed=85
 tractive_effort=8
 gear=50
 # Guessed
 weight=7.4
 axles=2
 length=5
-cost=741000
-runningcost=74
-fixed_cost=6000
+cost=2002468
+upgrade_cost=1001234
+runningcost=20
+fixed_cost=1488
+initial_overhaul_cost=137064
+max_overhaul_cost=274128
+overhauls_before_max_cost=2
+max_distance_between_overhauls=120000
+overhaul_month_tenths=5
 intro_year=1946
 intro_month=3
 retire_year=1951
@@ -38,6 +47,9 @@ max_loading_time=240
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
+staff[6]=1
 
 liverytype[0]=Southdown-standard
 liverytype[1]=Ribble-coach

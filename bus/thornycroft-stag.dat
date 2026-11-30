@@ -10,15 +10,25 @@ payload=12
 engine_type=petrol
 # 104hp for the petrol version
 power=76
+# Fuel: 360 mL per km at 56 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=56
 tractive_effort=16
 gear=50
 speed=56
 weight=7
 axle_load=6
+length=5
 way_wear_factor=9492
-cost=168000
-runningcost=76
-fixed_cost=8088
+cost=1079960
+upgrade_cost=539980
+runningcost=19
+fixed_cost=1107
+initial_overhaul_cost=83571
+max_overhaul_cost=250510
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=4
 retire_year=1952
@@ -29,6 +39,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-stag-bulk-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-stag-bulk-empty_SE.0.0,-13,0
@@ -98,15 +110,25 @@ payload=12
 engine_type=petrol
 # 104hp for the petrol version
 power=76
+# Fuel: 360 mL per km at 56 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=56
 tractive_effort=16
 gear=50
 speed=56
 weight=7
 axle_load=6
+length=5
 way_wear_factor=9492
-cost=168000
-runningcost=76
-fixed_cost=8088
+cost=1079960
+upgrade_cost=539980
+runningcost=19
+fixed_cost=1107
+initial_overhaul_cost=83571
+max_overhaul_cost=250510
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=4
 retire_year=1952
@@ -117,6 +139,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-stag-long-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-stag-long-empty_SE.0.0,-13,0
@@ -157,15 +181,25 @@ payload=14
 engine_type=petrol
 # 104hp for the petrol version
 power=76
+# Fuel: 360 mL per km at 56 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=56
 tractive_effort=16
 gear=50
 speed=56
 weight=7
 axle_load=5
+length=5
 way_wear_factor=4578
-cost=168000
-runningcost=76
-fixed_cost=8088
+cost=444096
+upgrade_cost=222048
+runningcost=7
+fixed_cost=264
+initial_overhaul_cost=31894
+max_overhaul_cost=95481
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=4
 retire_year=1952
@@ -176,6 +210,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-stag-piece_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-stag-piece_SE.0.0,-13,0
@@ -197,15 +233,25 @@ payload=14
 engine_type=petrol
 # 104hp for the petrol version
 power=76
+# Fuel: 360 mL per km at 56 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=56
 tractive_effort=16
 gear=50
 speed=56
 weight=7
 axle_load=5
+length=5
 way_wear_factor=4578
-cost=168000
-runningcost=76
-fixed_cost=8088
+cost=1211170
+upgrade_cost=605585
+runningcost=20
+fixed_cost=1187
+initial_overhaul_cost=89627
+max_overhaul_cost=268678
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=4
 retire_year=1952
@@ -216,6 +262,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-stag-cool_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-stag-cool_SE.0.0,-13,0
@@ -236,15 +284,25 @@ payload=14
 engine_type=petrol
 # 104hp for the petrol version
 power=76
+# Fuel: 360 mL per km at 56 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=56
 tractive_effort=16
 gear=50
 speed=56
 weight=7
 axle_load=4
+length=5
 way_wear_factor=1875
-cost=168000
-runningcost=76
-fixed_cost=8088
+cost=1211170
+upgrade_cost=605585
+runningcost=20
+fixed_cost=1187
+initial_overhaul_cost=89627
+max_overhaul_cost=268678
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=4
 retire_year=1952
@@ -255,6 +313,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-stag-livestock_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-stag-livestock_SE.0.0,-13,0
@@ -276,15 +336,25 @@ payload=14
 engine_type=petrol
 # 104hp for the petrol version
 power=76
+# Fuel: 360 mL per km at 56 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=56
 tractive_effort=16
 gear=50
 speed=56
 weight=7
 axle_load=6
+length=5
 way_wear_factor=9492
-cost=168000
-runningcost=76
-fixed_cost=8088
+cost=1211170
+upgrade_cost=605585
+runningcost=20
+fixed_cost=1187
+initial_overhaul_cost=89627
+max_overhaul_cost=268678
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=4
 retire_year=1952
@@ -295,6 +365,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-stag-tanker_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-stag-tanker_SE.0.0,-13,0
@@ -315,15 +387,25 @@ payload=1
 engine_type=petrol
 # 104hp for the petrol version
 power=76
+# Fuel: 360 mL per km at 56 km/h. Basis and sources: New/ai/fuel/road.md
+fuel_per_km=360
+calibration_speed=56
 tractive_effort=16
 gear=50
 speed=56
 weight=7
 axle_load=5
+length=5
 way_wear_factor=4578
-cost=168000
-runningcost=76
-fixed_cost=8088
+cost=248290
+upgrade_cost=124145
+runningcost=3
+fixed_cost=109
+initial_overhaul_cost=13121
+max_overhaul_cost=39161
+overhauls_before_max_cost=2
+max_distance_between_overhauls=80000
+overhaul_month_tenths=5
 intro_year=1934
 intro_month=4
 retire_year=1952
@@ -334,6 +416,8 @@ max_loading_time=600
 
 constraint[next][0]=none
 constraint[prev][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/thornycroft-stag-cars-empty_E.0.0,-33,14
 EmptyImage[SE]=./images/thornycroft-stag-cars-empty_SE.0.0,-13,0

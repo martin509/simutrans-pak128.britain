@@ -5,6 +5,9 @@ smoke=Diesel-heavy
 speed=120
 gear=50
 power=370
+# Fuel: 716 mL per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=716
+calibration_speed=120
 tractive_effort=28
 copyright=Junna/Cake
 intro_year=1957
@@ -22,9 +25,15 @@ length=11
 
 weight=55.9
 axles=4
-cost=3500000
-runningcost=371
-fixed_cost=9646
+cost=10848046
+upgrade_cost=3796816
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=7
 sound=spompeytransportvideo-class-205.wav
 
 can_lead_from_rear=1
@@ -45,6 +54,9 @@ Constraint[Next][0]=BR-202-rear
 Constraint[Next][1]=BR-202-trailer
 Constraint[Next][2]=BR-202-buffet
 Constraint[Next][3]=BR-202-trailer-first
+
+driver[0]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -74,6 +86,9 @@ name=BR-202-rear
 engine_type=diesel
 speed=120
 power=370
+# Fuel: 716 mL per km at 120 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=716
+calibration_speed=120
 tractive_effort=28
 copyright=Junna/Cake
 intro_year=1957
@@ -91,9 +106,15 @@ length=11
 
 weight=55.9
 axles=4
-cost=3500000
-runningcost=371
-fixed_cost=9646
+cost=0
+upgrade_cost=0
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=7
 sound=spompeytransportvideo-class-205.wav
 increase_maintenance_after_years=15
 
@@ -115,6 +136,10 @@ Constraint[Prev][3]=BR-202-trailer-first
 Constraint[Next][0]=BR-205Front
 Constraint[Next][1]=BR-202-front
 Constraint[Next][2]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=8
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -160,9 +185,15 @@ length=11
 
 weight=30
 axles=4
-cost=1300000
-runningcost=0
-fixed_cost=1548
+cost=6195135
+upgrade_cost=2168196
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=7
 
 can_lead_from_rear=0
 bidirectional=1
@@ -183,6 +214,7 @@ Constraint[Next][0]=BR-202-rear
 Constraint[Next][1]=BR-202-trailer
 Constraint[Next][2]=BR-202-buffet
 Constraint[Next][3]=BR-202-trailer-first
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -228,9 +260,15 @@ length=11
 
 weight=30
 axles=4
-cost=1300000
-runningcost=0
-fixed_cost=1548
+cost=6195135
+upgrade_cost=2168196
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=7
 
 can_lead_from_rear=0
 bidirectional=1
@@ -251,6 +289,7 @@ Constraint[Next][0]=BR-202-rear
 Constraint[Next][1]=BR-202-trailer
 Constraint[Next][2]=BR-202-buffet
 Constraint[Next][3]=BR-202-trailer-first
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -296,9 +335,15 @@ length=11
 
 weight=31
 axles=4
-cost=1300000
-runningcost=0
-fixed_cost=19548
+cost=7123698
+upgrade_cost=2493193
+runningcost=23
+fixed_cost=10102
+initial_overhaul_cost=563800
+max_overhaul_cost=805428
+overhauls_before_max_cost=3
+max_distance_between_overhauls=800000
+overhaul_month_tenths=7
 
 can_lead_from_rear=0
 bidirectional=1
@@ -318,6 +363,9 @@ Constraint[Prev][2]=BR-202-trailer-first
 Constraint[Next][0]=BR-202-rear
 Constraint[Next][1]=BR-202-trailer
 Constraint[Next][2]=BR-202-trailer-first
+
+staff[3]=1
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue

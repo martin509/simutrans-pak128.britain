@@ -5,6 +5,9 @@ speed=70
 gear=80
 # http://blackpool-trams.yolasite.com/millenium-trams.php
 power=85
+# Fuel: 1380 Wh per km at 70 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=1380
+calibration_speed=70
 tractive_effort=40
 copyright=James
 intro_year=1998
@@ -17,10 +20,16 @@ payload=94
 overcrowded_capacity=6
 weight=18
 axles=4
-cost=700000
-upgrade_price=19000
-runningcost=17
-fixed_cost=6583
+cost=48561862
+upgrade_cost=24280931
+upgrade_price=24280931
+runningcost=118
+fixed_cost=46528
+initial_overhaul_cost=1782035
+max_overhaul_cost=1782035
+overhauls_before_max_cost=1
+max_distance_between_overhauls=1080000
+overhaul_month_tenths=8
 sound=tom-tait-tram.wav
 is_tall=1
 
@@ -35,6 +44,8 @@ max_loading_time=70
 
 Constraint[Prev][0]=none
 Constraint[Next][0]=none
+
+driver[5]=1
 
 EmptyImage[E]=./images/blackpool-millennium_E.0.0
 EmptyImage[SE]=./images/blackpool-millennium_SE.0.0

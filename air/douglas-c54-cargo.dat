@@ -5,15 +5,24 @@ waytype=air
 engine_type=petrol
 speed=365
 power=3760
+# Fuel: 2679 mL per km at 365 km/h (M: C-54/DC-4, 4x1,450 hp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=2679
+calibration_speed=365
 tractive_effort=28
 freight=Bucher
 #payload=11.0t
 payload=16
 weight=22.1
 #length=8
-cost=8000000
-runningcost=151
-fixed_cost=15556
+cost=42158810
+upgrade_cost=21079405
+runningcost=0
+fixed_cost=313690
+initial_overhaul_cost=1053920
+max_overhaul_cost=2107840
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1942
 intro_month=2
 retire_year=1947
@@ -34,6 +43,8 @@ sound=betteraircraftfabric-dc4.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/Douglas_DC4_C54_Cargo.0.2
 EmptyImage[SE]=./images/Douglas_DC4_C54_Cargo.0.1
@@ -53,15 +64,24 @@ waytype=air
 engine_type=petrol
 speed=365
 power=3760
+# Fuel: 2679 mL per km at 365 km/h (M: C-54/DC-4, 4x1,450 hp). Basis and sources: New/ai/fuel/air.md
+fuel_per_km=2679
+calibration_speed=365
 tractive_effort=28
 freight=fish
 #payload=11.0t
 payload=26
 weight=22.1
 #length=8
-cost=8000000
-runningcost=151
-fixed_cost=15556
+cost=64224309
+upgrade_cost=32112154
+runningcost=0
+fixed_cost=477869
+initial_overhaul_cost=1605608
+max_overhaul_cost=3211215
+overhauls_before_max_cost=4
+max_distance_between_overhauls=4200000
+overhaul_month_tenths=8
 intro_year=1942
 intro_month=2
 retire_year=1947
@@ -82,6 +102,8 @@ sound=betteraircraftfabric-dc4.wav
 
 Constraint[Next][0]=none
 Constraint[Prev][0]=none
+
+staff[10]=2
 
 EmptyImage[E]=./images/Douglas_DC4_C54_Cargo.0.2
 EmptyImage[SE]=./images/Douglas_DC4_C54_Cargo.0.1

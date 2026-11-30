@@ -5,6 +5,9 @@ engine_type=diesel
 smoke=Diesel
 speed=112
 power=343
+# Fuel: 711 mL per km at 112 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=711
+calibration_speed=112
 gear=50
 tractive_effort=57
 copyright=Kieron/JamesPetts
@@ -24,9 +27,15 @@ length=11
 
 weight=42
 axles=4
-cost=1471000
-runningcost=172
-fixed_cost=11022
+cost=10141530
+upgrade_cost=3549536
+runningcost=22
+fixed_cost=11582
+initial_overhaul_cost=646361
+max_overhaul_cost=923315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-121.wav
 
 can_lead_from_rear=1
@@ -48,6 +57,10 @@ Constraint[Prev][1]=BR-123-TBS
 
 Constraint[Next][0]=BR-123-DMS
 Constraint[Next][1]=none
+
+driver[0]=1
+staff[2]=1
+multiple_working_type=72
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -95,9 +108,15 @@ length=11
 
 weight=37
 axles=4
-cost=602100
-runningcost=0
-fixed_cost=717
+cost=6885502
+upgrade_cost=2409825
+runningcost=22
+fixed_cost=11582
+initial_overhaul_cost=646361
+max_overhaul_cost=923315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 can_lead_from_rear=0
 bidirectional=1
@@ -115,6 +134,7 @@ Constraint[Prev][0]=BR-123-DMS
 
 Constraint[Next][0]=BR-123-TS
 Constraint[Next][1]=BR-123-TBS
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -162,9 +182,15 @@ length=11
 
 weight=33
 axles=4
-cost=602100
-runningcost=0
-fixed_cost=717
+cost=6885502
+upgrade_cost=2409825
+runningcost=22
+fixed_cost=11582
+initial_overhaul_cost=646361
+max_overhaul_cost=923315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 
 can_lead_from_rear=0
@@ -182,6 +208,7 @@ comfort[3]=145
 Constraint[Prev][0]=BR-123-TCK
 
 Constraint[Next][0]=BR-123-DMBS
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -228,9 +255,15 @@ length=11
 
 weight=34
 axles=4
-cost=758000
-runningcost=0
-fixed_cost=902
+cost=7917015
+upgrade_cost=2770955
+runningcost=22
+fixed_cost=11582
+initial_overhaul_cost=646361
+max_overhaul_cost=923315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 
 
 can_lead_from_rear=0
@@ -249,6 +282,7 @@ catering_level=3
 Constraint[Prev][0]=BR-123-TCK
 
 Constraint[Next][0]=BR-123-DMBS
+
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
@@ -279,6 +313,9 @@ engine_type=diesel
 smoke=Diesel
 speed=112
 power=343
+# Fuel: 711 mL per km at 112 km/h. Basis and sources: New/ai/fuel/rail.md
+fuel_per_km=711
+calibration_speed=112
 gear=50
 tractive_effort=57
 copyright=Kieron/JamesPetts
@@ -298,9 +335,15 @@ length=11
 
 weight=42
 axles=4
-cost=1471000
-runningcost=172
-fixed_cost=11022
+cost=10141530
+upgrade_cost=3549536
+runningcost=22
+fixed_cost=11582
+initial_overhaul_cost=646361
+max_overhaul_cost=923315
+overhauls_before_max_cost=3
+max_distance_between_overhauls=960000
+overhaul_month_tenths=5
 sound=video47-class-121.wav
 
 can_lead_from_rear=1
@@ -319,6 +362,9 @@ Constraint[Prev][0]=BR-123-DMBS
 Constraint[Prev][1]=none
 
 Constraint[Next][0]=BR-123-TCK
+
+driver[0]=1
+multiple_working_type=72
 
 liverytype[0]=BR-Revised
 liverytype[1]=BR-Blue
